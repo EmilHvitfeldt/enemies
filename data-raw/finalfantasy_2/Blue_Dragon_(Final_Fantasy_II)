@@ -1,0 +1,144 @@
+{{DISPLAYTITLE:Blue Dragon (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Blue Dragon
+| japanese = ブルードラゴン
+| romaji = Burūdoragon
+| image = <gallery>
+Blue Dragon from FFII Pixel Remaster sprite.png|PR
+Ffibluedragon psp.png|PSP/Mobile
+BlueDragon-ff2-gba.png|GBA
+Blue Dragon II PS.png|PS
+BlueDragon-ff2-nes.png|NES
+</gallery>
+| location = [[Jade Passage]], [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| type = Boss
+| recurring appearance = Blue Dragon
+}}
+The '''Blue Dragon''' is one of the four elemental dragon bosses in ''[[Final Fantasy II]]'', found in the [[Jade Passage]] guarding a treasure chest containing the Cat Claws. It can also be found as a normal random encounter in a secret room in [[Pandaemonium (Final Fantasy II)|Pandaemonium]].
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Green Dragon (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 122
+| psp next = Red Dragon (Final Fantasy II)
+| psp next no = 
+| gba prev = Green Dragon (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 122
+| gba next = Red Dragon (Final Fantasy II)
+| gba next no = 
+| ps prev = Green Dragon (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 122
+| ps next = Red Dragon (Final Fantasy II)
+| ps next no = 
+| ps = Blue Dragon
+| gba = Blue Dragon
+| psp = Blue Dragon
+| psp location = [[Jade Passage]], [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| nes location = [[Jade Passage]], [[Pandaemonium (Final Fantasy II)|Pandemonium]]
+| dsop location = 
+| ps location = [[Jade Passage]], [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| gba location = [[Jade Passage]], [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 7
+| gba hp = 3,500
+| gba mp = 240
+| gba attack = 180
+| gba defense = 150
+| gba magic defense = 8 - 40
+| gba accuracy = 8 - 100
+| gba evasion = 1 - 75
+| gba gil = 15,000
+| ps rank = 7
+| ps hp = 3,500
+| ps mp = 240
+| ps attack = 180
+| ps defense = 150
+| ps magic defense = 8 - 40%
+| ps accuracy = 8 - 100%
+| ps evasion = 1 - 75
+| ps gil = 10,000
+| nes rank = 7
+| nes hp = 3,500
+| nes mp = 240
+| nes attack = 180
+| nes defense = 150
+| nes magic defense = 8 - 40%
+| nes accuracy = 8 - 100%
+| nes evasion = 1 - 75
+| nes gil = 10,000
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = Absorb
+| gba poison = Weak
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = 
+| ps ice = 
+| ps lightning = Absorb
+| ps poison = Weak
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = 
+| nes ice = 
+| nes lightning = Absorb
+| nes poison = Weak
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = 
+| psp abilities = [[Lightning (ability)|Thunderbolt XVI]]
+| gba drop = [[Dragon equipment#Final Fantasy II|Dragon Armor]], [[Holy Lance (weapon)#Final Fantasy II|Holy Lance]], [[Dragon equipment#Final Fantasy II|Dragon Shield]], [[Final Fantasy II items|Betrayal Fang]], [[Wizard Rod|Wizard's Staff]]
+| gba abilities = [[Lightning (ability)|Thunderbolt XVI]]
+| ps drop = [[Dragon equipment#Final Fantasy II|Dragon Mail]], [[Holy Lance (weapon)#Final Fantasy II|Holy Lance]], [[Dragon equipment#Final Fantasy II|Dragon Shield]], [[Final Fantasy II items|Backstabber]], [[Wizard Rod|Wizard's Staff]]
+| ps abilities = [[Thunder (ability)|Bolt16]]
+| dsop drop = 
+| dsop abilities = [[Lightning (ability)|Thunderbolt XVI]]
+| nes drop = [[Dragon equipment#Final Fantasy II|Dragon Armor]], [[Holy Lance (weapon)#Final Fantasy II|Holy Javelin]], [[Dragon equipment#Final Fantasy II|Dragon Shield]], [[Final Fantasy II items|Fang]], [[Wizard Rod|Evil Cane]]
+| nes abilities = [[Lightning (ability)|Thunderbolt XVI]]
+}}
+
+== Battle ==
+Cast [[Shell (ability)|Shell]] and [[Protect (ability)|Protect]] on the party to ward off damage from Blue Dragon's powerful Thunderbolt 16 spell and physical blows. Equip some Poison Axes and use [[Scourge (poison ability)|Scourge]] to take advantage of its weakness to Poison. Heal your party members as necessary. Using this strategy, the Blue Dragon should fall quickly.
+
+An alternate method of winning is to simply cast a level 8 or higher [[Teleport]].
+
+== Etymology ==
+{{Etym|Dragon}}
+
+{{Etym|Chromatic dragon}} Blue dragons are the second-most powerful of the classic chromatic dragons. They excel in aerial combat, discharge lightning, are powerful at spell craft and adept at burrowing in sand.
+
+== Related enemies ==
+* [[White Dragon (Final Fantasy II)|White Dragon]]
+* [[Green Dragon (Final Fantasy II)|Green Dragon]]
+* [[Red Dragon (Final Fantasy II)|Red Dragon]]
+* [[Black Dragon (Final Fantasy II)|Black Dragon]]
+
+[[de:Blauer Drache (FFII)]]
+[[Category:Bosses in Final Fantasy II]]
+[[Category:Enemies in Final Fantasy II]]
+

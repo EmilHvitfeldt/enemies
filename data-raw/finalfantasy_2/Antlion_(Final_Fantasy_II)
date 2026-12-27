@@ -1,0 +1,145 @@
+{{DISPLAYTITLE:Antlion (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Antlion
+| japanese = ありじごく
+| romaji = Arijigoku
+| lit = 
+| image = <gallery>
+Antlion from FFII Pixel Remaster sprite.png|PR
+Antlion12.png|PSP/Mobile
+Antlion-ff2-gba.png|GBA
+Antlion from FFII PS sprite.png|PS
+HellAnt-ff2-nes.png|NES
+</gallery>
+| location = [[world map|Great Desert]]
+Desert, Oasis (Arcane Labyrinth)
+| type = 
+| formations = 
+| aiscript = 
+|recurring appearance=Antlion
+}}
+The '''Antlion''' is an enemy in ''[[Final Fantasy II]]'', found around the large desert in [[Palamecia (Final Fantasy II)|Palamecia]]. It has a powerful physical attack that can cause [[Paralysis]], along with an elemental weakness to [[Ice (element)|Ice]] and [[Poison (element)|Poison]]. Cast either [[Blizzard (ability)|Blizzard]] or [[Scourge (poison ability)|Scourge]] to take it down.
+
+In the versions without the Arcane Labyrinth, the enemy is only fought on the [[world map]], and once the [[Cyclone (Final Fantasy II)|Cyclone]] appears and the formations change, the Antlion can no longer be fought. This makes it a [[Permanently missable content|missable]] enemy from the [[Bestiary (Final Fantasy II)|Bestiary]].
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Ghost (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 031
+| psp next = Scissorjaws
+| psp next no = 
+| gba prev = Ghost (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 031
+| gba next = Scissorjaws
+| gba next no = 
+| ps prev = Ghost (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 031
+| ps next = Scissorjaws
+| ps next no = 
+| ps = Antlion
+| gba = Antlion
+| psp = Antlion
+| psp location = [[world map|Great Desert]]
+| nes location = [[world map]]: Great Desert
+| dsop location = 
+| ps location = [[world map]]: Great Desert
+| gba location = [[world map|Great Desert]]
+| psp rank = 5
+| psp hp = 370
+| psp mp = 0
+| psp attack = 50
+| psp defense = 40
+| psp magic defense = 3 - 50
+| psp accuracy = 3 - 75
+| psp evasion = 1 - 50
+| psp gil = 300 - 750
+| gba rank = 5
+| gba hp = 370
+| gba mp = 0
+| gba attack = 50
+| gba defense = 40
+| gba magic defense = 3 - 50
+| gba accuracy = 3 - 75
+| gba evasion = 1 - 50
+| gba gil = 300 - 750
+| ps rank = 5
+| ps hp = 370
+| ps mp = 0
+| ps attack = 50
+| ps defense = 40
+| ps magic defense = 3 - 50%
+| ps accuracy = 3 - 75%
+| ps evasion = 1 - 50%
+| ps gil = 200 - 500
+| nes rank = 5
+| nes hp = 370
+| nes mp = 0
+| nes attack = 50
+| nes defense = 40
+| nes magic defense = 3 - 50%
+| nes accuracy = 3 - 75%
+| nes evasion = 1 - 50%
+| nes gil = 200 - 500
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = Resist
+| gba ice = Weak
+| gba lightning = Resist
+| gba poison = Weak
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = Resist
+| ps ice = Weak
+| ps lightning = Resist
+| ps poison = Weak
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = Resist
+| nes ice = Weak
+| nes lightning = Resist
+| nes poison = Weak
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = None
+| psp abilities = Attack may inflict [[Paralysis]].
+| gba drop = None
+| gba abilities = Attack may inflict [[Paralysis]].
+| ps drop = None
+| ps abilities = Attack may inflict [[Paralysis|Stun]].
+| dsop drop = 
+| dsop abilities = 
+| nes drop = None
+| nes abilities = Attack may inflict [[Paralysis|Stun]].
+}}
+
+== Gallery ==
+<gallery>
+Amano Antlion FII.jpg|Artwork by Yoshitaka Amano.
+Amano Antlion FII (color).jpg|Alternate colored artwork by Yoshitaka Amano.
+</gallery>
+
+== Etymology ==
+{{Etym|Antlion}}
+
+== Related enemies ==
+* [[Scissorjaws]]
+
+[[de:Ameisenlöwe (FFII)]]
+[[it:Antoleone (Final Fantasy II)]]
+[[Category:Enemies in Final Fantasy II]]
+

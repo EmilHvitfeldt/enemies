@@ -1,0 +1,143 @@
+{{DISPLAYTITLE:Revenant (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Revenant
+| japanese = レブナント
+| romaji = Rebunanto
+| lit = 
+| image = <gallery>
+Revenant from FFII Pixel Remaster sprite.png|PR
+Revenant FFII psp.png|PSP/Mobile
+Revenant-ff2-gba.png|GBA
+Revenant from FFII PS sprite.png|PS
+Revenant-ff2-nes.png|NES
+</gallery>
+| location = [[Deist Cavern (Final Fantasy II)|Deist Cavern]]<br/>[[Coliseum (Final Fantasy II)|Coliseum]]<br/>Southern Point<br/>[[Fynn Castle]]<br/>[[Mysidia (Final Fantasy II)|Mysidia]] Area<br/>[[Cave of Mysidia]]<br/>[[Mysidian Tower]]
+
+Darkness, Thundercloud, Sorcery, Soul, Greed (Arcane Labyrinth)
+| type = 
+| formations = 
+| aiscript = 
+|recurring appearance=Revenant
+}}
+The '''Revenant''' is an undead enemy from ''[[Final Fantasy II]]''. It is a dangerous foe, utilizing a powerful physical attack that drains [[HP (stat)|HP]] from party members to replenish its own. It attacks in groups, which can easily decimate an unprepared party. Cast the [[Protect (ability)|Protect]] spell on your party or inflict [[Curse (status)|Curse]] on it using the [[Ancient Sword]] to minimize damage from its attack, and hit it hard with [[Fire (element)|Fire]] spells to take it down.
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Ghast (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 026
+| psp next = Shadow (Final Fantasy II)
+| psp next no = 
+| gba prev = Ghast (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 026
+| gba next = Shadow (Final Fantasy II)
+| gba next no = 
+| ps prev = Ghast (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 026
+| ps next = Shadow (Final Fantasy II)
+| ps next no = 
+| nes = Revenant
+| dsop = Revenant
+| ps = Revenant
+| gba = Revenant
+| psp = Revenant
+| psp location = [[Deist Cavern (Final Fantasy II)|Deist Cavern]]<br/>[[Coliseum (Final Fantasy II)|Coliseum]]<br/>Southern Point<br/>[[Fynn Castle]]<br/>[[Mysidia (Final Fantasy II)|Mysidia]] Area<br/>[[Cave of Mysidia]]<br/>[[Mysidian Tower]]
+| nes location = [[Deist Cavern (Final Fantasy II)|Dist Cave]], [[Coliseum (Final Fantasy II)|Arena]], [[Fynn Castle|Phin Castle]], [[Mysidia Cave]], [[Mysidian Tower|Mysidia Tower]]<br/>World Map: [[Mysidia (Final Fantasy II)|Mysidia]]
+| dsop location = 
+| ps location = [[Deist Cavern (Final Fantasy II)|Deist Cave]], [[Coliseum (Final Fantasy II)|Arena]], [[Fynn Castle]], [[Mysidia Cave]], [[Mysidian Tower]]<br/>World Map: [[Mysidia (Final Fantasy II)|Mysidia]]
+| gba location = [[Deist Cavern (Final Fantasy II)|Deist Cavern]]<br/>[[Coliseum (Final Fantasy II)|Coliseum]]<br/>Southern Point<br/>[[Fynn Castle]]<br/>[[Mysidia (Final Fantasy II)|Mysidia]] Area<br/>[[Cave of Mysidia]]<br/>[[Mysidian Tower]]
+| psp rank = 4
+| psp hp = 240
+| psp mp = 0
+| psp attack = 40
+| psp defense = 25
+| psp magic defense = 3 - 40
+| psp accuracy = 3 - 70
+| psp evasion = 1 - 40
+| psp gil = 450 - 900
+| gba rank = 4
+| gba hp = 240
+| gba mp = 0
+| gba attack = 40
+| gba defense = 25
+| gba magic defense = 3 - 40
+| gba accuracy = 3 - 70
+| gba evasion = 1 - 40
+| gba gil = 450 - 900
+| ps rank = 4
+| ps hp = 240
+| ps mp = 0
+| ps attack = 40
+| ps defense = 25
+| ps magic defense = 3 - 40%
+| ps accuracy = 3 - 70%
+| ps evasion = 1 - 40%
+| ps gil = 300 - 600
+| nes rank = 4
+| nes hp = 240
+| nes mp = 0
+| nes attack = 40
+| nes defense = 25
+| nes magic defense = 3 - 40%
+| nes accuracy = 3 - 70%
+| nes evasion = 1 - 40%
+| nes gil = 300 - 600
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = Weak
+| gba ice = Resist
+| gba lightning = 
+| gba poison = 
+| gba body = Resist
+| gba death = Absorb
+| gba matter = 
+| gba mind = Resist
+| ps fire = Weak
+| ps ice = Resist
+| ps lightning = 
+| ps poison = 
+| ps body = Resist
+| ps death = Absorb
+| ps matter = 
+| ps mind = Resist
+| nes fire = Weak
+| nes ice = Resist
+| nes lightning = 
+| nes poison = 
+| nes body = Resist
+| nes death = Absorb
+| nes matter = 
+| nes mind = Resist
+| psp drop = None
+| psp abilities = Attack [[Drain (ability)|Drains]] [[HP (stat)|HP]].
+| gba drop = None
+| gba abilities = Attack [[Drain (ability)|Drains]] [[HP (stat)|HP]].
+| ps drop = None
+| ps abilities = Attack [[Drain (ability)|Drains]] [[HP (stat)|HP]].
+| dsop drop = 
+| dsop abilities = 
+| nes drop = None
+| nes abilities = Attack [[Drain (ability)|Drains]] [[HP (stat)|HP]].
+}}
+
+== Etymology ==
+{{Etym|Revenant}}
+
+== Related enemies ==
+* [[Zombie (Final Fantasy II)|Zombie]]
+* [[Ghoul (Final Fantasy II)|Ghoul]]
+* [[Ghast (Final Fantasy II)|Ghast]]
+
+[[de:Revenant (FFII)]]
+[[it:Revenant (Final Fantasy II)]]
+[[Category:Enemies in Final Fantasy II]]
+

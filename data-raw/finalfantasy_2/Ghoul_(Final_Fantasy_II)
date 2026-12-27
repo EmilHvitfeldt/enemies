@@ -1,0 +1,150 @@
+{{DISPLAYTITLE:Ghoul (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Ghoul
+| japanese = グール
+| romaji = Gūru
+| image = <gallery>
+Ghoul from FFII Pixel Remaster sprite.png|PR
+Ghoul FFII psp.png|PSP/Mobile
+Ghoul-ff2-gba.png|GBA
+Ghoul PS II.png|PS
+Ghoul-ff2-nes.png|NES
+</gallery>
+| location = [[Snow Cave (Final Fantasy II)|Snow Cave]]<br>[[Kashuan|Kashuan Keep]]<br>[[Dreadnought (Final Fantasy II)|Dreadnought]]<br>[[Deist (Final Fantasy II)|Deist]]<br>[[Deist Cavern (Final Fantasy II)|Deist Cavern]]<br>[[Tropical Island]]
+
+Candelabra, Goddess' Bell, Dragoons (Arcane Labyrinth)
+| recurring appearance = Ghoul
+}}
+
+'''Ghoul''' is an [[undead]] enemy in ''[[Final Fantasy II]]''. Its physical attack may cause the [[Paralysis]] status effect in its targets, but presents very little threat, especially if the party hits it with [[Fire (element)|Fire]] spells.
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Zombie (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 024
+| psp next = Ghast (Final Fantasy II)
+| psp next no = 
+| gba prev = Zombie (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 024
+| gba next = Ghast (Final Fantasy II)
+| gba next no = 
+| ps prev = Zombie (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 024
+| ps next = Ghast (Final Fantasy II)
+| ps next no = 
+| nes = Ghoul
+| dsop = Ghoul
+| ps = Ghoul
+| gba = Ghoul
+| psp = Ghoul
+| psp location = [[Snow Cave (Final Fantasy II)|Snow Cave]]<br>[[Kashuan|Kashuan Keep]]<br>[[Dreadnought (Final Fantasy II)|Dreadnought]]<br>[[Deist (Final Fantasy II)|Deist]]<br>[[Deist Cavern (Final Fantasy II)|Deist Cavern]]<br>[[Tropical Island]]
+| nes location = [[Snow Cave (Final Fantasy II)|Snow Cave]], [[Kashuan|Kas'ion Ruins]], [[Dreadnought (Final Fantasy II)|Dreadnought]], [[Deist (Final Fantasy II)|Deist]], [[Deist Cavern (Final Fantasy II)|Deist Cave]], [[Tropical Island|Tiny Island]]
+| dsop location = 
+| ps location = [[Snow Cave (Final Fantasy II)|Snow Cave]], [[Kashuan|Kas'ion Ruins]], [[Dreadnought (Final Fantasy II)|Dreadnought]], [[Deist (Final Fantasy II)|Deist]], [[Deist Cavern (Final Fantasy II)|Deist Cave]], [[Tropical Island|Tiny Island]]
+| gba location = [[Snow Cave (Final Fantasy II)|Snow Cave]]<br>[[Kashuan|Kashuan Keep]]<br>[[Dreadnought (Final Fantasy II)|Dreadnought]]<br>[[Deist (Final Fantasy II)|Deist]]<br>[[Deist Cavern (Final Fantasy II)|Deist Cavern]]<br>[[Tropical Island]]
+| psp rank = 2
+| psp hp = 60
+| psp mp = 0
+| psp attack = 17
+| psp defense = 4
+| psp magic defense = 2 - 40
+| psp accuracy = 1 - 60
+| psp evasion = 1 - 20
+| psp gil = 37 - 300
+| gba rank = 2
+| gba hp = 60
+| gba mp = 0
+| gba attack = 17
+| gba defense = 4
+| gba magic defense = 2 - 40
+| gba accuracy = 1 - 60
+| gba evasion = 1 - 20
+| gba gil = 37 - 300
+| ps rank = 2
+| ps hp = 60
+| ps mp = 0
+| ps attack = 17
+| ps defense = 4
+| ps magic defense = 2 - 40%
+| ps accuracy = 1 - 60%
+| ps evasion = 2 - 20%
+| ps gil = 25 - 200
+| nes rank = 2
+| nes hp = 60
+| nes mp = 0
+| nes attack = 17
+| nes defense = 4
+| nes magic defense = 2 - 40%
+| nes accuracy = 1 - 60%
+| nes evasion = 2 - 20%
+| nes gil = 25 - 200
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = Weak
+| gba ice = Resist
+| gba lightning = 
+| gba poison = 
+| gba body = Resist
+| gba death = Absorb
+| gba matter = 
+| gba mind = Resist
+| ps fire = Weak
+| ps ice = Resist
+| ps lightning = 
+| ps poison = 
+| ps body = Resist
+| ps death = Absorb
+| ps matter = 
+| ps mind = Resist
+| nes fire = Weak
+| nes ice = Resist
+| nes lightning = 
+| nes poison = 
+| nes body = Resist
+| nes death = Absorb
+| nes matter = 
+| nes mind = Resist
+| psp drop = None
+| psp abilities = Attacks may inflict [[Paralysis]].
+| gba drop = None
+| gba abilities = Attacks may inflict [[Paralysis]].
+| ps drop = None
+| ps abilities = Attacks may inflict [[Paralysis|Stun]].
+| dsop drop = 
+| dsop abilities = 
+| nes drop = None
+| nes abilities = Attacks may inflict [[Paralysis|Stun]].
+}}
+
+==Other appearances==
+===''[[Final Fantasy Brave Exvius]]''===
+{{multiple image
+|image1 = Ghoul from FFBE enemy sprite.png
+|width1 = 57
+|image2 = Ghoul FFII from FFBE enemy sprite.png
+|width2 = 47
+}}
+The Ghoul appears as an enemy encountered during the ''Final Fantasy II'' event "The Dreadnought", though it uses the same sprite as Ghouls encountered outside of ''II'' content rather than being based on the ''II'' enemy. A second Ghoul using a sprite more faithful to the ''II'' enemy appears during the "Showdown in the Snow" event.{{clear}}
+
+== Etymology ==
+{{Etym|Ghoul}}
+
+== Related enemies ==
+* [[Zombie (Final Fantasy II)|Zombie]]
+* [[Ghast (Final Fantasy II)|Ghast]]
+* [[Revenant (Final Fantasy II)|Revenant]]
+
+[[de:Ghul (FFII)]]
+[[it:Necrospettro (Final Fantasy II)]]
+[[Category:Enemies in Final Fantasy II]]
+

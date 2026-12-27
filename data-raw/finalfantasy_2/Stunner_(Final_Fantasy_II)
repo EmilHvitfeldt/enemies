@@ -1,0 +1,144 @@
+{{DISPLAYTITLE:Stunner (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Stunner
+| japanese = スタナー
+| romaji = Sutanā
+| lit = 
+| image = <gallery>
+Stunner from FFII Pixel Remaster sprite.png|PR
+Stunner FFII psp.png|PSP/Mobile
+Stunner-ff2-gba.png|GBA
+Stunner from FFII PS sprite.png|PS
+Stunner-ff2-nes.png|NES
+</gallery>
+| location = [[Dreadnought (Final Fantasy II)|Dreadnought]], [[Fynn Castle]], [[Tropical Island]]
+
+Aquifer, Ultima Tome (Arcane Labyrinth)
+| type = 
+| formations = 
+| aiscript = 
+|recurring appearance=Stunner (enemy)
+}}
+The '''Stunner''' is a type of rodent-like enemy from ''[[Final Fantasy II]]''. It appears first on the [[Palamecia (Final Fantasy II)|Palamecian]] [[Dreadnought (Final Fantasy II)|Dreadnought]] and later in the [[Tropical Island]]; usually turning up in large packs of their own species or with [[Wererat (Final Fantasy II)|Wererats]]. Its physical attack may inflict the [[Paralysis]] status effect, effectively taking a character out of the fight. The best way to deal with a large group of Stunners is to attack quickly and thin out their numbers, lessening the possibility of the status effect becoming a significant problem.
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Wererat (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 020
+| psp next = Dead Head (Final Fantasy II)
+| psp next no = 
+| gba prev = Wererat (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 020
+| gba next = Dead Head (Final Fantasy II)
+| gba next no = 
+| ps prev = Wererat (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 020
+| ps next = Dead Head (Final Fantasy II)
+| ps next no = 
+| nes = Stunner
+| dsop = Stunner
+| ps = Stunner
+| gba = Stunner
+| psp = Stunner
+| psp location = [[Dreadnought (Final Fantasy II)|Dreadnought]], [[Fynn Castle]], [[Tropical Island]]
+| nes location = [[Dreadnought (Final Fantasy II)|Dreadnought]], [[Fynn Castle|Phin Castle]], [[Tropical Island|B.Mask Island]]
+| dsop location = 
+| ps location = [[Dreadnought (Final Fantasy II)|Dreadnought]], [[Fynn Castle]], [[Tropical Island]]
+| gba location = [[Dreadnought (Final Fantasy II)|Dreadnought]], [[Fynn Castle]], [[Tropical Island]]
+| psp rank = 3
+| psp hp = 100
+| psp mp = 0
+| psp attack = 17
+| psp defense = 17
+| psp magic defense = 2 - 50
+| psp accuracy = 2 - 65
+| psp evasion = 1 - 30
+| psp gil = 75 - 450
+| gba rank = 3
+| gba hp = 100
+| gba mp = 0
+| gba attack = 17
+| gba defense = 17
+| gba magic defense = 2 - 50
+| gba accuracy = 2 - 65
+| gba evasion = 1 - 30
+| gba gil = 75 - 450
+| ps rank = 3
+| ps hp = 100
+| ps mp = 0
+| ps attack = 17
+| ps defense = 17
+| ps magic defense = 2 - 50%
+| ps accuracy = 2 - 65%
+| ps evasion = 1 - 30%
+| ps gil = 50 - 300
+| nes rank = 3
+| nes hp = 100
+| nes mp = 0
+| nes attack = 17
+| nes defense = 17
+| nes magic defense = 2 - 50%
+| nes accuracy = 2 - 65%
+| nes evasion = 1 - 30%
+| nes gil = 50 - 300
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = 
+| ps ice = 
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = 
+| nes ice = 
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = None
+| psp abilities = Normal Attack may cause [[Paralysis]].
+| gba drop = None
+| gba abilities = Normal attack may cause [[Paralysis]].
+| ps drop = 
+| ps abilities = Normal attack may cause [[Paralysis]].
+| dsop drop = 
+| dsop abilities = 
+| nes drop = None
+| nes abilities = Normal attack may cause [[Paralysis]].
+}}
+
+==Other appearances==
+===''[[Final Fantasy Brave Exvius]]''===
+[[File:Stunner from FFBE enemy sprite.png|thumb|150x150px]]
+The Stunner appears as an enemy encountered during the ''Final Fantasy II'' event "The Dreadnought", though it uses the same sprite as Stunners encountered outside of ''II'' content rather than being based on the ''II'' enemy. 
+{{clear}}
+
+== Related enemies ==
+* [[Wererat (Final Fantasy II)|Wererat]]
+
+[[de:Narko-Ratte]]
+[[it:Ratto ligneo (Final Fantasy II)]]
+[[Category:Enemies in Final Fantasy II]]
+

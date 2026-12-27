@@ -1,0 +1,141 @@
+{{DISPLAYTITLE:Mantis King (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Mantis King
+| japanese = マンティスキング
+| romaji = Mantisukingu
+| lit = 
+| image = <gallery>
+Mantis King from FFII Pixel Remaster sprite.png|PR
+Mantisking-ff2-psp.png|PSP/Mobile
+MantisKing-ff2-gba.png|GBA
+Mantis King from FFII PS sprite.png|PS
+MantisKing-ff2-nes.png|NES
+</gallery>
+| location = World Map after obtaining [[Ultima (ability)|Ultima]]: [[Mysidia (Final Fantasy II)|Mysidia]]
+| type = 
+| formations = 
+| aiscript = 
+}}
+The '''Mantis King''' is an enemy from ''[[Final Fantasy II]]''. It is a relatively rare and hard-hitting enemy that appears east of [[Mysidia (Final Fantasy II)|Mysidia]] after the events at the [[Mysidian Tower]], along with multiple [[Killer Mantis (Final Fantasy II)|Killer Mantises]]. It's also a good training target, as this monster can be dispatched easily with a high-level [[Blizzard (ability)|Blizzard]] spell and yields a large amount of gil upon defeat. It can also rarely drop [[Cat Claws#Final Fantasy II|Cat Claws]], the strongest dagger in the game, long before it can be obtained in the [[Jade Passage]].
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Killer Mantis (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 088
+| psp next = Mantis Devil (Final Fantasy II)
+| psp next no = 
+| gba prev = Killer Mantis (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 088
+| gba next = Mantis Devil (Final Fantasy II)
+| gba next no = 
+| ps prev = Killer Mantis (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 088
+| ps next = Mantis Devil (Final Fantasy II)
+| ps next no = 
+| ps = Mantis King
+| gba = Mantis King
+| psp = Mantis King
+| psp location = World Map after obtaining [[Ultima (ability)|Ultima]]: [[Mysidia (Final Fantasy II)|Mysidia]]
+| nes location = World Map after obtaining [[Ultima (ability)|Ultima]]: [[Mysidia (Final Fantasy II)|Mysidia]]
+| dsop location = 
+| ps location = World Map after obtaining [[Ultima (ability)|Ultima]]: [[Mysidia (Final Fantasy II)|Mysidia]]
+| gba location = World Map after obtaining [[Ultima (ability)|Ultima]]: [[Mysidia (Final Fantasy II)|Mysidia]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 6
+| gba hp = 1,140
+| gba mp = 0
+| gba attack = 85
+| gba defense = 70
+| gba magic defense = 5 - 40
+| gba accuracy = 7 - 80
+| gba evasion = 1 - 70
+| gba gil = 3,000 - 15,000
+| ps rank = 6
+| ps hp = 1,140
+| ps mp = 0
+| ps attack = 85
+| ps defense = 70
+| ps magic defense = 5 - 40%
+| ps accuracy = 7 - 80%
+| ps evasion = 1 - 70%
+| ps gil = 2,000 - 10,000
+| nes rank = 6
+| nes hp = 1,140
+| nes mp = 0
+| nes attack = 85
+| nes defense = 70
+| nes magic defense = 5 - 40%
+| nes accuracy = 7 - 80%
+| nes evasion = 1 - 70%
+| nes gil = 2,000 - 10,000
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = Weak
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = 
+| ps ice = Weak
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = 
+| nes ice = Weak
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = 
+| psp abilities = None
+| gba drop = [[Phoenix Down]], [[Ether]], [[Mallet (item)|Mallet]], Mythril Mirror, [[Cat Claws]]
+| gba abilities = None
+| ps drop = [[Phoenix Down]], [[Ether]], [[Mallet (item)|Mallet]], Mythril Mirror, [[Cat Claws]]
+| ps abilities = None
+| dsop drop = 
+| dsop abilities = 
+| nes drop = [[Phoenix Down|FenixDn]], [[Ether]], [[Mallet (item)|Mallet]], Mirror, [[Cat Claws]]
+| nes abilities = None
+}}
+
+== Gallery ==
+<gallery>
+Amano Killer Mantis FFII (color).jpg|Concept art.
+</gallery>
+
+== Etymology ==
+{{Etym|Mantis}}
+
+== Related enemies ==
+*[[Killer Mantis (Final Fantasy II)|Killer Mantis]]
+*[[Mantis Devil (Final Fantasy II)|Mantis Devil]]
+
+[[de:Mantis-König (FFII)]]
+[[Category:Enemies in Final Fantasy II]]
+

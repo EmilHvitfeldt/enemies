@@ -1,0 +1,197 @@
+{{DISPLAYTITLE:Adamantoise (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Adamantoise
+| japanese = アダマンタイマイ
+| romaji = Adamantaimai
+| lit = 
+| image = <gallery>
+Adamantoise from FFII Pixel Remaster battle sprite.png|PR
+Ffiiadamantoise psp.png|PSP/Mobile
+Adamantoise-ff2-gba.png|GBA
+Adamantoise PS II.png|PS
+Adamant-ff2-nes.png|NES
+</gallery>
+| sprite = [[File:Adamantoise-NES-map.png|Field sprite for the NES version.]] [[File:FFII PS - Adamantoise-map.png|Field sprite for the PS version.]] [[File:Adamantoise-map.png|Field sprite for the PSP and iOS versions.]] [[File:Adamantoise from FFII Pixel Remaster sprite.png|Field sprite from ''Pixel Remaster'']]
+| location = [[Snow Cave (Final Fantasy II)|Snow Cave]], [[Kashuan|Kashuan Keep]], [[Deist Cavern (Final Fantasy II)|Deist Cavern]], [[Fynn Castle]]
+
+Aquifer, Cave, Wyverns (Arcane Labyrinth)
+| type = Boss
+| formations = 
+| aiscript = 
+| recurring appearance=Adamantoise
+}}
+
+The '''Adamantoise''' is a boss from ''[[Final Fantasy II]]''. It is found in the [[Snow Cave (Final Fantasy II)|Snow Cave]], guarding the [[Goddess's Bell]]. It later appears as a regular [[random encounter]].
+
+This enemy is the focal point of the Aquifer floor of the Arcane Labyrinth: in order to solve the puzzle of that room, the player must defeat one. Only one adamantoise can be met in this room as a random encounter.
+
+==Stats==
+{{infobox enemy stats FFII
+| pr prev = Phorusracos (Final Fantasy II)
+| pr prev no = 011
+| pr bestiary = 012
+| pr next = Land Turtle (Final Fantasy II)
+| pr next no = 013
+| psp prev = Phorusracos (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 012
+| psp next = Land Turtle (Final Fantasy II)
+| psp next no = 
+| gba prev = Phorusracos (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 012
+| gba next = Land Turtle (Final Fantasy II)
+| gba next no = 
+| ps prev = Phorusracos (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 012
+| ps next = Land Turtle (Final Fantasy II)
+| ps next no = 
+| ps = Adamantoise
+| gba = Adamantoise
+| psp = Adamantoise
+| psp location = [[Snow Cave (Final Fantasy II)|Snow Cave]], [[Kashuan|Kashuan Keep]], [[Deist Cavern (Final Fantasy II)|Deist Cavern]], [[Fynn Castle]]
+| nes location = [[Snow Cave (Final Fantasy II)|Snow Cave]], [[Kashuan|Kashuon]], [[Deist Cavern (Final Fantasy II)|Dist Cave]], [[Fynn Castle|Phin Castle]]
+| dsop location = 
+| ps location = [[Snow Cave (Final Fantasy II)|Snow Cave]], [[Kashuan|Kas'ion Ruins]], [[Deist Cavern (Final Fantasy II)|Deist Cave]], [[Fynn Castle]]
+| gba location = [[Snow Cave (Final Fantasy II)|Snow Cave]]<br>[[Kashuan|Kashuan Keep]]<br>[[Deist Cavern (Final Fantasy II)|Deist Cavern]]<br>[[Fynn Castle]]
+| psp rank = 5
+| psp hp = 675
+| psp mp = 0
+| psp attack = 45
+| psp defense = 60
+| psp magic defense = 1 - 50
+| psp accuracy = 2 - 75
+| psp evasion = 0 - 0
+| psp gil = 300 - 750
+| gba rank = 5
+| gba hp = 675
+| gba mp = 0
+| gba attack = 45
+| gba defense = 60
+| gba magic defense = 1 - 50
+| gba accuracy = 2 - 75
+| gba evasion = 0 - 0
+| gba gil = 300 - 750
+| ps rank = 5
+| ps hp = 450
+| ps mp = 0
+| ps attack = 50
+| ps defense = 60
+| ps magic defense = 1 - 50%
+| ps accuracy = 1 - 75%
+| ps evasion = 0 - 0%
+| ps gil = 200 - 500
+| nes rank = 5
+| nes hp = 450
+| nes mp = 0
+| nes attack = 50
+| nes defense = 60
+| nes magic defense = 1 - 50%
+| nes accuracy = 2 - 75%
+| nes evasion = 0 - 0%
+| nes gil = 200 - 500
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = Weak
+| gba lightning = Resist
+| gba poison = Resist
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = 
+| ps ice = Weak
+| ps lightning = Resist
+| ps poison = Resist
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = 
+| nes ice = Weak
+| nes lightning = Resist
+| nes poison = Resist
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = [[Diamond Shield (Final Fantasy II)|Diamond Shield]]
+| psp abilities = None
+| gba drop = [[Diamond Shield (Final Fantasy II)|Diamond Shield]]
+| gba abilities = None
+| ps drop = [[Diamond Shield (Final Fantasy II)|Diamond Shield]]
+| ps abilities = None
+| dsop drop = 
+| dsop abilities = 
+| nes drop = [[Diamond Shield (Final Fantasy II)|Diamond Shield]]
+| nes abilities = None
+| pr = Adamantoise
+| pr type = Dragon<br>Earth
+| pr location = 
+| pr rank = 5
+| pr hp = 675
+| pr mp = 0
+| pr attack = 45
+| pr defense = 60
+| pr magic defense = 1 - 50%
+| pr accuracy = 2 - 75%
+| pr evasion = 0 - 0%
+| pr gil = 300 - 750
+| pr fire = 
+| pr ice = Weak
+| pr lightning = Resist
+| pr poison = Resist
+| pr psychic = 
+| pr instant death = 
+| pr changeable = 
+| pr spectral = 
+| pr drop = [[Diamond Shield#Final Fantasy II|Diamond Shield]]
+| pr abilities = 
+}}
+
+== Battle ==
+Adamantoise is weak to [[Ice (element)|Ice]] and boasts incredibly high Defense, so melee fighters will have a difficult time inflicting any damage.
+
+=== Strategy ===
+It is best to use a [[Blizzard (ability)#Final Fantasy II|Blizzard]] spell to defeat it. If no party member can currently cast Blizzard, there is a [[Treasure chest (object)|treasure chest]] earlier in the [[Snow Cave (Final Fantasy II)|Snow Cave]] containing the spell. Alternatively, the [[Antarctic Wind]] found in the [[Snow Cave (Final Fantasy II)|Snow Cave]] will kill it in one use.
+
+The player can also use the [[Ancient Sword (Final Fantasy II)|Ancient Sword]] found in the Snow Cave to inflict [[Curse (status)|Curse]] on the Adamantoise, drastically reducing its Attack and Defense to the point where it poses little harm and even a weaker attacker can inflict reliable damage.
+
+== Other appearances ==
+=== ''[[Final Fantasy Record Keeper]]'' ===
+[[File:FFRK Adamantoise FFII.png|right|50px]]
+Adamantoise from ''Final Fantasy II'' appears as an enemy.
+{{clear}}
+
+== Behind the scenes ==
+In the PlayStation ''[[Final Fantasy Origins|Origins]]'' port, the Adamantoise's color scheme was switched with the [[Land Turtle (Final Fantasy II)|Land Turtle]]. This persisted until ''[[Final Fantasy Pixel Remaster|Pixel Remaster]]'' gave both new sprites that use their original colors.
+
+== Gallery ==
+<gallery>
+FF2 Adamantoise Artwork.png|[[Final Fantasy II concept art|Artwork]] by [[Yoshitaka Amano]].
+</gallery>
+
+== Etymology ==
+Adamantoise is a portmanteau of "[[Adamantite (item)|adamantite]]" and "tortoise".
+
+{{Etym|Adamantite}}
+
+== Related enemies ==
+* [[Land Turtle (Final Fantasy II)|Land Turtle]]
+* [[Gil Snapper (Final Fantasy II)|Gil Snapper]]
+
+
+[[de:Adaman Taimai (FFII)]]
+[[it:Adamanthart (Final Fantasy II)]]
+[[Category:Bosses in Final Fantasy II]]
+[[Category:Enemies in Final Fantasy II]]
+

@@ -1,0 +1,152 @@
+{{DISPLAYTITLE:Mine (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Mine
+| japanese = マイン
+| romaji = Main
+| lit = 
+| image = <gallery>
+Mine from FFII Pixel Remaster sprite.png|PR
+Mine-ff2-psp.png|PSP/Mobile
+Mine-ff2-gba.png|GBA
+Mine from FFII PS sprite.png|PS
+Mine-ff2-nes.png|NES
+</gallery>
+| location = [[Kashuan|Kashuan Keep]], [[Dreadnought (Final Fantasy II)|Dreadnought]]<br/>World Map: [[Mysidia (Final Fantasy II)|Mysidia]], Southern Point
+
+Sunfire (Arcane Labyrinth)
+| type = 
+| formations = 
+| aiscript = 
+}}
+The '''Mine''' is an enemy from ''[[Final Fantasy II]]''. A step up from the [[Grenade (Final Fantasy II)|Grenade]], it has triple the [[HP (stat)|HP]] and a higher level self-destruct move, '''Self-Destruct V'''. A group of Mines guard a treasure chest containing Golden Armor on the fifth floor of [[Kashuan|Kashuan Keep]]. It is highly recommended to defeat them in one blow using [[Thunder (ability)|Bolt]] or [[Fire (ability)|Fire]] spells, if they are leveled up enough, or strong physical attacks. They are otherwise not too big of a threat to a well-leveled party.
+
+The bestiary entry for Mine may be [[Permanently missable content|permanently missed]] in versions without the Arcane Labyrinth if they all Self-Destruct during the Kashuan Keep treasure chest encounter, and the player does not slay any on the world map before acquiring the [[Ultima (Final Fantasy II)|Ultima Tome]].
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Grenade (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 101
+| psp next = Bomb (Final Fantasy II)
+| psp next no = 
+| gba prev = Grenade (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 101
+| gba next = Bomb (Final Fantasy II)
+| gba next no = 
+| ps prev = Grenade (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 101
+| ps next = Bomb (Final Fantasy II)
+| ps next no = 
+| nes = Mine
+| dsop = Mine
+| ps = Mine
+| gba = Mine
+| psp = Mine
+| psp location = [[Kashuan|Kashuan Keep]], [[Dreadnought (Final Fantasy II)|Dreadnought]]<br/>World Map: [[Mysidia (Final Fantasy II)|Mysidia]], Southern Point
+| nes location = [[Kashuan|Kashuon Keep]], [[Dreadnought (Final Fantasy II)|Warship]]<br/>World Map: [[Mysidia (Final Fantasy II)|Mysidia]], Southern Point
+| dsop location = 
+| ps location = [[Kashuan|Kas'ion Keep]], [[Dreadnought (Final Fantasy II)|Dreadnought]]<br/>World Map: [[Mysidia (Final Fantasy II)|Mysidia]], Southern Point
+| gba location = [[Kashuan|Kashuan Keep]], [[Dreadnought (Final Fantasy II)|Dreadnought]]<br/>World Map: [[Mysidia (Final Fantasy II)|Mysidia]], Southern Point
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 3
+| gba hp = 190
+| gba mp = 30
+| gba attack = 35
+| gba defense = 25
+| gba magic defense = 3 - 40
+| gba accuracy = 2 - 70
+| gba evasion = 0 - 0
+| gba gil = 37 - 300
+| ps rank = 3
+| ps hp = 190
+| ps mp = 30
+| ps attack = 35
+| ps defense = 25
+| ps magic defense = 3 - 40%
+| ps accuracy = 2 - 70%
+| ps evasion = 0 - 00%
+| ps gil = 25 - 200
+| nes rank = 3
+| nes hp = 190
+| nes mp = 30
+| nes attack = 35
+| nes defense = 25
+| nes magic defense = 3 - 40%
+| nes accuracy = 2 - 70%
+| nes evasion = 0 - 00%
+| nes gil = 25 - 200
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = Weak
+| gba ice = 
+| gba lightning = Weak
+| gba poison = 
+| gba body = Resist
+| gba death = 
+| gba matter = 
+| gba mind = Resist
+| ps fire = Weak
+| ps ice = 
+| ps lightning = Weak
+| ps poison = 
+| ps body = Resist
+| ps death = 
+| ps matter = 
+| ps mind = Resist
+| nes fire = Weak
+| nes ice = 
+| nes lightning = Weak
+| nes poison = 
+| nes body = Resist
+| nes death = 
+| nes matter = 
+| nes mind = Resist
+| psp drop = 
+| psp abilities = [[Self-Destruct|Self-Destruct V]]
+| gba drop = Nothing
+| gba abilities = [[Self-Destruct|Self-Destruct V]]
+| ps drop = Nothing
+| ps abilities = [[Self-Destruct|Self-Destruct 5]]
+| dsop drop = 
+| dsop abilities = [[Self-Destruct|Self-Destruct V]]
+| nes drop = Nothing
+| nes abilities = [[Self-Destruct|Explode5]]
+}}
+
+== Other appearances ==
+=== ''[[Final Fantasy Brave Exvius]]'' ===
+[[File:FFBE Mine Sprite.png|right]]
+{{Enemy section|Final Fantasy Brave Exvius}}
+{{clear}}
+
+== Gallery ==
+<gallery>
+FFII iPod Self Destruct V.png|Self Destruct V
+</gallery>
+
+== Related enemies ==
+* [[Balloon (Final Fantasy II)|Balloon]]
+* [[Grenade (Final Fantasy II)|Grenade]]
+* [[Bomb (Final Fantasy II)|Bomb]]
+* [[Puroboros (Final Fantasy II)|Puroboros]]
+
+[[de:Mine]]
+[[it:Mina (Final Fantasy II)]]
+[[Category:Enemies in Final Fantasy II]]
+

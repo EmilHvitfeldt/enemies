@@ -1,0 +1,156 @@
+{{DISPLAYTITLE:Bomb (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Bomb
+| japanese = ボム
+| romaji = Bomu
+| lit = 
+| image = <gallery>
+Bomb from FFII Pixel Remaster sprite.png|PR
+Bomb-ff2-psp.png|PSP/Mobile
+Bomb-ff2-gba.png|GBA
+Bomb PS II.png|PS
+Bomb-ff2-nes.png|NES
+</gallery>
+| location = [[Cave of Mysidia]], [[Mysidian Tower]], [[Cyclone (Final Fantasy II)|Cyclone]], [[Pandaemonium (Final Fantasy II)|Pandaemonium]]<br>World Map: Southern Point, [[Mysidia (Final Fantasy II)|Mysidia]], [[Dreadnought (Final Fantasy II)|Dreadnought]], [[Poft]]
+
+Fire, Sorcery, Miasma, Dragoons (Arcane Labyrinth)
+| type = 
+| formations = 
+| aiscript = 
+|recurring appearance=Bomb (creature)
+}}
+
+The '''Bomb''' is an enemy from ''[[Final Fantasy II]]''. Bombs can be difficult to defeat without triggering their [[Self-Destruct|Self-Destruct VII]] attack. To avoid this attack, the player should attempt a one-hit KO, using a high level [[Fire (ability)|Fire]] or [[Thunder (ability)|Thunder]] spell.
+
+Oddly, Bombs are weakest against [[Fire (element)|Fire]]. In most games, casting Fire on a Bomb either does minimal damage or heals it. This could be due in part to its explosive nature; perhaps, using a Fire-elemental spell would ignite it faster.
+
+A squad of Bombs guard a [[Treasure chest (object)|treasure chest]] containing an [[Ogrekiller (Final Fantasy II)|Ogrekiller]] on the B3 level of the [[Mysidia Cave]].
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Mine (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 102
+| psp next = Soldier (Final Fantasy II)
+| psp next no = 
+| gba prev = Mine (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 102
+| gba next = Soldier (Final Fantasy II)
+| gba next no = 
+| ps prev = Mine (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 102
+| ps next = Soldier (Final Fantasy II)
+| ps next no = 
+| ps = Bomb
+| gba = Bomb
+| psp = Bomb
+| psp location = [[Cave of Mysidia]], [[Mysidian Tower]], [[Cyclone (Final Fantasy II)|Cyclone]], [[Pandaemonium (Final Fantasy II)|Pandaemonium]]<br>World Map: Southern Point, [[Mysidia (Final Fantasy II)|Mysidia]], [[Dreadnought (Final Fantasy II)|Dreadnought]], [[Poft]]
+| nes location = [[Cave of Mysidia|Mysidia Cave]], [[Mysidian Tower|Mysidia Tower]], [[Cyclone (Final Fantasy II)|Whirlwind]], [[Pandaemonium (Final Fantasy II)|Pandemonium]]<br>World Map: Southern Point, [[Mysidia (Final Fantasy II)|Mysidia]], [[Dreadnought (Final Fantasy II)|Warship]], [[Poft]]
+| dsop location = 
+| ps location = [[Cave of Mysidia|Mysidia Cave]], [[Mysidian Tower]], [[Cyclone (Final Fantasy II)|Cyclone]], [[Pandaemonium (Final Fantasy II)|Pandaemonium]]<br>World Map: Southern Point, [[Mysidia (Final Fantasy II)|Mysidia]], [[Dreadnought (Final Fantasy II)|Dreadnought]], [[Poft]]
+| gba location = [[Cave of Mysidia]], [[Mysidian Tower]], [[Cyclone (Final Fantasy II)|Cyclone]], [[Pandaemonium (Final Fantasy II)|Pandaemonium]]<br>World Map: Southern Point, [[Mysidia (Final Fantasy II)|Mysidia]], [[Dreadnought (Final Fantasy II)|Dreadnought]], [[Poft]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 5
+| gba hp = 640
+| gba mp = 140
+| gba attack = 60
+| gba defense = 50
+| gba magic defense = 4 - 40
+| gba accuracy = 5 - 80
+| gba evasion = 0 - 0
+| gba gil = 450 - 900
+| ps rank = 5
+| ps hp = 640
+| ps mp = 140
+| ps attack = 60
+| ps defense = 50
+| ps magic defense = 4 - 40%
+| ps accuracy = 5 - 80%
+| ps evasion = 0 - 00%
+| ps gil = 300 - 600
+| nes rank = 5
+| nes hp = 640
+| nes mp = 140
+| nes attack = 60
+| nes defense = 50
+| nes magic defense = 4 - 40%
+| nes accuracy = 5 - 80%
+| nes evasion = 0 - 00%
+| nes gil = 300 - 600
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = Weak
+| gba ice = 
+| gba lightning = Weak
+| gba poison = 
+| gba body = Resist
+| gba death = 
+| gba matter = 
+| gba mind = Resist
+| ps fire = Weak
+| ps ice = 
+| ps lightning = Weak
+| ps poison = 
+| ps body = Resist
+| ps death = 
+| ps matter = 
+| ps mind = Resist
+| nes fire = Weak
+| nes ice = 
+| nes lightning = Weak
+| nes poison = 
+| nes body = Resist
+| nes death = 
+| nes matter = 
+| nes mind = Resist
+| psp drop = 
+| psp abilities = [[Self-Destruct|Self Destruct VII]]
+| gba drop = Nothing
+| gba abilities = [[Self-Destruct|Self Destruct VII]]
+| ps drop = Nothing
+| ps abilities = [[Self-Destruct|Self Destruct 7]]
+| dsop drop = 
+| dsop abilities = [[Self-Destruct|Self Destruct VII]]
+| nes drop = Nothing
+| nes abilities = [[Self-Destruct|Explode7]]
+}}
+
+== Gallery ==
+<gallery>
+FF2 Bomb Artwork.png|Artwork by [[Yoshitaka Amano]].
+Bomb (sketch) FFII.jpg|Sketch by [[Yoshitaka Amano]].
+FF2 Bomb Artwork (color).jpg|Colored artwork.
+FFII Self-Destruct7 PS.png|Self-Destruct7 (PSX).
+FFII Self-Destruct VII GBA.png|Self-Destruct VII (GBA).
+</gallery>
+
+== Etymology ==
+{{Etym|Bomb}}
+
+== Related enemies ==
+* [[Balloon (Final Fantasy II)|Balloon]]
+* [[Grenade (Final Fantasy II)|Grenade]]
+* [[Mine (Final Fantasy II)|Mine]]
+* [[Puroboros (Final Fantasy II)|Puroboros]]
+
+[[de:Bombe (FFII)]]
+[[it:Piros (Final Fantasy II)]]
+[[Category:Enemies in Final Fantasy II]]
+

@@ -1,0 +1,143 @@
+{{DISPLAYTITLE:Pit Fiend (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Pit Fiend
+| japanese = ピットフィーント
+| romaji = Pittofīnto
+| lit = 
+| image = <gallery>
+Pit Fiend from FFII Pixel Remaster sprite.png|PR
+Pitfiend-ff2-psp.png|PSP/Mobile
+PitFiend-ff2-gba.png|GBA
+Pit Fiend from FFII PS sprite.png|PS
+PitFiend-ff2-nes.png|NES
+</gallery>
+| location = [[Jade Passage]], World Map after obtaining [[Ultima (ability)|Ultima]]: [[Mysidia (Final Fantasy II)|Mysidia]]
+
+Arcane Labyrinth, Giant (Jade Passage)
+| type = 
+| formations = 
+| aiscript = 
+|recurring appearance=Pit Fiend
+}}
+The '''Pit Fiend''' is an enemy from ''[[Final Fantasy II]]''. Its repertoire includes a regular attack that causes [[Blind (status)|Blind]], and the spells [[Fire (ability)|Fire XVI]] and [[Stun (ability)|Stun XVI]], which causes [[Paralysis]]. 
+
+They should be the first enemy disposed of, as they can prove to be dangerous when paired with other enemies, especially if their Stun XVI spell connects on multiple party members. Physical attacks work just fine on these enemies, but avoid using any [[Fire (element)|Fire]] attacks, as they absorb them, or the [[Ice (element)|Ice]] element as they resist it.
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Imp (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 064
+| psp next = Malboro (Final Fantasy II)
+| psp next no = 
+| gba prev = Imp (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 064
+| gba next = Malboro (Final Fantasy II)
+| gba next no = 
+| ps prev = Imp (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 064
+| ps next = Malboro (Final Fantasy II)
+| ps next no = 
+| ps = Pit Fiend
+| gba = Pit Fiend
+| psp = Pit Fiend
+| psp location = [[Jade Passage]], World Map after obtaining [[Ultima (ability)|Ultima]]: [[Mysidia (Final Fantasy II)|Mysidia]]
+| nes location = [[Jade Passage|Jade]], World Map after obtaining [[Ultima (ability)|Ultima]]: [[Mysidia (Final Fantasy II)|Mysidia]]
+| dsop location = 
+| ps location = [[Jade Passage]], World Map after obtaining [[Ultima (ability)|Ultima]]: [[Mysidia (Final Fantasy II)|Mysidia]]
+| gba location = [[Jade Passage]], World Map after obtaining [[Ultima (ability)|Ultima]]: [[Mysidia (Final Fantasy II)|Mysidia]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 6
+| gba hp = 750
+| gba mp = 300
+| gba attack = 60
+| gba defense = 50
+| gba magic defense = 6 - 60
+| gba accuracy = 8 - 80
+| gba evasion = 1 - 65
+| gba gil = 2,250 - 3,000
+| ps rank = 6
+| ps hp = 750
+| ps mp = 300
+| ps attack = 60
+| ps defense = 50
+| ps magic defense = 6 - 60%
+| ps accuracy = 8 - 80%
+| ps evasion = 1 - 65%
+| ps gil = 1,500 - 2,000
+| nes rank = 6
+| nes hp = 750
+| nes mp = 300
+| nes attack = 60
+| nes defense = 50
+| nes magic defense = 6 - 60%
+| nes accuracy = 8 - 80%
+| nes evasion = 1 - 65%
+| nes gil = 1,500 - 2,000
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = Absorb
+| gba ice = Resist
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = Absorb
+| ps ice = Resist
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = Absorb
+| nes ice = Resist
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = 
+| psp abilities = [[Fire (ability)|Fire XVI]], [[Stun (ability)|Stun XVI]], normal attack may inflict [[Blind (status)|Blind]]
+| gba drop = None
+| gba abilities = [[Fire (ability)|Fire XVI]], [[Stun (ability)|Stun XVI]], normal attack may inflict [[Blind (status)|Blind]]
+| ps drop = None
+| ps abilities = [[Fire (ability)|Fire 16]], [[Stun (ability)|Stun 16]], normal attack may inflict [[Blind (status)|Blind]]
+| dsop drop = 
+| dsop abilities = Fire XVI, Stun XVI
+| nes drop = None
+| nes abilities = [[Fire (ability)|Fire16]], [[Stun (ability)|Stun16]], normal attack may inflict [[Blind (status)|Blind]]
+}}
+
+==Etymology==
+{{Etym|Pit fiend}}
+
+{{etym|Fiend}}
+
+== Related enemies ==
+* [[Imp (Final Fantasy II)|Imp]]
+* [[Mini Satana (Final Fantasy II)|Mini Satana]]
+
+[[de:Grubenteufel (FFII)]]
+[[Category:Enemies in Final Fantasy II]]
+

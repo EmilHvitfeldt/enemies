@@ -1,0 +1,137 @@
+{{DISPLAYTITLE:Dead Head (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Dead Head
+| japanese = デッドヘッド
+| romaji = Deddoheddo
+| lit = 
+| image = <gallery>
+Dead Head from FFII Pixel Remaster sprite.png|PR
+Deadhead-ff2-psp.png|PSP/Mobile
+DeadHead-ff2-gba.png|GBA
+Floating Skull PS II.png|PS
+DeadHead-ff2-nes.png|NES
+</gallery>
+| location = [[Snow Cave (Final Fantasy II)|Snow Cave]], [[Kashuan|Kashuan Keep]], Around [[Kashuan]]
+
+Mythril, Tracking, Candelabra, Sunfire, Goddess' bell (Arcane Labyrinth)
+| type = 
+| formations = 
+| aiscript = 
+}}
+The '''Dead Head''', also known as the '''Floating Skull''', is an enemy encountered in ''[[Final Fantasy II]]''. Though they often show up in groups with other foes, Dead Heads are simple enemies with low HP and no abilities beyond standard physical attacks. As [[Undead]] enemies, they are vulnerable to the [[Fire (ability)|Fire]], [[Cure (ability)|Cure]], and [[Raise|Life]] spells. If the player has any [[Final Fantasy II items#Garlic|Garlic]] or [[Final Fantasy II items#Hellfire|Hellfires]], they can also be used to effectively clear out groups of Dead Heads.
+
+In the Mythril room of the Arcane Labyrinth, this monster appears only after the mission of the room is started and the player checks the wells. Dead Heads appear in wells that don't contain Mythril.
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Stunner (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 021
+| psp next = Skull (Final Fantasy II)
+| psp next no = 
+| gba prev = Stunner (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 021
+| gba next = Skull (Final Fantasy II)
+| gba next no = 
+| ps prev = Stunner (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 021
+| ps next = Skull (Final Fantasy II)
+| ps next no = 
+| ps = Floating Skull
+| gba = Dead Head
+| psp = Dead Head
+| psp location = [[Snow Cave (Final Fantasy II)|Snow Cave]], [[Kashuan|Kashuan Keep]], Around [[Kashuan]]
+| nes location = [[Snow Cave (Final Fantasy II)|Snow Cave]], [[Kashuan|Kas'ion Ruins]]<br>World Map: [[Kashuan|Kas'ion Ruins]]
+| dsop location = 
+| ps location = [[Snow Cave (Final Fantasy II)|Snow Cave]], [[Kashuan|Kas'ion Ruins]]<br>World Map: [[Kashuan|Kas'ion Ruins]]
+| gba location = [[Snow Cave (Final Fantasy II)|Snow Cave]], [[Kashuan|Kashuan Keep]], Around [[Kashuan]]
+| psp rank = 2
+| psp hp = 45
+| psp mp = 0
+| psp attack = 17
+| psp defense = 9
+| psp magic defense = 2 - 40
+| psp accuracy = 1 - 60
+| psp evasion = 1 - 20
+| psp gil = 9 - 75
+| gba rank = 2
+| gba hp = 45
+| gba mp = 0
+| gba attack = 17
+| gba defense = 9
+| gba magic defense = 2 - 40
+| gba accuracy = 1 - 60
+| gba evasion = 1 - 20
+| gba gil = 9 - 75
+| ps rank = 2
+| ps hp = 45
+| ps mp = 0
+| ps attack = 17
+| ps defense = 9
+| ps magic defense = 2 - 40%
+| ps accuracy = 1 - 60%
+| ps evasion = 1 - 20%
+| ps gil = 6 - 50
+| nes rank = 2
+| nes hp = 45
+| nes mp = 0
+| nes attack = 17
+| nes defense = 9
+| nes magic defense = 2 - 40%
+| nes accuracy = 1 - 60%
+| nes evasion = 1 - 20%
+| nes gil = 6 - 50
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = Weak
+| gba ice = Resist
+| gba lightning = 
+| gba poison = 
+| gba body = Resist
+| gba death = Absorb
+| gba matter = 
+| gba mind = Resist
+| ps fire = Weak
+| ps ice = Resist
+| ps lightning = 
+| ps poison = 
+| ps body = Resist
+| ps death = Absorb
+| ps matter = 
+| ps mind = Resist
+| nes fire = Weak
+| nes ice = Resist
+| nes lightning = 
+| nes poison = 
+| nes body = Resist
+| nes death = Absorb
+| nes matter = 
+| nes mind = Resist
+| psp drop = None
+| psp abilities = None
+| gba drop = None
+| gba abilities = None
+| ps drop = None
+| ps abilities = None
+| dsop drop = 
+| dsop abilities = 
+| nes drop = None
+| nes abilities = None
+}}
+
+== Related enemies ==
+* [[Skull (Final Fantasy II)|Skull]]
+
+[[de:Totenschädel]]
+[[es:Cabeza vil (Final Fantasy II)]]
+[[Category:Enemies in Final Fantasy II]]
+

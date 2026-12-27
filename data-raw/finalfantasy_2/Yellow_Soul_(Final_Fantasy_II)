@@ -1,0 +1,140 @@
+{{DISPLAYTITLE:Yellow Soul (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Yellow Soul
+| japanese = イエローソウル
+| romaji = Ierōsouru
+| lit = 
+| image = <gallery>
+Yellow Soul from FFII Pixel Remaster sprite.png|PR
+FFII - Yellowsoul PSP.png|PSP/Mobile
+YellowSoul-ff2-gba.png|GBA
+Howler from FFII PS sprite.png|PS
+YellowSoul-ff2-nes.png|NES
+</gallery>
+| location = [[Deist Cavern (Final Fantasy II)|Deist Cavern]], [[Cave of Mysidia]], [[Mysidian Tower]] 
+
+Sorcery, Soul (Arcane Labyrinth)
+| type = 
+| formations = 
+| aiscript = 
+}}
+The '''Yellow Soul''', also known as the '''Howler''', is an enemy from ''[[Final Fantasy II]]''. Like all Souls, it absorbs all magic elements. Fortunately, weapon attacks will deplete their meager [[HP (stat)|HP]] in one shot. A decently-leveled non-elemental spell, such as [[Holy (ability)|Holy]], can wipe out an entire group with one cast. The Yellow Soul favors the [[Fire (ability)|Fire V]] spell over its weak physical attack.
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Green Soul (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 082
+| psp next = Vampire Girl
+| psp next no = 
+| gba prev = Green Soul (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 082
+| gba next = Vampire Girl
+| gba next no = 
+| ps prev = Green Soul (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 082
+| ps next = Vampire Girl
+| ps next no = 
+| ps = Howler
+| gba = Yellow Soul
+| psp = Yellow Soul
+| psp location = [[Deist Cavern (Final Fantasy II)|Deist Cavern]], [[Cave of Mysidia]], [[Mysidian Tower]]
+| nes location = [[Deist Cavern (Final Fantasy II)|Dist Cave]], [[Cave of Mysidia|Mysidia Cave]], [[Mysidian Tower|Mysidia Tower]]
+| dsop location = 
+| ps location = [[Deist Cavern (Final Fantasy II)|Deist Cave]], [[Cave of Mysidia|Mysidia Cave]], [[Mysidian Tower]]
+| gba location = [[Deist Cavern (Final Fantasy II)|Deist Cavern]], [[Cave of Mysidia]], [[Mysidian Tower]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 4
+| gba hp = 20
+| gba mp = 80
+| gba attack = 35
+| gba defense = 25
+| gba magic defense = 3 - 40
+| gba accuracy = 1 - 70
+| gba evasion = 1 - 40
+| gba gil = 150 - 600
+| ps rank = 4
+| ps hp = 20
+| ps mp = 80
+| ps attack = 35
+| ps defense = 25
+| ps magic defense = 3 - 40%
+| ps accuracy = 1 - 70%
+| ps evasion = 1 - 40%
+| ps gil = 100 - 400
+| nes rank = 4
+| nes hp = 20
+| nes mp = 80
+| nes attack = 35
+| nes defense = 25
+| nes magic defense = 3 - 40%
+| nes accuracy = 1 - 70%
+| nes evasion = 1 - 40%
+| nes gil = 100 - 400
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = Absorb
+| gba ice = Absorb
+| gba lightning = Absorb
+| gba poison = Absorb
+| gba body = Absorb
+| gba death = Absorb
+| gba matter = Absorb
+| gba mind = Absorb
+| ps fire = Absorb
+| ps ice = Absorb
+| ps lightning = Absorb
+| ps poison = Absorb
+| ps body = Absorb
+| ps death = Absorb
+| ps matter = Absorb
+| ps mind = Absorb
+| nes fire = Absorb
+| nes ice = Absorb
+| nes lightning = Absorb
+| nes poison = Absorb
+| nes body = Absorb
+| nes death = Absorb
+| nes matter = Absorb
+| nes mind = Absorb
+| psp drop = 
+| psp abilities = [[Fire (ability)|Fire V]]
+| gba drop = Nothing
+| gba abilities = [[Fire (ability)|Fire V]]
+| ps drop = Nothing
+| ps abilities = [[Fire (ability)|Fire 5]]
+| dsop drop = 
+| dsop abilities = Fire V
+| nes drop = Nothing
+| nes abilities = [[Fire (ability)|Fire5]]
+}}
+
+== Etymology ==
+{{Etym|Soul}}
+
+== Related enemies ==
+* [[Red Soul (Final Fantasy II)|Red Soul]]
+* [[Green Soul (Final Fantasy II)|Green Soul]]
+* [[Dark Soul (Final Fantasy II)|Dark Soul]]
+
+[[de:Feuergeist]]
+[[it:Anima gialla]]
+[[Category:Enemies in Final Fantasy II]]
+

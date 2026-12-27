@@ -1,0 +1,142 @@
+{{DISPLAYTITLE:Land Ray (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Land Ray
+| japanese = ランドレイ
+| romaji = Randorei
+| lit = 
+| image = <gallery>
+Land Ray from FFII Pixel Remaster sprite.png|PR
+Land Ray FFII PSP.png|PSP/Mobile
+LandRay-ff2-gba.png|GBA
+Sand Ray from FFII PS sprite.png|PS
+LandRay-ff2-nes.png|NES
+</gallery>
+| location = World Map (Great Desert)
+Desert, Oasis (Arcane Labyrinth)
+| type = 
+| formations = 
+| aiscript = 
+}}
+The '''Land Ray''', also known as the '''Sand Ray''', is an enemy from ''[[Final Fantasy II]]''. While not possessing any special abilities, it is a powerful enemy that can inflict [[Paralysis|Stun]] with its physical attacks, and can easily wipe out an unwary player. It is highly advised therefore to avoid going towards the desert at any cost until necessary. At that point, they will become much easier to defeat.
+
+In the versions without the Arcane Labyrinth, the enemy is only fought on the [[world map]], and once the [[Cyclone (Final Fantasy II)|Cyclone]] appears and the formations change, the Land Ray can no longer be fought. This makes it a missable enemy from the [[Bestiary (Final Fantasy II)|Bestiary]].
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Sea Dragon (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 054
+| psp next = Manta Ray
+| psp next no = 
+| gba prev = Sea Dragon (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 054
+| gba next = Manta Ray
+| gba next no = 
+| ps prev = Sea Dragon (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 054
+| ps next = Manta Ray
+| ps next no = 
+| ps = Sand Ray
+| gba = Land Ray
+| psp = Land Ray
+| psp location = World Map (Great Desert)
+| nes location = World Map (Great Desert)
+| dsop location = 
+| ps location = World Map (Great Desert)
+| gba location = World Map (Great Desert)
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 5
+| gba hp = 450
+| gba mp = 0
+| gba attack = 40
+| gba defense = 40
+| gba magic defense = 3 - 50
+| gba accuracy = 4 - 75
+| gba evasion = 1 - 50
+| gba gil = 450 - 900
+| ps rank = 5
+| ps hp = 450
+| ps mp = 0
+| ps attack = 40
+| ps defense = 40
+| ps magic defense = 3 - 50%
+| ps accuracy = 4 - 75%
+| ps evasion = 1 - 50%
+| ps gil = 300 - 600
+| nes rank = 5
+| nes hp = 450
+| nes mp = 0
+| nes attack = 40
+| nes defense = 40
+| nes magic defense = 3 - 50%
+| nes accuracy = 4 - 75%
+| nes evasion = 1 - 50%
+| nes gil = 300 - 600
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = 
+| ps ice = 
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = 
+| nes ice = 
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = 
+| psp abilities = Normal attacks may cause [[Paralysis|Stun]].
+| gba drop = Nothing
+| gba abilities = Normal attacks may cause [[Paralysis|Stun]].
+| ps drop = Nothing
+| ps abilities = Normal attacks may cause [[Paralysis|Stun]].
+| dsop drop = 
+| dsop abilities = 
+| nes drop = Nothing
+| nes abilities = Normal attacks may cause [[Paralysis|Stun]].
+}}
+
+== Gallery ==
+<gallery>
+Amano Sand Ray FFII.jpg|Artwork by Yoshitaka Amano.
+Amano Sand Ray FFII (color).jpg|Artwork colored.
+</gallery>
+
+== Related enemies ==
+* [[Manta Ray]]
+* [[Flying Ray]]
+
+[[de:Landrochen]]
+[[Category:Enemies in Final Fantasy II]]
+

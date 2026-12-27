@@ -1,0 +1,188 @@
+{{DISPLAYTITLE:Snowman (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Snowman
+| japanese = スノーマン
+| romaji = Sunōman
+| lit = 
+| image = <gallery>
+Snowman from FFII Pixel Remaster sprite.png|PR
+Snowman FFII psp.png|PSP/Mobile
+Snowman-ff2-gba.png|GBA
+Yeti from FFII PS sprite.png|PS
+Snowman-ff2-nes.png|NES
+</gallery>
+| location = Snow Plains, [[Snow Cave (Final Fantasy II)|Snow Cave]]
+
+Goddess' Bell, Thundra (Arcane Labyrinth)
+| type = 
+| formations = 
+| aiscript = 
+}}
+The '''Snowman''', also known as the '''Yeti''', is an enemy from ''[[Final Fantasy II]]''. It is often found wandering the snow plains to the north of [[Salamand (Final Fantasy II)|Salamand]]. It is a brutish creature with a weakness to the [[Fire (element)|Fire]] element.
+
+==Stats==
+{{infobox enemy stats FFII
+| pr prev = Queen Bee
+| pr prev no = 004
+| pr bestiary = 005
+| pr next = Sasquatch (Final Fantasy II)
+| pr next no = 006
+| psp prev = Queen Bee
+| psp prev no = 
+| psp bestiary = 005
+| psp next = Queen Bee
+| psp next no = 
+| gba prev = Queen Bee
+| gba prev no = 
+| gba bestiary = 005
+| gba next = Sasquatch (Final Fantasy II)
+| gba next no = 
+| ps prev = Queen Bee
+| ps prev no = 
+| ps bestiary = 005
+| ps next = Sasquatch (Final Fantasy II)
+| ps next no = 
+| nes = Snowman
+| dsop = Yeti
+| ps = Yeti
+| gba = Snowman
+| psp = Snowman
+| psp location = Snow Plains, [[Snow Cave (Final Fantasy II)|Snow Cave]]
+| nes location = [[Snow Cave (Final Fantasy II)|Snow Cavern]]
+| dsop location = 
+| ps location = [[Snow Cave (Final Fantasy II)|Snow Cavern]]
+| gba location = Snow Plains, [[Snow Cave (Final Fantasy II)|Snow Cave]]
+| psp rank = 2
+| psp hp = 45
+| psp mp = 0
+| psp attack = 9
+| psp defense = 4
+| psp magic defense = 2 - 40%
+| psp accuracy = 1 - 60%
+| psp evasion = 1 - 20%
+| psp gil = 18 - 150
+| gba rank = 2
+| gba hp = 45
+| gba mp = 0
+| gba attack = 9
+| gba defense = 4
+| gba magic defense = 2 - 40
+| gba accuracy = 1 - 60
+| gba evasion = 1 - 20
+| gba gil = 18 - 150
+| ps rank = 2
+| ps hp = 45
+| ps mp = 0
+| ps attack = 9
+| ps defense = 4
+| ps magic defense = 2 - 40%
+| ps accuracy = 1 - 60%
+| ps evasion = 1 - 20%
+| ps gil = 12 - 100
+| nes rank = 2
+| nes hp = 45
+| nes mp = 0
+| nes attack = 9
+| nes defense = 4
+| nes magic defense = 2 - 40%
+| nes accuracy = 1 - 60%
+| nes evasion = 1 - 20%
+| nes gil = 12 - 100
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = Weak
+| gba ice = Absorb
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = Weak
+| ps ice = Absorb
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = Weak
+| nes ice = Absorb
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = None
+| psp abilities = None
+| gba drop = None
+| gba abilities = None
+| ps drop = None
+| ps abilities = None
+| dsop drop = 
+| dsop abilities = 
+| nes drop = None
+| nes abilities = None
+| pr = Snowman
+| pr type = None
+| pr location = 
+| pr rank = 2
+| pr hp = 45
+| pr mp = 0
+| pr attack = 9
+| pr defense = 4
+| pr magic defense = 2 - 40
+| pr accuracy = 1 - 60
+| pr evasion = 1 - 20
+| pr gil = 18-150
+| pr fire = Weak
+| pr ice = Absorbs
+| pr lightning = 
+| pr poison = 
+| pr psychic = 
+| pr instant death = 
+| pr changeable = 
+| pr spectral = 
+| pr drop = 
+| pr abilities = 
+}}
+
+== Other appearances ==
+=== ''[[Pictlogica Final Fantasy]]'' ===
+[[File:PFF Snowman FFII.png|thumb|150x150px]]
+{{Enemy section|Pictlogica Final Fantasy}}{{clear}}
+
+=== ''[[Final Fantasy Record Keeper]]'' ===
+[[File:FFRK Snowman FFII.png|thumb|150x150px]]
+Snowman from ''Final Fantasy II'' appears as an enemy in ''Final Fantasy Record Keeper''.{{clear}}
+
+=== ''[[Final Fantasy Brave Exvius]]'' ===
+[[File:Snowman FFII from FFBE enemy sprite.png|thumb|150x150px]]
+{{enemy section|Final Fantasy Brave Exvius}}{{clear}}
+
+== Gallery ==
+<gallery>
+Amano Snowman FFII.jpg|Artwork by Yoshitaka Amano.
+Amano Snowman FFII (color).jpg|Artwork colored.
+</gallery>
+
+== Etymology ==
+{{Etym|Yeti}}
+
+== Related enemies ==
+* [[Sasquatch (Final Fantasy II)|Sasquatch]]
+* [[Bigfoot (Final Fantasy II)|Bigfoot]]
+
+[[de:Yeti (FFII)]]
+[[es:Yeti (Final Fantasy II)]]
+[[it:Yeti (Final Fantasy II)]]
+[[Category:Enemies in Final Fantasy II]]
+

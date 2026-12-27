@@ -1,0 +1,156 @@
+{{DISPLAYTITLE:Ghast (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Ghast
+| japanese = ガスト
+| romaji = Gasuto
+| image = <gallery>
+Ghast from FFII Pixel Remaster sprite.png|PR
+Ghast FFII psp.png|PSP/Mobile
+Ghast-ff2-gba.png|GBA
+Ghast PS II.png|PS
+Ghast-ff2-nes.png|NES
+</gallery>
+| location = Southern Point, [[Kashuan|Kashuan Keep]], [[Dreadnought (Final Fantasy II)|Dreadnought]], [[Deist Cavern (Final Fantasy II)|Deist Cavern]], [[Fynn Castle]], [[Tropical Island]], Around [[Mysidia (Final Fantasy II)|Mysidia]], [[Mysidia Cave]], [[Mysidian Tower]]
+
+Sorcery, Soul, Dragoons (Arcane Labyrinth)
+| recurring appearance = Ghast
+}}
+
+The '''Ghast''' is one of the many [[undead]] enemies of ''[[Final Fantasy II]]''. Ghast has a physical attack that may inflict [[Paralysis]] on a party member and may occasionally attempt to blind the party with [[Blind (ability)|Blind 4]]. In order to defeat them, exploit their weakness to the [[Fire (element)|Fire]] element.
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Ghoul (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 025
+| psp next = Revenant (Final Fantasy II)
+| psp next no = 
+| gba prev = Ghoul (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 025
+| gba next = Revenant (Final Fantasy II)
+| gba next no = 
+| ps prev = Ghoul (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 025
+| ps next = Revenant (Final Fantasy II)
+| ps next no = 
+| ps = Ghast
+| gba = Ghast
+| psp = Ghast
+| psp location = Southern Point, [[Kashuan|Kashuan Keep]], [[Dreadnought (Final Fantasy II)|Dreadnought]], [[Deist Cavern (Final Fantasy II)|Deist Cavern]], [[Fynn Castle]], [[Tropical Island]], Around [[Mysidia (Final Fantasy II)|Mysidia]], [[Mysidia Cave]], [[Mysidian Tower]]
+| nes location = [[Kashuan|Kas'ion Ruins]], [[Dreadnought (Final Fantasy II)|Dreadnought]], [[Deist Cavern (Final Fantasy II)|Dist Cave]], [[Fynn Castle|Phin Castle]], [[Tropical Island|B.Mask Island]]<br>World Map: [[Mysidia (Final Fantasy II)|Mysidia]], [[Mysidia Cave]], [[Mysidian Tower|Mysidia Tower]]
+| dsop location = 
+| ps location = [[Kashuan|Kas'ion Ruins]], [[Dreadnought (Final Fantasy II)|Dreadnought]], [[Deist Cavern (Final Fantasy II)|Deist Cave]], [[Fynn Castle]], [[Tropical Island|Tiny Island]]<br>World Map: [[Mysidia (Final Fantasy II)|Mysidia]], [[Mysidia Cave]], [[Mysidian Tower]]
+| gba location = Southern Point, [[Kashuan|Kashuan Keep]], [[Dreadnought (Final Fantasy II)|Dreadnought]], [[Deist Cavern (Final Fantasy II)|Deist Cavern]], [[Fynn Castle]], [[Tropical Island]], Around [[Mysidia (Final Fantasy II)|Mysidia]], [[Mysidia Cave]], [[Mysidian Tower]]
+| psp rank = 3
+| psp hp = 100
+| psp mp = 30
+| psp attack = 25
+| psp defense = 25
+| psp magic defense = 2 - 50
+| psp accuracy = 2 - 60
+| psp evasion = 1 - 30
+| psp gil = 75 - 450
+| gba rank = 3
+| gba hp = 100
+| gba mp = 30
+| gba attack = 25
+| gba defense = 25
+| gba magic defense = 2 - 50
+| gba accuracy = 2 - 60
+| gba evasion = 1 - 30
+| gba gil = 75 - 450
+| ps rank = 3
+| ps hp = 100
+| ps mp = 30
+| ps attack = 25
+| ps defense = 9
+| ps magic defense = 2 - 50%
+| ps accuracy = 2 - 60%
+| ps evasion = 1 - 30%
+| ps gil = 5 - 300
+| nes rank = 3
+| nes hp = 100
+| nes mp = 30
+| nes attack = 25
+| nes defense = 9
+| nes magic defense = 2 - 50%
+| nes accuracy = 2 - 60%
+| nes evasion = 1 - 30%
+| nes gil = 5 - 300
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = Weak
+| gba ice = Resist
+| gba lightning = 
+| gba poison = 
+| gba body = Resist
+| gba death = Absorb
+| gba matter = 
+| gba mind = Resist
+| ps fire = Weak
+| ps ice = Resist
+| ps lightning = 
+| ps poison = 
+| ps body = Resist
+| ps death = Absorb
+| ps matter = 
+| ps mind = Resist
+| nes fire = Weak
+| nes ice = Resist
+| nes lightning = 
+| nes poison = 
+| nes body = Resist
+| nes death = Absorb
+| nes matter = 
+| nes mind = Resist
+| psp drop = None
+| psp abilities = [[Blind (ability)|Blind IV]], attacks may inflict [[Paralysis]]
+| gba drop = None
+| gba abilities = [[Blind (ability)|Blind IV]], attacks may inflict [[Paralysis]]
+| ps drop = None
+| ps abilities = [[Blind (ability)|Blind 4]], attacks may inflict [[Paralysis|Stun]]
+| dsop drop = 
+| dsop abilities = Blind IV
+| nes drop = None
+| nes abilities = [[Blind (ability)|Blind 4]], attacks may inflict [[Paralysis|Stun]]
+}}
+
+==Other appearances==
+===''[[Pictlogica Final Fantasy]]''===
+[[File:PFF Ghast FFII.png|thumb|150x150px]]
+{{Enemy section|Pictlogica Final Fantasy}}
+{{clear}}
+
+=== ''[[Final Fantasy Record Keeper]]'' ===
+[[File:FFRK Ghast FFII.png|thumb|150x150px]]
+{{Enemy section|Final Fantasy Record Keeper}}
+{{clear}}
+
+=== ''[[Final Fantasy Brave Exvius]]'' ===
+[[File:Ghast FFII from FFBE enemy sprite.png|thumb|150x150px]]
+The Ghast appears as an enemy encountered during the ''Final Fantasy II'' "The Dreadnought" event, though its sprite is a palette of prior enemies encountered in ''Brave Exvius'' rather than being adapted from the ''II'' enemy.
+{{Clear}}
+
+== Etymology ==
+{{Etym|Ghast}}
+
+{{Etym|Geist}}
+
+== Related enemies ==
+* [[Zombie (Final Fantasy II)|Zombie]]
+* [[Ghoul (Final Fantasy II)|Ghoul]]
+* [[Revenant (Final Fantasy II)|Revenant]]
+
+[[de:Schreck (FFII)]]
+[[it:Abominio (Final Fantasy II)]]
+[[Category:Enemies in Final Fantasy II]]
+

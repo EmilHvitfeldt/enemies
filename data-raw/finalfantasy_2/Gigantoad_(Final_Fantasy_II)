@@ -1,0 +1,141 @@
+{{DISPLAYTITLE:Gigantoad (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Gigantoad
+| japanese = ギガントード
+| romaji = Gigantōdo
+| lit = 
+| image = <gallery>
+Gigantoad from FFII Pixel Remaster sprite.png|PR
+Gigantoad-FF2-PSP.png|PSP/Mobile
+FFII - Gigantoad (Dawn of Souls).png|GBA
+Gigantoad II PS.png|PS
+GiganToad-ff2-nes.png|NES
+</gallery>
+| location = World Map (Great Desert), [[Deist Cavern (Final Fantasy II)|Deist Cavern]], [[Cave of Mysidia]]
+
+Woodlands, Desert (Arcane Labyrinth)
+| type = 
+| formations = 
+| aiscript = 
+|recurring appearance=Gigantoad
+}}
+The '''Gigantoad''' is an enemy from ''[[Final Fantasy II]]'' fought in the [[world map]]'s Great Desert areas, the [[Deist Cavern (Final Fantasy II)|Deist Cavern]] and [[Cave of Mysidia|Mysidia Cave]]. Its attacks may inflict the [[Poison (status)|Poison]] status effect.
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Poison Toad (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 051
+| psp next = Sea Snake (Final Fantasy II)
+| psp next no = 
+| gba prev = Poison Toad (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 051
+| gba next = Sea Snake (Final Fantasy II)
+| gba next no = 
+| ps prev = Poison Toad (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 051
+| ps next = Sea Snake (Final Fantasy II)
+| ps next no = 
+| ps = Gigantoad
+| gba = Gigantoad
+| psp = Gigantoad
+| psp location = World Map (Great Desert), [[Deist Cavern (Final Fantasy II)|Deist Cavern]], [[Cave of Mysidia]]
+| nes location = World Map (Great Desert), [[Deist Cavern (Final Fantasy II)|Dist Cave]], [[Cave of Mysidia|Mysidia Cave]]
+| dsop location = 
+| ps location = World Map (Great Desert), [[Deist Cavern (Final Fantasy II)|Deist Cavern]], [[Cave of Mysidia|Mysidia Cave]]
+| gba location = World Map (Great Desert), [[Deist Cavern (Final Fantasy II)|Deist Cavern]], [[Cave of Mysidia]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 5
+| gba hp = 450
+| gba mp = 0
+| gba attack = 40
+| gba defense = 40
+| gba magic defense = 3 - 50
+| gba accuracy = 4 - 75
+| gba evasion = 1 - 50
+| gba gil = 300 - 750
+| ps rank = 5
+| ps hp = 450
+| ps mp = 0
+| ps attack = 40
+| ps defense = 40
+| ps magic defense = 3 - 50%
+| ps accuracy = 4 - 75%
+| ps evasion = 1 - 50%
+| ps gil = 200 - 500
+| nes rank = 5
+| nes hp = 450
+| nes mp = 0
+| nes attack = 40
+| nes defense = 40
+| nes magic defense = 3 - 50%
+| nes accuracy = 4 - 75%
+| nes evasion = 1 - 50%
+| nes gil = 200 - 500
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = Weak
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = 
+| ps ice = Weak
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = 
+| nes ice = Weak
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = 
+| psp abilities = Normal attacks may inflict [[Poison (status)|Poison]].
+| gba drop = Nothing
+| gba abilities = Normal attacks may inflict [[Poison (status)|Poison]].
+| ps drop = Nothing
+| ps abilities = Normal attacks may inflict [[Poison (status)|Poison]].
+| dsop drop = 
+| dsop abilities = 
+| nes drop = Nothing
+| nes abilities = Normal attacks may inflict [[Poison (status)|Poison]].
+}}
+
+== Gallery ==
+<gallery>
+Amano Gigantoad FFII.jpg|Artwork by Yoshitaka Amano.
+Amano Gigantoad FFII (color).jpg|Colored artwork.
+</gallery>
+
+== Related enemies ==
+* [[Poison Toad (Final Fantasy II)|Poison Toad]]
+
+[[de:Karpfenkröte (FFII)]]
+[[Category:Enemies in Final Fantasy II]]
+

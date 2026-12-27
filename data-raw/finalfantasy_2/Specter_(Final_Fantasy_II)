@@ -1,0 +1,143 @@
+{{DISPLAYTITLE:Specter (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Specter
+| japanese = スペクター
+| romaji = Supekutā
+| lit = 
+| image = <gallery>
+Specter from FFII Pixel Remaster sprite.png|PR
+Specter FFII psp.png|PSP/Mobile
+Specter-ff2-gba.png|GBA
+Specter from FFII PS sprite.png|PS
+Specter-ff2-nes.png|NES
+</gallery>
+| location = [[Coliseum (Final Fantasy II)|Coliseum]], Southern Point, [[Fynn Castle]], [[Mysidia (Final Fantasy II)|Mysidia]] area, [[Mysidia Cave]], [[Mysidian Tower]]
+
+Candelabra, Darkness, Ekmet Teloess, Sorcery (Arcane Labyrinth)
+| type = 
+| formations = 
+| aiscript = 
+|recurring appearance=Specter (enemy)
+}}
+The '''Specter''' is a powerful [[undead]] enemy from ''[[Final Fantasy II]]''. Not only can it [[Drain (ability)|Drain]] [[Stats|HP]] with its physical attack, but it may cast [[Break (ability)|Break VI]] in attempt to [[Petrify (status)|Petrify]] the entire party, cast [[Sleep (ability)|Sleep VI]] on the party, and pound everyone with a [[Blizzard (ability)|Blizzard VIII]] spell. It also tends to show up in a group of three or four alongside [[Revenant (Final Fantasy II)|Revenant]] enemies, which can spell certain death for the party. If you run into this sort of situation, focus your immediate attention on eliminating the Specters with [[Fire (element)|Fire]] spells first, since their Break spells pose the greater threat. You may also want to cast [[Protect (ability)|Protect]] and Barrier on your party to minimize the damage taken, and to reduce the chances of the status spells taking effect.
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Wraith (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 029
+| psp next = Ghost (Final Fantasy II)
+| psp next no = 
+| gba prev = Wraith (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 029
+| gba next = Ghost (Final Fantasy II)
+| gba next no = 
+| ps prev = Wraith (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 029
+| ps next = Ghost (Final Fantasy II)
+| ps next no = 
+| nes = Specter
+| dsop = Specter
+| ps = Specter
+| gba = Specter
+| psp = Specter
+| psp location = [[Coliseum (Final Fantasy II)|Coliseum]], Southern Point, [[Fynn Castle]], [[Mysidia (Final Fantasy II)|Mysidia]] area, [[Mysidia Cave]], [[Mysidian Tower]]
+| nes location = [[Coliseum (Final Fantasy II)|Arena]], [[Fynn Castle|Phin Castle]], [[Mysidia Cave]], [[Mysidian Tower|Mysidia Tower]]<br>World Map: [[Mysidia (Final Fantasy II)|Mysidia]] area
+| dsop location = 
+| ps location = [[Coliseum (Final Fantasy II)|Coliseum]], [[Fynn Castle]], [[Mysidia Cave]], [[Mysidian Tower]]<br>World Map: [[Mysidia (Final Fantasy II)|Mysidia]] area
+| gba location = [[Coliseum (Final Fantasy II)|Coliseum]], Southern Point, [[Fynn Castle]], [[Mysidia (Final Fantasy II)|Mysidia]] area, [[Mysidia Cave]], [[Mysidian Tower]]
+| psp rank = 4
+| psp hp = 300
+| psp mp = 100
+| psp attack = 25
+| psp defense = 25
+| psp magic defense = 3 - 50
+| psp accuracy = 3 - 75
+| psp evasion = 1 - 40
+| psp gil = 600 - 1,200
+| gba rank = 4
+| gba hp = 300
+| gba mp = 100
+| gba attack = 25 (Drain)
+| gba defense = 25
+| gba magic defense = 3 - 50
+| gba accuracy = 3 - 75
+| gba evasion = 1 - 40
+| gba gil = 600 - 1,200
+| ps rank = 4
+| ps hp = 300
+| ps mp = 100
+| ps attack = 25
+| ps defense = 25
+| ps magic defense = 3 - 50%
+| ps accuracy = 3 - 75%
+| ps evasion = 1 - 40%
+| ps gil = 400 - 800
+| nes rank = 4
+| nes hp = 300
+| nes mp = 100
+| nes attack = 25
+| nes defense = 25
+| nes magic defense = 3 - 50%
+| nes accuracy = 3 - 75%
+| nes evasion = 1 - 40%
+| nes gil = 400 - 800
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = Weak
+| gba ice = Resist
+| gba lightning = 
+| gba poison = Resist
+| gba body = Resist
+| gba death = Absorb
+| gba matter = Resist
+| gba mind = Resist
+| ps fire = Weak
+| ps ice = Resist
+| ps lightning = 
+| ps poison = Resist
+| ps body = Resist
+| ps death = Absorb
+| ps matter = Resist
+| ps mind = Resist
+| nes fire = Weak
+| nes ice = Resist
+| nes lightning = 
+| nes poison = Resist
+| nes body = Resist
+| nes death = Absorb
+| nes matter = Resist
+| nes mind = Resist
+| psp drop = None
+| psp abilities = [[Blizzard (ability)|Blizzard VIII]], [[Break (ability)|Break VI]], [[Sleep (ability)|Sleep VI]], physical attack [[Drain (ability)|Drains]] HP
+| gba drop = None
+| gba abilities = [[Blizzard (ability)|Blizzard VIII]], [[Break (ability)|Break VI]], [[Sleep (ability)|Sleep VI]], physical attack [[Drain (ability)|Drains]] HP
+| ps drop = None
+| ps abilities = [[Blizzard (ability)|Ice VIII]], [[Break (ability)|Break VI]], [[Sleep (ability)|Sleep VI]], physical attack [[Drain (ability)|Drains]] HP
+| dsop drop = 
+| dsop abilities = Blizzard VIII, Break, Sleep VI
+| nes drop = None
+| nes abilities = [[Blizzard (ability)|Ice VIII]], [[Break (ability)|Break VI]], [[Sleep (ability)|Sleep VI]], physical attack [[Drain (ability)|Drains]] HP
+}}
+
+== Etymology ==
+{{Etym|Specter}}
+
+== Related enemies ==
+* [[Shadow (Final Fantasy II)|Shadow]]
+* [[Wraith (Final Fantasy II)|Wraith]]
+* [[Ghost (Final Fantasy II)|Ghost]]
+* [[Bloodbones (Final Fantasy II)|Bloodbones]]
+
+[[de:Gespenst (FFII)]]
+[[Category:Enemies in Final Fantasy II]]
+

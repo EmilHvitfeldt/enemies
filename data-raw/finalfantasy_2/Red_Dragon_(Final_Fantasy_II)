@@ -1,0 +1,149 @@
+{{DISPLAYTITLE:Red Dragon (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Red Dragon
+| japanese = レッドドラゴン
+| romaji = Reddodoragon
+| lit = 
+| image = <gallery>
+Red Dragon from FFII Pixel Remaster sprite.png|PR
+Reddragon-ffii-psp.png|PSP/Mobile
+RedDragon-ff2-gba.gif|GBA
+Red Dragon from FFII PS sprite.png|PS
+RedDragon-ff2-nes.png|NES
+</gallery>
+| location = [[Jade Passage]], [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+
+Hope (Arcane Labyrinth)
+| type = Boss
+| formations = 
+| aiscript = 
+|recurring appearance=Red Dragon
+}}
+The '''Red Dragon''' shows up as a boss in ''[[Final Fantasy II]]'', first in the [[Jade Passage]] guarding a [[Treasure chest (object)|treasure chest]] containing the powerful [[Yoichi Bow|Yoichi's Bow]]. Later it may be found wandering around a secret room in [[Pandaemonium (Final Fantasy II)|Pandaemonium]] as well as the last floor as a [[random encounter]].
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Green Dragon (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 123
+| psp next = Iron Giant (Final Fantasy II)
+| psp next no = 
+| gba prev = Green Dragon (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 123
+| gba next = Iron Giant (Final Fantasy II)
+| gba next no = 
+| ps prev = Green Dragon (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 123
+| ps next = Iron Giant (Final Fantasy II)
+| ps next no = 
+| ps = Red Dragon
+| gba = Red Dragon
+| psp = Red Dragon
+| psp location = [[Jade Passage]], [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| nes location = [[Jade Passage|Jade]], [[Pandaemonium (Final Fantasy II)|Pandemonium]]
+| dsop location = 
+| ps location = [[Jade Passage]], [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| gba location = [[Jade Passage]], [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 7
+| gba hp = 5,000
+| gba mp = 450
+| gba attack = 180
+| gba defense = 180
+| gba magic defense = 8 - 40
+| gba accuracy = 8 - 100
+| gba evasion = 1 - 75
+| gba gil = 15,000 - 15,000
+| ps rank = 7
+| ps hp = 3,000
+| ps mp = 450
+| ps attack = 180
+| ps defense = 180
+| ps magic defense = 8 - 40%
+| ps accuracy = 8 - 100%
+| ps evasion = 1 - 75%
+| ps gil = 10,000 - 10,000
+| nes rank = 7
+| nes hp = 3,000
+| nes mp = 450
+| nes attack = 180
+| nes defense = 180
+| nes magic defense = 8 - 40%
+| nes accuracy = 8 - 100%
+| nes evasion = 1 - 75%
+| nes gil = 10,000 - 10,000
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = Absorb
+| gba ice = Weak
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = Absorb
+| ps ice = Weak
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = Absorb
+| nes ice = Weak
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = 
+| psp abilities = 
+| gba drop = [[Dragon equipment|Dragon Armor]], [[Holy Lance (weapon)|Holy Lance]], [[Dragon equipment|Dragon Shield]], [[Black Garb]], [[Hermes Sandals|Hermes Shoes]]
+| gba abilities = [[Blaze (ability)|Blaze XVI]]
+| ps drop = [[Dragon equipment|Dragon Mail]], [[Holy Lance (weapon)|Holy Lance]], [[Dragon equipment|Dragon Shield]], [[Black Garb|Ninja Suit]], [[Hermes Sandals|Hermes]]
+| ps abilities = [[Blaze (ability)|Blaze 16]]
+| dsop drop = 
+| dsop abilities = [[Blaze (ability)|Blaze XVI]]
+| nes drop = [[Dragon equipment|Dragon Armor]], [[Holy Lance (weapon)|Holy Javelin]], [[Dragon equipment|Dragon Shield]], [[Black Garb|Black Clothes]], [[Hermes Sandals|Shoes]]
+| nes abilities = [[Blaze (ability)|Flame 16]]
+}}
+
+== Battle ==
+Despite being the last elemental dragon boss fought in ''Final Fantasy II'', the Red Dragon is surprisingly a bit weaker than the [[Blue Dragon (Final Fantasy II)|Blue Dragon]] that precedes it, and the same strategy is effective. The party should equip [[Ice (element)|Ice]]-based weapons or a [[Blood Sword (weapon)|Blood Sword]], cast defensive spells like [[Protect (ability)|Protect]] and [[Shell (ability)|Shell]], and attack mercilessly with [[Blizzard (ability)|Blizzard]] spells and Ice-imbued weaponry, pausing to cast [[Cure (ability)|Cure]] every time the Red Dragon casts [[Blaze (ability)|Blaze XVI]] on the party.
+
+An alternate method of winning is to simply cast a level 8 or higher [[Teleport]].
+
+== Etymology ==
+{{Etym|Dragon}}
+
+{{Etym|Chromatic dragon}} Red dragons are the largest and most powerful of the classic chromatic dragons who regard other chromatic dragons as inferior and make home inside active volcanoes or mountains. Red dragons use their powerful breath first, followed by physical strikes, then magical attacks.
+
+== Related enemies ==
+* [[White Dragon (Final Fantasy II)|White Dragon]]
+* [[Green Dragon (Final Fantasy II)|Green Dragon]]
+* [[Blue Dragon (Final Fantasy II)|Blue Dragon]]
+* [[Black Dragon (Final Fantasy II)|Black Dragon]]
+
+[[de:Roter Drache (FFII)]]
+[[Category:Bosses in Final Fantasy II]]
+[[Category:Enemies in Final Fantasy II]]
+

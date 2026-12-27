@@ -1,0 +1,152 @@
+{{DISPLAYTITLE:King Behemoth (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = King Behemoth
+| japanese = キングベヒーモス
+| romaji = Kingubehīmosu
+| lit = 
+| image = <gallery>
+King Behemoth from FFII Pixel Remaster sprite.png|PR
+FFII King Behemoth psp.png|PSP/Mobile
+KingBehemoth-ff2-gba.png|GBA
+FFI King Behemoth ps.png|PS
+KingBehemoth-ff2-nes.png|NES
+</gallery>
+| location = [[Jade Passage]], [[Pandaemonium (Final Fantasy II)|Pandaemonium]], [[Arcane Labyrinth]]
+| type = Boss
+| formations = 
+| aiscript = 
+|recurring appearance=King Behemoth
+}}
+The first '''King Behemoth''' that the party can encounter is found in the [[Jade Passage]], guarding a treasure chest containing a [[Rune Axe (Final Fantasy II)|Rune Axe]]. Later on, King Behemoths appear as normal random encounters in a secret room in [[Pandaemonium (Final Fantasy II)|Pandaemonium]].
+
+It also appears as a boss on the [[Arcane Labyrinth/Magic and Spirits#Ekmet Teloess|Ekmet Teloess]] floor of the [[Arcane Labyrinth]].
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Behemoth (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 119
+| psp next = White Dragon (Final Fantasy II)
+| psp next no = 
+| gba prev = Behemoth (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 119
+| gba next = White Dragon (Final Fantasy II)
+| gba next no = 
+| ps prev = Behemoth (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 119
+| ps next = White Dragon (Final Fantasy II)
+| ps next no = 
+| ps = King Behemoth
+| gba = King Behemoth
+| psp = King Behemoth
+| psp location = [[Jade Passage]], [[Pandaemonium (Final Fantasy II)|Pandaemonium]], [[Arcane Labyrinth]]
+| nes location = [[Jade Passage|Jade]], [[Pandaemonium (Final Fantasy II)|Pandemonium]]
+| dsop location = 
+| ps location = [[Jade Passage]], [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| gba location = [[Jade Passage]], [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 7
+| gba hp = 5,000
+| gba mp = 0
+| gba attack = 150
+| gba defense = 120
+| gba magic defense = 8 - 30
+| gba accuracy = 8 - 100
+| gba evasion = 1 - 50
+| gba gil = 15,000 - 15,000
+| ps rank = 7
+| ps hp = 5,000
+| ps mp = 0
+| ps attack = 150
+| ps defense = 120
+| ps magic defense = 8 - 30%
+| ps accuracy = 8 - 100%
+| ps evasion = 1 - 50%
+| ps gil = 10,000 - 10,000
+| nes rank = 7
+| nes hp = 5,000
+| nes mp = 0
+| nes attack = 150
+| nes defense = 120
+| nes magic defense = 8 - 30%
+| nes accuracy = 8 - 100%
+| nes evasion = 1 - 50%
+| nes gil = 10,000 - 10,000
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = 
+| ps ice = 
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = 
+| nes ice = 
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = 
+| psp abilities = None
+| gba drop = [[Twist Headband]], [[Power Vest]], [[Power Armlet]], Death Idol, [[Yoichi Bow|Yoichi's Bow]]
+| gba abilities = None
+| ps drop = [[Twist Headband|Headband]], [[Power Vest]], [[Power Armlet|Power Sash]], Thanatos, [[Yoichi Bow|Yoichi's Bow]]
+| ps abilities = None
+| dsop drop = 
+| dsop abilities = 
+| nes drop = [[Twist Headband|Spiral Helmet]], [[Power Vest|Power Clothes]], [[Power Armlet|Power Gauntlets]], DeathGod, [[Yoichi Bow]]
+| nes abilities = None
+}}
+
+== Battle ==
+The King Behemoth boasts a few impressive stats, but if the player defeated the [[Blue Dragon (Final Fantasy II)|Blue Dragon]] prior to facing it, it will not pose much of a threat. The only danger that comes into play when facing it is its brutal physical attacks, but their impact can be mitigated by casting [[Blink (ability)|Blink]] and [[Protect (ability)|Protect]] on the party. It is advised to use the strongest physical attacks and magic during the fight. The Blood Sword helps greatly, as it will quickly drain the King Behemoth's health.
+
+An alternate method of winning is to simply cast a level 8 or higher [[Teleport]].
+
+== Other appearances ==
+=== ''[[Pictlogica Final Fantasy]]'' ===
+{{Enemy section|Pictlogica Final Fantasy}}
+{{clear}}
+
+== Etymology ==
+{{Etym|Behemoth}}
+
+== Related enemies ==
+* [[Behemoth (Final Fantasy II)|Behemoth]]
+* [[Dark Behemoth (Final Fantasy II)|Dark Behemoth]]
+* [[Ultima Weapon (Final Fantasy II)|Ultima Weapon]]
+
+[[de:Behemoth-König (FFII)]]
+[[it:Re Behemoth (Final Fantasy II)]]
+[[Category:Bosses in Final Fantasy II]]
+[[Category:Enemies in Final Fantasy II]]
+

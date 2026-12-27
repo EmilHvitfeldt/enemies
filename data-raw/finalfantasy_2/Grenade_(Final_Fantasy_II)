@@ -1,0 +1,143 @@
+{{DISPLAYTITLE:Grenade (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Grenade
+| japanese = グレネード
+| romaji = Gurenēdo
+| lit = 
+| image = <gallery>
+Grenade from FFII Pixel Remaster sprite.png|PR
+Grenade-ff2-psp.png|PSP/Mobile
+Grenade-ff2-gba.png|GBA
+Grenade PS II.png|PS
+Grenade-ff2-nes.png|NES
+</gallery>
+| location = [[Snow Cave (Final Fantasy II)|Snow Cave]]
+
+Candelabra, Sunfire, Goddess' Bell (Arcane Labyrinth)
+| type = 
+| formations = 
+| aiscript = 
+|recurring appearance=Grenade (enemy)
+}}
+The '''Grenade''' is an enemy from ''[[Final Fantasy II]]''. A member of the [[Bomb (Final Fantasy II)|Bomb]] family, they possess the common trait of using the '''Self-Destruct 3''' spell when at low health. This destroys the Grenade but deals hefty damage to the target. A group of Grenades guard a treasure chest containing a Mythril Mace on the B2 level of the [[Snow Cave (Final Fantasy II)|Snow Cavern]].
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Balloon (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 100
+| psp next = Mine (Final Fantasy II)
+| psp next no = 
+| gba prev = Balloon (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 100
+| gba next = Mine (Final Fantasy II)
+| gba next no = 
+| ps prev = Balloon (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 100
+| ps next = Mine (Final Fantasy II)
+| ps next no = 
+| nes = Grenade
+| dsop = Grenade
+| ps = Grenade
+| gba = Grenade
+| psp = Grenade
+| psp location = [[Snow Cave (Final Fantasy II)|Snow Cave]]
+| nes location = [[Snow Cave (Final Fantasy II)|Snow Cave]]
+| dsop location = 
+| ps location = [[Snow Cave (Final Fantasy II)|Snow Cave]]
+| gba location = [[Snow Cave (Final Fantasy II)|Snow Cave]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 2
+| gba hp = 60
+| gba mp = 10
+| gba attack = 25
+| gba defense = 17
+| gba magic defense = 2 - 50
+| gba accuracy = 1 - 65
+| gba evasion = 0 - 0
+| gba gil = 9 - 75
+| ps rank = 2
+| ps hp = 60
+| ps mp = 10
+| ps attack = 25
+| ps defense = 17
+| ps magic defense = 2 - 50%
+| ps accuracy = 1 - 65%
+| ps evasion = 0 - 00%
+| ps gil = 9 - 75
+| nes rank = 2
+| nes hp = 60
+| nes mp = 10
+| nes attack = 25
+| nes defense = 17
+| nes magic defense = 2 - 50%
+| nes accuracy = 1 - 65%
+| nes evasion = 0 - 00%
+| nes gil = 9 - 75
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = Weak
+| gba ice = 
+| gba lightning = Weak
+| gba poison = 
+| gba body = Resist
+| gba death = 
+| gba matter = 
+| gba mind = Resist
+| ps fire = Weak
+| ps ice = 
+| ps lightning = Weak
+| ps poison = 
+| ps body = Resist
+| ps death = 
+| ps matter = 
+| ps mind = Resist
+| nes fire = Weak
+| nes ice = 
+| nes lightning = Weak
+| nes poison = 
+| nes body = Resist
+| nes death = 
+| nes matter = 
+| nes mind = Resist
+| psp drop = 
+| psp abilities = [[Self-Destruct|Self-Destruct III]]
+| gba drop = Nothing
+| gba abilities = [[Self-Destruct|Self-Destruct III]]
+| ps drop = Nothing
+| ps abilities = [[Self-Destruct|Self-Destruct 3]]
+| dsop drop = 
+| dsop abilities = [[Self-Destruct|Self-Destruct III]]
+| nes drop = Nothing
+| nes abilities = [[Self-Destruct|Explode3]]
+}}
+
+==Etymology==
+{{Etym|Grenade}}
+
+== Related enemies ==
+* [[Balloon (Final Fantasy II)|Balloon]]
+* [[Mine (Final Fantasy II)|Mine]]
+* [[Bomb (Final Fantasy II)|Bomb]]
+* [[Puroboros (Final Fantasy II)|Puroboros]]
+
+[[de:Granate (FFII)]]
+[[Category:Enemies in Final Fantasy II]]
+

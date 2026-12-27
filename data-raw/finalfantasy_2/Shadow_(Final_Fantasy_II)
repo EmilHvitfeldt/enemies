@@ -1,0 +1,157 @@
+{{DISPLAYTITLE:Shadow (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Shadow
+| japanese = シャドウ
+| romaji = Shadou
+| lit = 
+| image = <gallery>
+Shadow from FFII Pixel Remaster sprite.png|PR
+FF2PSPShadow.png|PSP/Mobile
+Shadow-ff2-gba.png|GBA
+Shadow from FFII PS sprite.png|PS
+Shadow-ff2-nes.png|NES
+</gallery>
+| location = [[Snow Cave (Final Fantasy II)|Snow Cave]], [[Kashuan|Kashuan Keep]], [[Dreadnought (Final Fantasy II)|Dreadnought]], [[Deist (Final Fantasy II)|Deist]], [[Deist Cavern (Final Fantasy II)|Deist Cavern]], [[Tropical Island]]
+
+Mirror, Goddess' Bell, Dragoons (Arcane Labyrinth)
+| type = 
+| formations = 
+| aiscript = 
+|recurring appearance=Shadow (enemy)
+}}
+The '''Shadow''' is an [[undead]] enemy found in ''[[Final Fantasy II]]''. Its physical attack may inflict the [[Final Fantasy II statuses#Darkness|Darkness]] status effect on a character. Despite this, it is a very weak enemy and can be eliminated easily.
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Revenant (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 027
+| psp next = Wraith (Final Fantasy II)
+| psp next no = 
+| gba prev = Revenant (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 027
+| gba next = Wraith (Final Fantasy II)
+| gba next no = 
+| ps prev = Revenant (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 027
+| ps next = Wraith (Final Fantasy II)
+| ps next no = 
+| nes = Shadow
+| dsop = Shadow
+| ps = Shadow
+| gba = Shadow
+| psp = Shadow
+| psp location = [[Snow Cave (Final Fantasy II)|Snow Cave]], [[Kashuan|Kashuan Keep]], [[Dreadnought (Final Fantasy II)|Dreadnought]], [[Deist (Final Fantasy II)|Deist]], [[Deist Cavern (Final Fantasy II)|Deist Cavern]], [[Tropical Island]]
+| nes location = [[Snow Cave (Final Fantasy II)|Snow Cave]], [[Kashuan|Kashuon]], [[Dreadnought (Final Fantasy II)|Dreadnought]], [[Deist (Final Fantasy II)|Dist]], [[Deist Cavern (Final Fantasy II)|Dist Cave]], [[Tropical Island|B.Mask Island]]
+| dsop location = 
+| ps location = [[Snow Cave (Final Fantasy II)|Snow Cave]], [[Kashuan|Kas'ion Ruins]], [[Dreadnought (Final Fantasy II)|Dreadnought]], [[Deist (Final Fantasy II)|Deist]], [[Deist Cavern (Final Fantasy II)|Deist Cave]], [[Tropical Island|Tiny Island]]
+| gba location = [[Snow Cave (Final Fantasy II)|Snow Cave]], [[Kashuan|Kashuan Keep]], [[Dreadnought (Final Fantasy II)|Dreadnought]], [[Deist (Final Fantasy II)|Deist]], [[Deist Cavern (Final Fantasy II)|Deist Cavern]], [[Tropical Island]]
+| psp rank = 2
+| psp hp = 45
+| psp mp = 0
+| psp attack = 17
+| psp defense = 9
+| psp magic defense = 2 - 40
+| psp accuracy = 1 - 60
+| psp evasion = 1 - 20
+| psp gil = 18 - 140
+| gba rank = 2
+| gba hp = 45
+| gba mp = 0
+| gba attack = 17
+| gba defense = 9
+| gba magic defense = 2 - 40
+| gba accuracy = 1 - 60
+| gba evasion = 1 - 20
+| gba gil = 18 - 140
+| ps rank = 2
+| ps hp = 45
+| ps mp = 0
+| ps attack = 17
+| ps defense = 9
+| ps magic defense = 2 - 40%
+| ps accuracy = 1 - 60%
+| ps evasion = 1 - 20%
+| ps gil = 12 - 100
+| nes rank = 2
+| nes hp = 45
+| nes mp = 0
+| nes attack = 17
+| nes defense = 9
+| nes magic defense = 2 - 40%
+| nes accuracy = 1 - 60%
+| nes evasion = 1 - 20%
+| nes gil = 12 - 100
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = Weak
+| gba ice = 
+| gba lightning = Resist
+| gba poison = 
+| gba body = Resist
+| gba death = Absorb
+| gba matter = Resist
+| gba mind = Resist
+| ps fire = Weak
+| ps ice = 
+| ps lightning = Resist
+| ps poison = 
+| ps body = Resist
+| ps death = Absorb
+| ps matter = Resist
+| ps mind = Resist
+| nes fire = Weak
+| nes ice = 
+| nes lightning = Resist
+| nes poison = 
+| nes body = Resist
+| nes death = Absorb
+| nes matter = Resist
+| nes mind = Resist
+| psp drop = None
+| psp abilities = Attacks might inflict [[Final Fantasy II statuses#Darkness|Darkness]].
+| gba drop = None
+| gba abilities = Attacks might inflict [[Final Fantasy II statuses|Darkness]].
+| ps drop = None
+| ps abilities = Attacks might inflict [[Blind (status)|Darkness]].
+| dsop drop = 
+| dsop abilities = 
+| nes drop = None
+| nes abilities = Attacks might inflict [[Final Fantasy II statuses#Darkness|Darkness]].
+}}
+
+== Other appearances ==
+=== ''[[Final Fantasy Record Keeper]]'' ===
+
+[[File:FFRK Shadow FFII.png|left|70px]]
+Shadow from ''Final Fantasy II'' appears as an enemy in ''Final Fantasy Record Keeper''.
+{{clear|left}}
+
+=== ''[[Final Fantasy Brave Exvius]]'' ===
+
+[[File:FFBE Shadow FFII Sprite.png|left]]
+{{Enemy section|Final Fantasy Brave Exvius}}
+{{clear|left}}
+
+== Etymology ==
+{{etym|Shadow}}
+
+== Related enemies ==
+* [[Wraith (Final Fantasy II)|Wraith]]
+* [[Specter (Final Fantasy II)|Specter]]
+* [[Ghost (Final Fantasy II)|Ghost]]
+* [[Bloodbones (Final Fantasy II)|Bloodbones]]
+
+[[de:Schatten (FFII)]]
+[[it:Ombra (Final Fantasy II)]]
+[[Category:Enemies in Final Fantasy II]]
+

@@ -1,0 +1,150 @@
+{{DISPLAYTITLE:Zombie (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Zombie
+| japanese = ゾンビ
+| romaji = Zonbi
+| lit = 
+| image = <gallery>
+Zombie from FFII Pixel Remaster sprite.png|PR
+Zombie FFII psp.png|PSP/Mobile
+Zombie-ff2-gba.png|GBA
+Zombie from FFII PS sprite.png|PS
+Zombie-ff2-nes.png|NES
+</gallery>
+| location = [[Semitt Falls]], [[Bafsk Sewers]], [[Snow Cave (Final Fantasy II)|Snow Cave]], [[Kashuan|Kashuan Keep]], [[Kashuan|Kashuan Area]]
+
+Tracking, Cave, Sunfire, Candelabra, Goddess' Bell, Dense Fog (Arcane Labyrinth)
+| type = 
+| formations = 
+| aiscript = 
+|recurring appearance=Zombie (enemy)
+}}
+'''Zombies''' show up in ''[[Final Fantasy II]]'' as a random encounter. It is an [[undead]] creature, and is thus weak to [[Fire (element)|Fire]] spells, while absorbing [[Death (ability)|Death]] spells. It tends to appear in small groups, but only boasts a meager physical attack, so it does not present a significant threat.
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Skull (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 023
+| psp next = Ghoul (Final Fantasy II)
+| psp next no = 
+| gba prev = Skull (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 023
+| gba next = Ghoul (Final Fantasy II)
+| gba next no = 
+| ps prev = Skull (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 023
+| ps next = Ghoul (Final Fantasy II)
+| ps next no = 
+| nes = Zombie
+| dsop = Zombie
+| ps = Zombie
+| gba = Zombie
+| psp = Zombie
+| psp location = [[Semitt Falls]], [[Bafsk Sewers]], [[Snow Cave (Final Fantasy II)|Snow Cave]], [[Kashuan|Kashuan Keep]], [[Kashuan|Kashuan Area]]
+| nes location = [[Semitt Falls]], [[Bafsk Sewers|Bofsk Sewers]], [[Snow Cave (Final Fantasy II)|Snow Cave]], [[Kashuan|Kashuon]]<br>World Map: [[Kashuan|Kashoun]]
+| dsop location = 
+| ps location = [[Semitt Falls]], [[Bafsk Sewers]], [[Snow Cave (Final Fantasy II)|Snow Cave]], [[Kashuan|Kas'ion Ruins]]<br>World Map: [[Kashuan|Kas'ion]]
+| gba location = [[Semitt Falls]], [[Bafsk Sewers]], [[Snow Cave (Final Fantasy II)|Snow Cave]], [[Kashuan|Kashuan Keep]], [[Kashuan|Kashuan Area]]
+| psp rank = 1
+| psp hp = 30
+| psp mp = 0
+| psp attack = 17
+| psp defense = 0
+| psp magic defense = 1 - 50
+| psp accuracy = 1 - 60
+| psp evasion = 0 - 0
+| psp gil = 9 - 75
+| gba rank = 1
+| gba hp = 30
+| gba mp = 0
+| gba attack = 17
+| gba defense = 0
+| gba magic defense = 1 - 50
+| gba accuracy = 1 - 60
+| gba evasion = 0 - 0
+| gba gil = 9 - 75
+| ps rank = 1
+| ps hp = 30
+| ps mp = 0
+| ps attack = 17
+| ps defense = 0
+| ps magic defense = 1 - 50%
+| ps accuracy = 1 - 60%
+| ps evasion = 0 - 0%
+| ps gil = 5 - 50
+| nes rank = 1
+| nes hp = 30
+| nes mp = 0
+| nes attack = 17
+| nes defense = 0
+| nes magic defense = 1 - 50%
+| nes accuracy = 1 - 60%
+| nes evasion = 0 - 0%
+| nes gil = 5 - 50
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = Weak
+| gba ice = Resist
+| gba lightning = 
+| gba poison = 
+| gba body = Resist
+| gba death = Absorb
+| gba matter = 
+| gba mind = Resist
+| ps fire = Weak
+| ps ice = Resist
+| ps lightning = 
+| ps poison = 
+| ps body = Resist
+| ps death = Absorb
+| ps matter = 
+| ps mind = Resist
+| nes fire = Weak
+| nes ice = Resist
+| nes lightning = 
+| nes poison = 
+| nes body = Resist
+| nes death = Absorb
+| nes matter = 
+| nes mind = Resist
+| psp drop = None
+| psp abilities = None
+| gba drop = None
+| gba abilities = None
+| ps drop = None
+| ps abilities = None
+| dsop drop = 
+| dsop abilities = 
+| nes drop = None
+| nes abilities = None
+}}
+
+== Gallery ==
+<gallery>
+Amano Zombie FFII.jpg|Artwork by Yoshitaka Amano.
+Amano Zombie FFII (color).jpg|Artwork colored.
+</gallery>
+
+== Etymology ==
+{{Etym|Zombie}}
+
+== Related enemies ==
+* [[Ghoul (Final Fantasy II)|Ghoul]]
+* [[Ghast (Final Fantasy II)|Ghast]]
+* [[Revenant (Final Fantasy II)|Revenant]]
+
+[[de:Zombie (FFII)]]
+[[es:Zombi (Final Fantasy II)]]
+[[it:Zombie (Final Fantasy II)]]
+[[Category:Enemies in Final Fantasy II]]
+

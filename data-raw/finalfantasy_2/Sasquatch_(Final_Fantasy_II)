@@ -1,0 +1,181 @@
+{{DISPLAYTITLE:Sasquatch (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Sasquatch
+| japanese = サスカッチ
+| romaji = Sasukatchi
+| lit = 
+| image = <gallery>
+Sasquatch from FFII Pixel Remaster sprite.png|PR
+Sasquatch FFII psp.png|PSP/Mobile
+Sasquatch-ff2-gba.png|GBA
+Sasquatch from FFII PS sprite.png|PS
+Sasquatch-ff2-nes.png|NES
+</gallery>
+| location = [[Semitt Falls]], Snow Plains, [[Poft]] Area, [[Salamand (Final Fantasy II)|Salamand]]
+
+Mythril, Dreadnought, Wind, Thundra (Arcane Labyrinth)
+| type = 
+| formations = 
+| aiscript = 
+}}
+The '''Sasquatch''' is an enemy from ''[[Final Fantasy II]]''. Despite its muscular appearance, it is quite weak and possesses very little HP. It is known as '''Big Foot''' in ''Dark Shadow over Palakia'', while Bigfoot appears as a separate monster in ''Dawn of Souls''.
+
+==Stats==
+{{infobox enemy stats FFII
+| pr prev = Snowman (Final Fantasy II)
+| pr prev no = 005
+| pr bestiary = 006
+| pr next = Icicle (Final Fantasy II)
+| pr next no = 007
+| psp prev = Snowman (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 006
+| psp next = Icicle (Final Fantasy II)
+| psp next no = 
+| gba prev = Snowman (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 006
+| gba next = Icicle (Final Fantasy II)
+| gba next no = 
+| ps prev = Snowman (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 006
+| ps next = Icicle (Final Fantasy II)
+| ps next no = 
+| nes = Sasquatch
+| dsop = Big Foot
+| ps = Sasquatch
+| gba = Sasquatch
+| psp = Sasquatch
+| psp location = [[Semitt Falls]], Snow Plains, [[Poft]] Area, [[Salamand (Final Fantasy II)|Salamand]]
+| nes location = [[Semitt Falls]]<br>World Map: Snow Plains, [[Poft]] Area, [[Salamand (Final Fantasy II)|Salamand]] area
+| dsop location = 
+| ps location = [[Semitt Falls]]<br>World Map: Snow Plains, [[Poft]] Area, [[Salamand (Final Fantasy II)|Salamand]] area
+| gba location = [[Semitt Falls]], Snow Plains, [[Poft]] Area, [[Salamand (Final Fantasy II)|Salamand]]
+| psp rank = 1
+| psp hp = 20
+| psp mp = 0
+| psp attack = 4
+| psp defense = 0
+| psp magic defense = 1 - 50
+| psp accuracy = 1 - 50
+| psp evasion = 1 - 10
+| psp gil = 9 - 75
+| gba rank = 1
+| gba hp = 20
+| gba mp = 0
+| gba attack = 4
+| gba defense = 0
+| gba magic defense = 1 - 50
+| gba accuracy = 1 - 50
+| gba evasion = 1 - 10
+| gba gil = 9 - 75
+| ps rank = 1
+| ps hp = 20
+| ps mp = 0
+| ps attack = 4
+| ps defense = 0
+| ps magic defense = 1 - 50%
+| ps accuracy = 1 - 50%
+| ps evasion = 1 - 10%
+| ps gil = 6 - 50
+| nes rank = 1
+| nes hp = 20
+| nes mp = 0
+| nes attack = 4
+| nes defense = 0
+| nes magic defense = 1 - 50%
+| nes accuracy = 1 - 50%
+| nes evasion = 1 - 10%
+| nes gil = 6 - 50
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = 
+| ps ice = 
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = 
+| nes ice = 
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = None
+| psp abilities = None
+| gba drop = None
+| gba abilities = None
+| ps drop = None
+| ps abilities = None
+| dsop drop = 
+| dsop abilities = 
+| nes drop = None
+| nes abilities = None
+| pr = Sasquatch
+| pr type = None
+| pr location = 
+| pr rank = 1
+| pr hp = 20
+| pr mp = 0
+| pr attack = 4
+| pr defense = 0
+| pr magic defense = 1 - 50%
+| pr accuracy = 1 - 50%
+| pr evasion = 1 - 10%
+| pr gil = 9 - 75
+| pr fire = 
+| pr ice = 
+| pr lightning = 
+| pr poison = 
+| pr psychic = 
+| pr instant death = 
+| pr changeable = 
+| pr spectral = 
+| pr drop = 
+| pr abilities = 
+}}
+
+== Other appearances ==
+=== ''[[Pictlogica Final Fantasy]]'' ===
+
+[[File:PFF Sasquatch FFII.png|left]]
+{{Enemy section|Pictlogica Final Fantasy}}
+{{clear|left}}
+
+=== ''[[Final Fantasy Record Keeper]]'' ===
+
+[[File:FFRK Sasquatch FFII.png|left|70px]]
+Sasquatch from ''Final Fantasy II'' appears as an enemy in ''Final Fantasy Record Keeper''.
+{{clear|left}}
+
+== Etymology ==
+{{Etym|Bigfoot}}
+
+== Related enemies ==
+* [[Snowman (Final Fantasy II)|Snowman]]
+* [[Bigfoot (Final Fantasy II)|Bigfoot]]
+
+[[de:Sasquatch]]
+[[es:Sascuach (Final Fantasy II)]]
+[[Category:Enemies in Final Fantasy II]]
+

@@ -1,0 +1,154 @@
+{{DISPLAYTITLE:Big Horn (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Big Horn
+| japanese = ビッグホーン
+| romaji = Bigguhōn
+| lit = 
+| image = <gallery>
+Big Horn from FFII Pixel Remaster battle sprite.png|PR
+FFII Big Horn psp.png|PSP/Mobile
+BigHorn-ff2-gba.png|GBA
+Gigan Rhino II PS.png|PS
+BigHorn-ff2-nes.png|NES
+</gallery>
+| sprite = [[File:BigHorn-NES-map.png|Field sprite from the NES version.]] [[File:Bighorn-map.png|Field sprite from the PSP and iOS versions.]] [[File:Big Horn from FFII Pixel Remaster field sprite.png|Field sprite from the Pixel Remaster version]]
+| location = [[Mysidia (Final Fantasy II)|Mysidia Land Bridge]], [[Tropical Island]], [[Mysidian Tower]], [[Cyclone (Final Fantasy II)|Cyclone]]<br>'''After obtaining [[Ultima (ability)|Ultima]]''': [[Altair (Final Fantasy II)|Altair]], [[Dreadnought (Final Fantasy II)|Dreadnought Area]], [[Poft]], Snow Plains
+
+Tracking, Woodlands, Cauldron (Arcane Labyrinth)
+| type = Boss
+| formations = 
+| aiscript = 
+|recurring appearance=Big Horn (creature)
+}}
+The '''Big Horn''', also known as the '''Gigan Rhino''', is a boss in ''[[Final Fantasy II]]'' that guards the mystical Black Mask on the [[Tropical Island]]. [[Firion]] and his party must defeat the Big Horn and obtain the [[Black Mask (Final Fantasy II)|Black Mask]] to gain access to the [[Ultima (ability)|Ultima spell]] in the [[Mysidian Tower]]. The Big Horn can also be encountered in the path to [[Mysidia (Final Fantasy II)|Mysidia]], where it can become a dangerous encounter for unprepared parties. They appear in packs of two to four.
+
+In the Tracking floor of the Arcane Labyrinth, this enemy can be met only by going to the wrong direction of the room.
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Zombie Borghen
+| psp prev no = 
+| psp bestiary = 048
+| psp next = Wild Horn (Final Fantasy II)
+| psp next no = 
+| gba prev = Zombie Borghen
+| gba prev no = 
+| gba bestiary = 048
+| gba next = Wild Horn (Final Fantasy II)
+| gba next no = 
+| ps prev = Zombie Borghen
+| ps prev no = 
+| ps bestiary = 048
+| ps next = Wild Horn (Final Fantasy II)
+| ps next no = 
+| ps = Gigan Rhino
+| gba = Big Horn
+| psp = Big Horn
+| psp location = [[Mysidia (Final Fantasy II)|Mysidia Land Bridge]], [[Tropical Island]], [[Mysidian Tower]], [[Cyclone (Final Fantasy II)|Cyclone]]<br>'''After obtaining [[Ultima (ability)|Ultima]]''': [[Altair (Final Fantasy II)|Altair]], [[Dreadnought (Final Fantasy II)|Dreadnought Area]], [[Poft]], Snow Plains
+| nes location = [[Tropical Island|Black Mask Island]], [[Mysidian Tower|Mysidia Tower]], [[Cyclone (Final Fantasy II)|Whirlwind]]<br>'''Before obtaining [[Ultima (ability)|Ultima]]''': (World Map) [[Mysidia (Final Fantasy II)|Mysidia Land Bridge]]<br>'''After obtaining [[Ultima (ability)|Ultima]]''': (World Map) [[Altair (Final Fantasy II)|Altea]], [[Dreadnought (Final Fantasy II)|Warship Area]], [[Poft]], Snow Plains
+| dsop location = 
+| ps location = [[Tropical Island]], [[Mysidian Tower]], [[Cyclone (Final Fantasy II)|Cyclone]]<br>'''Before obtaining [[Ultima (ability)|Ultima]]''': (World Map) [[Mysidia (Final Fantasy II)|Mysidia Land Bridge]]<br>'''After obtaining [[Ultima (ability)|Ultima]]''': (World Map) [[Altair (Final Fantasy II)|Altair]], [[Dreadnought (Final Fantasy II)|Dreadnought Area]], [[Poft]], Snow Plains
+| gba location = [[Mysidia (Final Fantasy II)|Mysidia Land Bridge]], [[Tropical Island]], [[Mysidian Tower]], [[Cyclone (Final Fantasy II)|Cyclone]]<br>'''After obtaining [[Ultima (ability)|Ultima]]''': [[Altair (Final Fantasy II)|Altair]], [[Dreadnought (Final Fantasy II)|Dreadnought Area]], [[Poft]], Snow Plains
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 4
+| gba hp = 1,140
+| gba mp = 0
+| gba attack = 50
+| gba defense = 50
+| gba magic defense = 6 - 30
+| gba accuracy = 4 - 85
+| gba evasion = 1 - 60
+| gba gil = 750 - 1,500
+| ps rank = 4
+| ps hp = 1,140
+| ps mp = 0
+| ps attack = 50
+| ps defense = 50
+| ps magic defense = 6 - 30%
+| ps accuracy = 4 - 85%
+| ps evasion = 1 - 60%
+| ps gil = 500 - 1,000
+| nes rank = 4
+| nes hp = 1,140
+| nes mp = 0
+| nes attack = 50
+| nes defense = 50
+| nes magic defense = 6 - 30%
+| nes accuracy = 4 - 85%
+| nes evasion = 1 - 60%
+| nes gil = 500 - 1,000
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = 
+| ps ice = 
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = 
+| nes ice = 
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = 
+| psp abilities = None
+| gba drop = None
+| gba abilities = None
+| ps drop = None
+| ps abilities = None
+| dsop drop = 
+| dsop abilities = 
+| nes drop = None
+| nes abilities = None
+}}
+
+== Strategy ==
+Like the [[Chimera (Final Fantasy II)|Chimera]] battle, the difficulty depends upon the number of Big Horns that appear. However, the Big Horns are significantly less dangerous creatures, with a higher-than-average Attack stat as their only notable feature. Cast [[Protect (ability)|Protect]] on the party and dispatch one Big Horn at a time.
+
+== Other appearances ==
+=== ''[[Final Fantasy Record Keeper]]'' ===
+[[File:FFRK Big Horn FFII.png|right]]
+{{Enemy section|Final Fantasy Record Keeper}}
+{{clear}}
+
+== Gallery ==
+<gallery>
+Amano Horn FFII.jpg|Artwork by Yoshitaka Amano.
+</gallery>
+
+== Related enemies ==
+* [[Wild Horn (Final Fantasy II)|Wild Horn]]
+* [[Death Horn]]
+
+[[de:Rhino Gigantos]]
+[[Category:Bosses in Final Fantasy II]]
+[[Category:Enemies in Final Fantasy II]]
+

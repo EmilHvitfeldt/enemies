@@ -1,0 +1,143 @@
+{{DISPLAYTITLE:Black Flan (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Black Flan
+| japanese = ブラックプリン
+| romaji = Burakku Purin
+| lit = Black Pudding
+| image = <gallery>
+Black Flan from FFII Pixel Remaster sprite.png|PR
+Black Flan FFII PSP.png|PSP/Mobile
+BlackFlan-ff2-gba.png|GBA
+Dark Flan II PS.png|PS
+BlackPudding-ff2-nes.png|NES
+</gallery>
+| location = World Map: Southern Point, [[Mysidia (Final Fantasy II)|Mysidia]], [[Cave of Mysidia]], [[Mysidian Tower]]
+
+Fire, Mysidia (Arcane Labyrinth)
+| recurring appearance = Black Flan
+}}
+The '''Black Flan''', also known as '''Dark Flan''', is an enemy from ''[[Final Fantasy II]]''. A member of the amorphous Flan clan, its extremely high Defense that shelters it from physical attacks. The only easy way to defeat a large clump of Black Flan is to target their entire group with an advanced [[Fire (element)|Fire]] spell, but even then, with 371 [[HP (stat)|HP]], they might have a chance to survive if it is not a direct spell.
+
+Black Flans may inflict the [[Poison (status)|Poison]] status ailment with their physical attacks.
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Red Mousse (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 079
+| psp next = Red Soul (Final Fantasy II)
+| psp next no = 
+| gba prev = Red Mousse (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 079
+| gba next = Red Soul (Final Fantasy II)
+| gba next no = 
+| ps prev = Red Mousse (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 079
+| ps next = Red Soul (Final Fantasy II)
+| ps next no = 
+| ps = Dark Flan
+| gba = Black Flan
+| psp = Black Flan
+| psp location = World Map: Southern Point, [[Mysidia (Final Fantasy II)|Mysidia]], [[Cave of Mysidia]], [[Mysidian Tower]]
+| nes location = World Map: Southern Point, [[Mysidia (Final Fantasy II)|Mysidia]], [[Cave of Mysidia|Mysidia Cave]], [[Mysidian Tower|Mysidia Tower]]
+| dsop location = 
+| ps location = World Map: Southern Point, [[Mysidia (Final Fantasy II)|Mysidia]], [[Cave of Mysidia|Mysidia Cave]], [[Mysidian Tower]]
+| gba location = World Map: Southern Point, [[Mysidia (Final Fantasy II)|Mysidia]], [[Cave of Mysidia]], [[Mysidian Tower]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 5
+| gba hp = 371
+| gba mp = 80
+| gba attack = 40
+| gba defense = 210
+| gba magic defense = 3 - 50
+| gba accuracy = 4 - 80
+| gba evasion = 0 - 0
+| gba gil = 450 - 900
+| ps rank = 5
+| ps hp = 370
+| ps mp = 80
+| ps attack = 40
+| ps defense = 210
+| ps magic defense = 3 - 50%
+| ps accuracy = 4 - 80%
+| ps evasion = 0 - 00%
+| ps gil = 300 - 600
+| nes rank = 5
+| nes hp = 370
+| nes mp = 80
+| nes attack = 40
+| nes defense = 210
+| nes magic defense = 3 - 50%
+| nes accuracy = 4 - 80%
+| nes evasion = 0 - 00%
+| nes gil = 300 - 600
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = Weak
+| gba ice = Resist
+| gba lightning = Resist
+| gba poison = Absorb
+| gba body = Resist
+| gba death = Resist
+| gba matter = Resist
+| gba mind = Resist
+| ps fire = Weak
+| ps ice = Resist
+| ps lightning = Resist
+| ps poison = Absorb
+| ps body = Resist
+| ps death = Resist
+| ps matter = Resist
+| ps mind = Resist
+| nes fire = Weak
+| nes ice = Resist
+| nes lightning = Resist
+| nes poison = Absorb
+| nes body = Resist
+| nes death = Resist
+| nes matter = Resist
+| nes mind = Resist
+| psp drop = 
+| psp abilities = Normal attacks may inflict [[Poison (status)|Poison]].
+| gba drop = Nothing
+| gba abilities = Normal attacks may inflict [[Poison (status)|Poison]].
+| ps drop = Nothing
+| ps abilities = Normal attacks may inflict [[Poison (status)|Poison]].
+| dsop drop = 
+| dsop abilities = 
+| nes drop = Nothing
+| nes abilities = Normal attacks may inflict [[Poison (status)|Poison]].
+}}
+
+== Etymology ==
+{{Etym|Flan}}
+
+{{Etym|Black Pudding}}
+
+== Related enemies ==
+* [[Green Slime (Final Fantasy II)|Green Slime]]
+* [[Yellow Jelly (Final Fantasy II)|Yellow Jelly]]
+* [[Red Mousse (Final Fantasy II)|Red Mousse]]
+* [[Flan Princess (Final Fantasy II)|Flan Princess]]
+
+[[de:Schwarzpudding]]
+[[it:Budino nero (Final Fantasy II)]]
+[[Category:Enemies in Final Fantasy II]]
+

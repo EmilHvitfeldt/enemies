@@ -1,0 +1,144 @@
+{{DISPLAYTITLE:Sand Worm (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Sand Worm
+| japanese = サンドウォーム
+| romaji = Sandowōmu
+| lit = 
+| image = <gallery>
+Sand Worm from FFII Pixel Remaster sprite.png|PR
+Sandworm-ff2-psp.png|PSP/Mobile
+SandWorm-ff2-gba.png|GBA
+Sand Worm from FFII PS sprite.png|PS
+SandWorm-ff2-nes.png|NES
+</gallery>
+| location = World Map after obtaining [[Ultima (ability)|Ultima]]: Great Desert, [[Kashuan]]
+Utopia, Cauldron (Arcane Labyrinth)
+| type = 
+| formations = 
+| aiscript = 
+|recurring appearance=Sand Worm
+}}
+The '''Sand Worm''' is an enemy from ''[[Final Fantasy II]]''.
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Roundworm
+| psp prev no = 
+| psp bestiary = 074
+| psp next = Abyss Worm (Final Fantasy II)
+| psp next no = 
+| gba prev = Roundworm
+| gba prev no = 
+| gba bestiary = 074
+| gba next = Abyss Worm (Final Fantasy II)
+| gba next no = 
+| ps prev = Roundworm
+| ps prev no = 
+| ps bestiary = 074
+| ps next = Abyss Worm (Final Fantasy II)
+| ps next no = 
+| ps = Sand Worm
+| gba = Sand Worm
+| psp = Sand Worm
+| psp location = World Map after obtaining [[Ultima (ability)|Ultima]]: Great Desert, [[Kashuan]]
+| nes location = World Map after obtaining [[Ultima (ability)|Ultima]]: Great Desert, [[Kashuan|Kashuon]]
+| dsop location = 
+| ps location = World Map after obtaining [[Ultima (ability)|Ultima]]: Great Desert, [[Kashuan|Kas'ion]]
+| gba location = World Map after obtaining [[Ultima (ability)|Ultima]]: Great Desert, [[Kashuan]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 6
+| gba hp = 1,290
+| gba mp = 190
+| gba attack = 100
+| gba defense = 40
+| gba magic defense = 6 - 30
+| gba accuracy = 7 - 85
+| gba evasion = 1 - 70
+| gba gil = 1,200 - 3,000
+| ps rank = 6
+| ps hp = 1,290
+| ps mp = 190
+| ps attack = 100
+| ps defense = 40
+| ps magic defense = 6 - 30%
+| ps accuracy = 7 - 85%
+| ps evasion = 1 - 70%
+| ps gil = 800 - 2,000
+| nes rank = 6
+| nes hp = 1,290
+| nes mp = 190
+| nes attack = 100
+| nes defense = 40
+| nes magic defense = 6 - 30%
+| nes accuracy = 7 - 85%
+| nes evasion = 1 - 70%
+| nes gil = 800 - 2,000
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = 
+| ps ice = 
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = 
+| nes ice = 
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = 
+| psp abilities = [[Earthquake|Earthquake X]]
+| gba drop = Nothing
+| gba abilities = [[Earthquake|Earthquake X]]
+| ps drop = Nothing
+| ps abilities = [[Earthquake|Quake 10]]
+| dsop drop = 
+| dsop abilities = 
+| nes drop = Nothing
+| nes abilities = [[Earthquake|Quake1]]
+}}
+
+== Battle ==
+Sand Worm is quick to use the [[Earthquake|Earthquake X]] move to inflict [[Quake (ability)|Earth]] damage on the entire party, so beware of that. They can also inflict severe physical damage to a single party member, making them an enemy to watch out for. These monsters tend to appear around Palamecia and Kashuan after the collection of the Ultima Tome, and may be a threat rather than a nuisance if your characters are not up to the basic level to defeat them. This is where the main design of this classic ''Final Fantasy'' enemy made its debut.
+
+== Gallery ==
+<gallery>
+FFII PSP Earthquake X.png|Earthquake X (PSP).
+</gallery>
+
+== Related enemies ==
+* [[Roundworm]]
+* [[Abyss Worm (Final Fantasy II)|Abyss Worm]]
+* [[Gigas Worm (Final Fantasy II)|Gigas Worm]]
+
+[[de:Sandwurm (FFII)]]
+[[Category:Enemies in Final Fantasy II]]
+

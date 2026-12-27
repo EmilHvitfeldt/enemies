@@ -1,0 +1,145 @@
+{{infobox enemy
+| release = FFII
+| name = Vampire Lady
+| japanese = バンパイアレディ
+| romaji = Banpaiaredi
+| lit = 
+| image = <gallery>
+Vampire Lady from FFII Pixel Remaster sprite.png|PR
+FFII VampireLady PSP.png|PSP/Mobile
+VampireLady-ff2-gba.png|GBA
+Succubus from FFII PS sprite.png|PS
+VampireLady-ff2-nes.png|NES
+</gallery>
+| location = [[Cyclone (Final Fantasy II)|Cyclone]], [[Jade Passage]]
+
+Arcane Labyrinth (Jade Passage)
+| type = 
+| formations = 
+| aiscript = 
+}}
+The '''Vampire Lady''', also known as the '''Succubus''', is an enemy from ''[[Final Fantasy II]]''. She is a very strong [[undead]] enemy with quite a few tricks up her sleeve and can be quite hard to beat, even at the moments they are supposed to be fought. Their physical attacks drain [[Stats|HP]] and they are resistant to every element except for [[Fire (element)|Fire]]. They can also turn your heroes against each other with the [[Entice|Charm IX]] spell, put the party to sleep with [[Sleep (ability)|Sleep XVI]], and can inflict [[Ice (element)|Ice]]-elemental damage with the [[Blizzard (ability)|Blizzard XII]] spell. The payout for defeating these difficult creatures is, thankfully, quite large. Also, since the Vampire Lady is undead, attacking her with the [[Blood Sword (weapon)|Blood Sword]] will heal her and damage the player.
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Vampire Girl
+| psp prev no = 
+| psp bestiary = 084
+| psp next = Emperor (boss)
+| psp next no = 
+| gba prev = Vampire Girl
+| gba prev no = 
+| gba bestiary = 084
+| gba next = Emperor (boss)
+| gba next no = 
+| ps prev = Vampire Girl
+| ps prev no = 
+| ps bestiary = 084
+| ps next = Emperor (boss)
+| ps next no = 
+| ps = Succubus
+| gba = Vampire Lady
+| psp = Vampire Lady
+| psp location = [[Cyclone (Final Fantasy II)|Cyclone]], [[Jade Passage]]
+| nes location = [[Cyclone (Final Fantasy II)|Whirlwind]], [[Jade Passage|Jade]]
+| dsop location = 
+| ps location = [[Cyclone (Final Fantasy II)|Cyclone]], [[Jade Passage]]
+| gba location = [[Cyclone (Final Fantasy II)|Cyclone]], [[Jade Passage]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 6
+| gba hp = 1,140
+| gba mp = 140
+| gba attack = 85
+| gba defense = 85
+| gba magic defense = 6 - 30
+| gba accuracy = 6 - 85
+| gba evasion = 1 - 70
+| gba gil = 2,250 - 15,000
+| ps rank = 6
+| ps hp = 1,140
+| ps mp = 140
+| ps attack = 85
+| ps defense = 85
+| ps magic defense = 6 - 30%
+| ps accuracy = 6 - 85%
+| ps evasion = 1 - 70%
+| ps gil = 500 - 1,000
+| nes rank = 6
+| nes hp = 1,140
+| nes mp = 140
+| nes attack = 85
+| nes defense = 85
+| nes magic defense = 6 - 30%
+| nes accuracy = 6 - 85%
+| nes evasion = 1 - 70%
+| nes gil = 500 - 1,000
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = Weak
+| gba ice = Resist
+| gba lightning = Resist
+| gba poison = Resist
+| gba body = Resist
+| gba death = Absorb
+| gba matter = Resist
+| gba mind = Resist
+| ps fire = Weak
+| ps ice = Resist
+| ps lightning = Resist
+| ps poison = Resist
+| ps body = Resist
+| ps death = Absorb
+| ps matter = Resist
+| ps mind = Resist
+| nes fire = Weak
+| nes ice = Resist
+| nes lightning = Resist
+| nes poison = Resist
+| nes body = Resist
+| nes death = Absorb
+| nes matter = Resist
+| nes mind = Resist
+| psp drop = 
+| psp abilities = [[Blizzard (ability)|Blizzard XII]], [[Entice|Charm IX]], [[Sleep (ability)|Sleep XVI]]
+| gba drop = [[Maiden's Kiss]], [[Blizzard (ability)|Blizzard Tome]], [[Hourglass]]
+| gba abilities = [[Blizzard (ability)|Blizzard XII]], [[Entice|Charm IX]], [[Sleep (ability)|Sleep XVI]]
+| ps drop = [[Maiden's Kiss]], [[Blizzard (ability)|Ice Scroll]], [[Hourglass]]
+| ps abilities = [[Blizzard (ability)|Ice 12]], [[Entice|Charm 9]], [[Sleep (ability)|Sleep 16]]
+| dsop drop = 
+| dsop abilities = Blizzard XII, Charm IX, Sleep XVI
+| nes drop = [[Maiden's Kiss|MaidKiss]], [[Blizzard (ability)|Ice Book]], [[Hourglass|Eggtimer]]
+| nes abilities = [[Blizzard (ability)|Ice12]], [[Entice|Wink9]], [[Sleep (ability)|Sleep16]]
+}}
+
+==Other appearances==
+===''[[Mobius Final Fantasy]]''===
+[[File:MFF Vampire Lady FFII.jpg|right|150px]]
+{{Section|Mobius Final Fantasy}}
+{{clear}}
+
+== Etymology ==
+{{Etym|Vampire}}
+
+It has also been known as the Succubus. {{Etym|Succubus}}
+
+== Related enemies ==
+* [[Vampire Girl]]
+* [[Miss Vamp (Final Fantasy II)|Miss Vamp]]
+
+[[de:Carmilla]]
+[[Category:Enemies in Final Fantasy II]]
+

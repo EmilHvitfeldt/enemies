@@ -1,0 +1,153 @@
+{{DISPLAYTITLE:Goblin Guard (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Goblin Guard
+| japanese = ゴブリンガード
+| romaji = Goburingādo
+| lit = 
+| image = <gallery>
+Goblin Guard from FFII Pixel Remaster sprite.png|PR
+Goblinguard-ff2-psp.png|PSP/Mobile
+GoblinGuard-ff2-gba.png|GBA
+Goblin Guard II PS.png|PS
+GoblinGuard-ff2-nes.png|NES
+</gallery>
+| location = [[Semitt Falls]], World Map: [[Salamand (Final Fantasy II)|Salamand]]
+
+Wild Rose, Dreadnought, Candelabra, Mythril, Sunfire, Goddess' Bell (Arcane Labyrinth)
+| type = 
+| formations = 
+| aiscript =
+|recurring appearance=Goblin Guard 
+}}
+The '''Goblin Guard''' is an enemy found in ''[[Final Fantasy II]]''. They possess an ability called Arrow 1 which can damage an ally regardless of row. Due to this they can be a nuisance in the early stages of the game; however, its HP is very low, so one hit is usually enough to defeat this enemy.
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Goblin (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 097
+| psp next = Goblin Prince (Final Fantasy II)
+| psp next no = 
+| gba prev = Goblin (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 097
+| gba next = Goblin Prince (Final Fantasy II)
+| gba next no = 
+| ps prev = Goblin (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 097
+| ps next = Goblin Prince (Final Fantasy II)
+| ps next no = 
+| ps = Goblin Guard
+| gba = Goblin Guard
+| psp = Goblin Guard
+| psp location = [[Semitt Falls]], World Map: [[Salamand (Final Fantasy II)|Salamand]]
+| nes location = [[Semitt Falls]], World Map: [[Paloom|Palm]], [[Poft]], [[Salamand (Final Fantasy II)|Salamando]]
+| dsop location = 
+| ps location = [[Semitt Falls]], World Map: [[Salamand (Final Fantasy II)|Salamand]]
+| gba location = [[Semitt Falls]], World Map: [[Salamand (Final Fantasy II)|Salamand]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 1
+| gba hp = 10
+| gba mp = 6
+| gba attack = 4
+| gba defense = 0
+| gba magic defense = 1 - 50
+| gba accuracy = 1 - 50
+| gba evasion = 1 - 10
+| gba gil = 9 - 75
+| ps rank = 1
+| ps hp = 10
+| ps mp = 6
+| ps attack = 4
+| ps defense = 0
+| ps magic defense = 1 - 50%
+| ps accuracy = 1 - 50%
+| ps evasion = 1 - 10%
+| ps gil = 6 - 50
+| nes rank = 1
+| nes hp = 10
+| nes mp = 6
+| nes attack = 4
+| nes defense = 0
+| nes magic defense = 1 - 50%
+| nes accuracy = 1 - 50%
+| nes evasion = 1 - 10%
+| nes gil = 6 - 50
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = 
+| ps ice = 
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = 
+| nes ice = 
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = 
+| psp abilities = Bow I
+| gba drop = None
+| gba abilities = Bow I
+| ps drop = None
+| ps abilities = Arrow 1
+| dsop drop = 
+| dsop abilities = Bow I
+| nes drop = None
+| nes abilities = Bow1
+}}
+
+== Gallery ==
+<gallery>
+FFII Arrow I EA PS.png|Arrow I (PSX).
+</gallery>
+
+== Other appearances ==
+=== ''[[Final Fantasy Record Keeper]]'' ===
+
+[[File:FFRK Goblin Guard FFII.png|left|80px]]
+Goblin Guard from ''Final Fantasy II'' appears as an enemy in ''Final Fantasy Record Keeper''.
+{{clear|left}}
+
+== Etymology ==
+{{Etym|Goblin}}
+
+== Related enemies ==
+* [[Goblin (Final Fantasy II)|Goblin]]
+* [[Goblin Prince (Final Fantasy II)|Goblin Prince]]
+* [[Li'l Murderer (Final Fantasy II)|Li'l Murderer]]
+
+[[de:Goblin-Wächter (FFII)]]
+[[it:Guardia goblin (Final Fantasy II)]]
+[[Category:Enemies in Final Fantasy II]]
+

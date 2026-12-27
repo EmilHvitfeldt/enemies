@@ -1,0 +1,175 @@
+{{DISPLAYTITLE:Ogre (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Ogre
+| japanese = オーガ
+| romaji = Ōga
+| lit = 
+| image = <gallery>
+Ogre from FFII Pixel Remaster sprite.png|PR
+Ogre FFII psp.png|PSP/Mobile
+Ogre-ff2-gba.png|GBA
+Ogre from FFII PS sprite.png|PS
+Ogre-ff2-nes.png|NES
+</gallery>
+| location =World Map (Deist Island, Northwest of Fynn, Deadnought Area),  Kashuan Keep
+
+Cave, Sunfire, Dragoons (Arcane Labyrinth) 
+| type = 
+| formations = 
+| aiscript = 
+|recurring appearance=Ogre
+}}
+[[Ogre|Ogres]] are a common random encounter in ''[[Final Fantasy II]]''. They are tough enemies with a potent physical attack and plenty of [[HP (stat)|HP]]. They often appear in groups and attempt to pound the party into submission. Despite this threat, targeting one Ogre at a time with physical attacks and offensive spells should be enough to bring them down quickly.
+
+==Stats==
+{{infobox enemy stats FFII
+| pr prev = Land Turtle (Final Fantasy II)
+| pr prev no = 013
+| pr bestiary = 014
+| pr next = Ogre Mage (Final Fantasy II)
+| pr next no = 015
+| psp prev = Land Turtle (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 014
+| psp next = Ogre Mage (Final Fantasy II)
+| psp next no = 
+| gba prev = Land Turtle (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 014
+| gba next = Ogre Mage (Final Fantasy II)
+| gba next no = 
+| ps prev = Land Turtle (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 014
+| ps next = Ogre Mage (Final Fantasy II)
+| ps next no = 
+| nes = Ogre
+| dsop = Ogre
+| ps = Ogre
+| gba = Ogre
+| psp = Ogre
+| psp location = 
+| nes location = [[Kashuan|Kashuon]], [[Deist Cavern (Final Fantasy II)|Dist Cave]]<br/>World Map: [[Dreadnought (Final Fantasy II)|Dreadnought]], [[Deist (Final Fantasy II)|Dist]]
+| dsop location = 
+| ps location = [[Kashuan|Kas'ion Ruins]], [[Deist Cavern (Final Fantasy II)|Deist Cave]]<br/>World Map: [[Dreadnought (Final Fantasy II)|Dreadnought]], [[Deist (Final Fantasy II)|Deist]]
+| gba location = [[Kashuan|Kashuan Keep]], [[Deist Cavern (Final Fantasy II)|Deist Cavern]]<br/>World Map: [[Dreadnought (Final Fantasy II)|Dreadnought]], [[Deist (Final Fantasy II)|Deist]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 2
+| gba hp = 100
+| gba mp = 0
+| gba attack = 25
+| gba defense = 17
+| gba magic defense = 2 - 50
+| gba accuracy = 1 - 65
+| gba evasion = 1 - 20
+| gba gil = 75 - 300
+| ps rank = 2
+| ps hp = 100
+| ps mp = 0
+| ps attack = 25
+| ps defense = 17
+| ps magic defense = 2 - 50%
+| ps accuracy = 1 - 65%
+| ps evasion = 1 - 20%
+| ps gil = 50 - 200
+| nes rank = 2
+| nes hp = 100
+| nes mp = 0
+| nes attack = 25
+| nes defense = 17
+| nes magic defense = 2 - 50%
+| nes accuracy = 1 - 65%
+| nes evasion = 1 - 20%
+| nes gil = 50 - 200
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = 
+| ps ice = 
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = 
+| nes ice = 
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = 
+| psp abilities = 
+| gba drop = [[Mythril equipment|Mythril Mace]], [[Mythril equipment|Mythril Helm]]
+| gba abilities = None
+| ps drop = [[Mythril equipment|Mythril Mace]], [[Mythril equipment|Mythril Helm]]
+| ps abilities = None
+| dsop drop = 
+| dsop abilities = 
+| nes drop = [[Mythril equipment|Mythril Mace]], [[Mythril equipment|Mythril Helm]]
+| nes abilities = None
+| pr = Ogre
+| pr type = Giant
+| pr location = 
+| pr rank = 2
+| pr hp = 100
+| pr mp = 0
+| pr attack = 25
+| pr defense = 17
+| pr magic defense = 2 - 50%
+| pr accuracy = 1 - 65%
+| pr evasion = 1 - 20%
+| pr gil = 75 - 300
+| pr fire = 
+| pr ice = 
+| pr lightning = 
+| pr poison = 
+| pr psychic = 
+| pr instant death = 
+| pr changeable = 
+| pr spectral = 
+| pr drop = [[Mythril Helm#Final Fantasy II|Mythril Helm]]<br>[[Mythril Mace#Final Fantasy II|Mythril Mace]]
+| pr abilities = 
+}}
+
+== Gallery ==
+<gallery>
+Amano Ogre FFII.jpg|[[Final Fantasy II concept art|Artwork]] by [[Yoshitaka Amano]].
+Amano Ogre FFII (color).jpg|Artwork colored.
+</gallery>
+
+== Etymology ==
+{{Etym|Ogre}}
+
+== Related enemies ==
+* [[Ogre Mage (Final Fantasy II)|Ogre Mage]]
+* [[Ogre Chief (Final Fantasy II)|Ogre Chief]]
+
+[[de:Oger (FFII)]]
+[[es:Ogro (Final Fantasy II)]]
+[[Category:Enemies in Final Fantasy II]]
+

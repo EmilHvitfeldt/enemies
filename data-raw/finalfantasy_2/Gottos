@@ -1,0 +1,163 @@
+{{infobox enemy
+| release = FFII
+| name = Gottos
+| japanese = ゴートス
+| romaji = Gōtosu
+| lit = 
+| image = <gallery>
+Gottos from FFII Pixel Remaster battle sprite.png|PR
+FFII Ghotos psp.png‎|PSP/Mobile
+Gottos-ff2-gba.png|GBA
+Gottos PS II.png|PS
+Gohtos-ff2-nes.png|NES
+</gallery>
+| sprite = [[File:Gottos-Front-NES-map.png|Field sprite for the NES version.]] [[File:Gottos-map.png|Field sprite for the PSP and iOS version.]] [[File:Gottos from FFII Pixel Remaster sprite.png|Field sprite for the Pixel Remaster version.]]
+| location = [[Fynn Castle|Castle Fynn]], [[Mysidian Tower]], [[Cyclone (Final Fantasy II)|Cyclone]], [[Palamecia Castle]], [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+
+Soul (Arcane Labyrinth)
+| type = Boss
+| formations = 
+| aiscript = 
+}}
+'''Gottos''' is a boss from ''[[Final Fantasy II]]''. He is located inside [[Castle Fynn]], during the [[Wild Rose Rebellion]] attempt to retake the city. [[Firion]] and his allies must defeat Gottos to complete the liberation of the town. In later areas of the game, such as [[Castle Palamecia]] and the [[Jade Passage]], Gottos will appear as a [[random encounter]], sometimes in packs of two to four.
+
+Gottos is a muscular, masked beast who wears a demonic cape over his back and wields a staff in his right hand. He also wears a loincloth and sandals (boots in some versions); giving him an appearance similar to that of a tribal oracle. He is blue-skinned in the NES version of the game, but in later versions he has a more human skin tone. He is often seen with a devilish smile.
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Scissorjaws
+| psp prev no = 
+| psp bestiary = 033
+| psp next = Beast Demon
+| psp next no = 
+| gba prev = Scissorjaws
+| gba prev no = 
+| gba bestiary = 033
+| gba next = Beast Demon
+| gba next no = 
+| ps prev = Scissorjaws
+| ps prev no = 
+| ps bestiary = 033
+| ps next = Beast Demon
+| ps next no = 
+| ps = Gottos
+| gba = Gottos
+| psp = Gottos
+| psp location = [[Fynn Castle|Castle Fynn]], [[Mysidian Tower]], [[Palamecia Castle]], [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| nes location = [[Fynn Castle|Phin Castle]], [[Mysidian Tower|Mysidia Tower]], [[Cyclone (Final Fantasy II)|Whirlwind]], [[Palamecia (Final Fantasy II)|Paramekia]]
+| dsop location = 
+| ps location = [[Fynn Castle|Castle Fynn]], [[Mysidian Tower]], [[Cyclone (Final Fantasy II)|Cyclone]], [[Palamecia Castle]]
+| gba location = [[Fynn Castle]], [[Mysidian Tower]], [[Cyclone (Final Fantasy II)|Cyclone]], [[Palamecia Castle]]
+| psp rank = 6
+| psp hp = 2,000
+| psp mp = 80
+| psp attack = 70
+| psp defense = 60
+| psp magic defense = 5 - 40
+| psp accuracy = 6 - 90
+| psp evasion = 1 - 65
+| psp gil = 1,200 - 3,000
+| gba rank = 6
+| gba hp = 2,000
+| gba mp = 80
+| gba attack = 70
+| gba defense = 60
+| gba magic defense = 5 - 40
+| gba accuracy = 6 - 90
+| gba evasion = 1 - 65
+| gba gil = 1,200 - 3,000
+| ps rank = 6
+| ps hp = 2,000
+| ps mp = 80
+| ps attack = 70
+| ps defense = 60
+| ps magic defense = 5 - 40%
+| ps accuracy = 6 - 90%
+| ps evasion = 1 - 65%
+| ps gil = 800, 1,000, 1,500, 2,000
+| nes rank = 6
+| nes hp = 2,000
+| nes mp = 80
+| nes attack = 70
+| nes defense = 60
+| nes magic defense = 5 - 40%
+| nes accuracy = 6 - 90%
+| nes evasion = 1 - 65%
+| nes gil = 800, 1,000, 1,500, 2,000
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = 
+| ps ice = 
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = 
+| nes ice = 
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = [[Final Fantasy II items|Bacchus's Wine]], [[Final Fantasy II weapons|Ripper]]<br>[[Final Fantasy II items|Haste Tome]]
+| psp abilities = Imbibe VI, Haste VI
+| gba drop = [[Final Fantasy II items|Bacchus's Wine]], [[Final Fantasy II weapons|Ripper]]<br>[[Final Fantasy II items|Haste Tome]]
+| gba abilities = Imbibe VI, Haste VI
+| ps drop = [[Bacchus's Wine|BacchusWine]], [[Final Fantasy II weapons|Ripper]], [[Haste (ability)|Haste Book]]
+| ps abilities = Berserk 6, Haste 6.
+| dsop drop = 
+| dsop abilities = Berserk 6, Haste 6
+| nes drop = [[Bacchus's Wine|BacchusWine]], [[Final Fantasy II weapons|Ripper]], [[Haste (ability)|Haste Book]]
+| nes abilities = Imbibe6, Haste6.
+}}
+
+== Battle ==
+Gottos spends the first two or three rounds of the fight using [[Berserk (ability)|Imbibe VI]], which will raise his Attack. He might use [[Haste (ability)|Haste VI]] on himself to raise his [[Speed (stat)|Speed stat]].
+
+=== Strategy ===
+The only challenge in fighting this beast is taking him out before he starts attacking with his boosted Attack. It is not worth protecting the party's warriors with [[Blink (status)|Blink]] or [[Protect (status)|Protect]]; the party should just pound Gottos to take him down in a matter of a few rounds.
+
+Gottos can be killed instantly if someone in the party casts [[Toad (ability)|Toad]] to a sufficiently high level (6 and up). For this trick to work before Gottos attacks, the caster that possesses Toad needs to have an [[Intelligence (stat)|Intelligence]] attribute higher than 30.
+
+== Other appearances ==
+=== ''[[Final Fantasy Record Keeper]]'' ===
+
+[[File:FFRK Gottos FFII.png|left]]
+{{Enemy section|Final Fantasy Record Keeper}}
+
+===''[[Final Fantasy Brave Exvius]]''===
+[[File:Gottos FFII from FFBE enemy sprite.png|thumb|150x150px]]
+{{Enemy section|Final Fantasy Brave Exvius}}{{clear}}
+
+== Gallery ==
+<gallery>
+Amano Gottos.jpg|Artwork by Yoshitaka Amano.
+Amano Gottos (color).jpg|Colored artwork.
+</gallery>
+
+== Related enemies ==
+* [[Beast Demon]]
+* [[Beast Devil]]
+
+[[de:Gotos]]
+[[it:Gottos]]
+[[Category:Bosses in Final Fantasy II]]
+[[Category:Enemies in Final Fantasy II]]
+

@@ -1,0 +1,140 @@
+{{DISPLAYTITLE:Green Soul (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Green Soul
+| japanese = グリーンソウル
+| romaji = Gurīnsouru
+| lit = 
+| image = <gallery>
+Green Soul from FFII Pixel Remaster sprite.png|PR
+Greensoul-ff2-psp.png|PSP/Mobile
+GreenSoul-ff2-gba.png|GBA
+Screamer II PS.png|PS
+GreenSoul-ff2-nes.png|NES
+</gallery>
+| location = [[Deist Cavern (Final Fantasy II)|Deist Cavern]], [[Fynn Castle]]
+| type = 
+| formations = 
+| aiscript = 
+}}
+The '''Green Soul''', also known as the '''Screamer''', is an enemy from ''[[Final Fantasy II]]''. It absorbs all elements, so only physical attacks or non-elemental spells can damage it. However, the Green Soul is a very friendly enemy: it will repeatedly cast [[Cure (ability)|Cure VI]] on the player party instead of healing its allies. It can be manipulated to make dungeon-crawling a bit easier, especially in the taxing hallways of [[Fynn Castle]]. A Green Soul group "guards" a treasure chest in the lower left area of [[Deist Cavern (Final Fantasy II)|Deist Cavern's]] second basement level, which holds a [[Mage's Staff|Mage Staff]].
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Red Soul (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 081
+| psp next = Yellow Soul (Final Fantasy II)
+| psp next no = 
+| gba prev = Red Soul (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 081
+| gba next = Yellow Soul (Final Fantasy II)
+| gba next no = 
+| ps prev = Red Soul (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 081
+| ps next = Yellow Soul (Final Fantasy II)
+| ps next no = 
+| ps = Screamer
+| gba = Green Soul
+| psp = Green Soul
+| psp location = [[Deist Cavern (Final Fantasy II)|Deist Cavern]], [[Fynn Castle]]
+| nes location = [[Deist Cavern (Final Fantasy II)|Dist Cave]], [[Fynn Castle|Phin Castle]]
+| dsop location = 
+| ps location = [[Deist Cavern (Final Fantasy II)|Deist Cave]], [[Fynn Castle]]
+| gba location = [[Deist Cavern (Final Fantasy II)|Deist Cavern]], [[Fynn Castle]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 4
+| gba hp = 6
+| gba mp = 60
+| gba attack = 25
+| gba defense = 17
+| gba magic defense = 3 - 40
+| gba accuracy = 1 - 70
+| gba evasion = 1 - 40
+| gba gil = 150 - 600
+| ps rank = 4
+| ps hp = 6
+| ps mp = 60
+| ps attack = 25
+| ps defense = 17
+| ps magic defense = 3 - 40%
+| ps accuracy = 1 - 70%
+| ps evasion = 1 - 40%
+| ps gil = 100 - 400
+| nes rank = 4
+| nes hp = 6
+| nes mp = 60
+| nes attack = 25
+| nes defense = 17
+| nes magic defense = 3 - 40%
+| nes accuracy = 1 - 70%
+| nes evasion = 1 - 40%
+| nes gil = 100 - 400
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = Absorb
+| gba ice = Absorb
+| gba lightning = Absorb
+| gba poison = Absorb
+| gba body = Absorb
+| gba death = Absorb
+| gba matter = Absorb
+| gba mind = Absorb
+| ps fire = Absorb
+| ps ice = Absorb
+| ps lightning = Absorb
+| ps poison = Absorb
+| ps body = Absorb
+| ps death = Absorb
+| ps matter = Absorb
+| ps mind = Absorb
+| nes fire = Absorb
+| nes ice = Absorb
+| nes lightning = Absorb
+| nes poison = Absorb
+| nes body = Absorb
+| nes death = Absorb
+| nes matter = Absorb
+| nes mind = Absorb
+| psp drop = 
+| psp abilities = [[Cure (ability)|Cure VI]]
+| gba drop = Nothing
+| gba abilities = [[Cure (ability)|Cure VI]]
+| ps drop = Nothing
+| ps abilities = [[Cure (ability)|Cure 6]]
+| dsop drop = 
+| dsop abilities = Cure VI
+| nes drop = Nothing
+| nes abilities = [[Cure (ability)|Cure6]]
+}}
+
+== Etymology ==
+{{Etym|Soul}}
+
+In the older translation, Green Soul was called Screamer. {{Etym|Screamer}}
+
+== Related enemies ==
+* [[Red Soul (Final Fantasy II)|Red Soul]]
+* [[Yellow Soul (Final Fantasy II)|Yellow Soul]]
+* [[Dark Soul (Final Fantasy II)|Dark Soul]]
+
+[[de:Heilgeist]]
+[[it:Anima verde]]
+[[Category:Enemies in Final Fantasy II]]
+

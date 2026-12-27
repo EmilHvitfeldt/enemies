@@ -1,0 +1,154 @@
+{{DISPLAYTITLE:Lamia (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Lamia
+| japanese = ラミア
+| romaji = Ramia
+| lit = 
+| image = <gallery>
+Lamia from FFII Pixel Remaster sprite.png|PR
+Lamia-ff2-psp.png|PSP/Mobile
+Lamia-ff2-gba.png|GBA
+Lamia II PS.png|PS
+Lamia-ff2-nes.png|NES
+</gallery>
+| location = [[Cyclone (Final Fantasy II)|Cyclone]], [[Palamecia (Final Fantasy II)|Palamecia]], [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+
+Dragoons (Arcane Labyrinth)
+| type = 
+| formations = 
+| aiscript = 
+|recurring appearance=Lamia
+}}
+The '''Lamia''' is an enemy from ''[[Final Fantasy II]]''. A seducing enemy, she can use the [[Entice|Charm IV]] spell to turn party members against each other. [[Silence (status)|Silencing]] these enemies can prevent them from using their spells, thus allowing them to be taken down much more quickly. They are uncommonly found with a [[Lamia Queen (Final Fantasy II)|Lamia Queen]], usually in the back row, preventing her from being hit by physical attacks. The best strategy for that is to slay the Lamias as quickly as can be so the protected Lamia Queen cannot enfeeble the party too heavily.
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Coeurl (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 112
+| psp next = Lamia Queen (Final Fantasy II)
+| psp next no = 
+| gba prev = Coeurl (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 112
+| gba next = Lamia Queen (Final Fantasy II)
+| gba next no = 
+| ps prev = Coeurl (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 112
+| ps next = Lamia Queen (Final Fantasy II)
+| ps next no = 
+| nes = Lamia
+| dsop = Lamia
+| ps = Lamia
+| gba = Lamia
+| psp = Lamia
+| psp location = [[Cyclone (Final Fantasy II)|Cyclone]], [[Palamecia (Final Fantasy II)|Palamecia]], [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| nes location = [[Cyclone (Final Fantasy II)|Cyclone]], [[Palamecia (Final Fantasy II)|Paramekia]], [[Pandaemonium (Final Fantasy II)|Pandemonium]]
+| dsop location = 
+| ps location = [[Cyclone (Final Fantasy II)|Cyclone]], [[Palamecia (Final Fantasy II)|Palamecia]], [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| gba location = [[Cyclone (Final Fantasy II)|Cyclone]], [[Palamecia (Final Fantasy II)|Palamecia]], [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 6
+| gba hp = 1,000
+| gba mp = 60
+| gba attack = 70
+| gba defense = 70
+| gba magic defense = 6 - 30
+| gba accuracy = 6 - 85
+| gba evasion = 1 - 65
+| gba gil = 1,200 - 3,000
+| ps rank = 6
+| ps hp = 1,000
+| ps mp = 60
+| ps attack = 70
+| ps defense = 70
+| ps magic defense = 6 - 30%
+| ps accuracy = 6 - 85%
+| ps evasion = 1 - 65%
+| ps gil = 800 - 2,000
+| nes rank = 6
+| nes hp = 1,000
+| nes mp = 60
+| nes attack = 70
+| nes defense = 70
+| nes magic defense = 6 - 30%
+| nes accuracy = 6 - 85%
+| nes evasion = 1 - 65%
+| nes gil = 800 - 2,000
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = 
+| ps ice = 
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = 
+| nes ice = 
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = 
+| psp abilities = [[Blink (ability)|Blink VIII]], [[Entice|Charm IV]], normal attacks may cause [[Sleep (status)|Sleep]]
+| gba drop = Nothing
+| gba abilities = [[Blink (ability)|Blink VIII]], [[Entice|Charm IV]], normal attacks may cause [[Sleep (status)|Sleep]]
+| ps drop = Nothing
+| ps abilities = [[Blink (ability)|Blink 8]], [[Entice|Temptation 4]], normal attacks may cause [[Sleep (status)|Sleep]]
+| dsop drop = 
+| dsop abilities = Blink VIII, Charm IX
+| nes drop = Nothing
+| nes abilities = [[Blink (ability)|Blink8]], [[Entice|Wink4]], normal attacks may cause [[Sleep (status)|Sleep]]
+}}
+
+==Other appearances==
+===''[[Final Fantasy Brave Exvius]]''===
+[[File:Lamia FFII from FFBE enemy sprite.png|thumb|150x150px]]
+{{Enemy section|Final Fantasy Brave Exvius}}
+{{clear}}
+
+== Gallery ==
+<gallery>
+FF2 Lamia Artwork.png|Artwork by [[Yoshitaka Amano]]
+FF2 Lamia artwork (color).jpg|Colored artwork.
+</gallery>
+
+== Etymology ==
+{{Etym|Lamia}}
+
+== Related enemies ==
+* [[Lamia Queen (Final Fantasy II)|Lamia Queen]]
+* [[Lamia Matriarch (Final Fantasy II)|Lamia Matriarch]]
+
+[[de:Lamia (FFII)]]
+[[it:Lamia (Final Fantasy II)]]
+[[Category:Enemies in Final Fantasy II]]
+

@@ -1,0 +1,196 @@
+{{infobox enemy
+| release = FFII
+| name = Emperor
+| japanese = こうてい
+| romaji = Koutei
+| lit = 
+| image = <gallery>
+Emperor of Hell from FFII Pixel Remaster battle sprite.png|PR
+EmperorPalamecia.png‎|PSP/Mobile
+EmperorF-ff2-gba.png|GBA
+FF2 Origins Emperor 2nd.png|PS
+EmperorF-ff2-nes.png|NES
+</gallery>
+| location = [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| type = Final Boss
+| formations = 
+| aiscript = 
+|character=Emperor Mateus
+}}
+{{Quote|You have braved the bowels of Hell to reach me. But the hand of man, which deals in false justice and forsaken love, can never hope to defeat the lord master of Hell!|The Emperor}}
+
+The dark half of the '''Emperor''' is the [[final boss]] of ''[[Final Fantasy II]]''. He is faced on his throne at the top level of [[Pandaemonium (Final Fantasy II)|Castle Pandaemonium]]. Defeating the Emperor [[The End (term)|completes the game]].
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Astaroth (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 128
+| psp next = Giga Parasite (Final Fantasy II)
+| psp next no = 
+| gba prev = Astaroth (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 128
+| gba next = Giga Parasite (Final Fantasy II)
+| gba next no = 
+| ps prev = Astaroth (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 128
+| ps next = Leg Eater (Final Fantasy II)
+| ps next no = 001
+| ps = Emperor
+| gba = Emperor
+| psp = Emperor
+| psp location = [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| nes location = [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| dsop location = 
+| ps location = [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| gba location = [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| psp rank = 1
+| psp hp = 15000
+| psp mp = 540
+| psp attack = 180 (Drain)
+| psp defense = 210
+| psp magic defense = 16 - 70
+| psp accuracy = 8 - 100
+| psp evasion = 2 - 80
+| psp gil = 0 - 0
+| gba rank = 1
+| gba hp = 15,000
+| gba mp = 540
+| gba attack = 180 (Drain)
+| gba defense = 210
+| gba magic defense = 16 - 70
+| gba accuracy = 8 - 100
+| gba evasion = 2 - 80
+| gba gil = 0 - 0
+| ps rank = N/A
+| ps hp = 10,000
+| ps mp = 540
+| ps attack = 180 (Drain)
+| ps defense = 210
+| ps magic defense = 70%
+| ps accuracy = 100%
+| ps evasion = 80%
+| ps gil = 0 - 0
+| nes rank = N/A
+| nes hp = 10,000
+| nes mp = 540
+| nes attack = 180
+| nes defense = 210
+| nes magic defense = 70%
+| nes accuracy = 100%
+| nes evasion = 80%
+| nes gil = 0 - 0
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = Resist
+| gba ice = Resist
+| gba lightning = Resist
+| gba poison = Resist
+| gba body = Resist
+| gba death = Absorb
+| gba matter = Absorb
+| gba mind = Resist
+| ps fire = Resist
+| ps ice = Resist
+| ps lightning = Resist
+| ps poison = Resist
+| ps body = Resist
+| ps death = Absorb
+| ps matter = Absorb
+| ps mind = Resist
+| nes fire = Resist
+| nes ice = Resist
+| nes lightning = Resist
+| nes poison = Resist
+| nes body = Resist
+| nes death = Absorb
+| nes matter = Absorb
+| nes mind = Resist
+| psp drop = None
+| psp abilities = [[Starfall (ability)|Starfall X]], [[Blind (ability)|Blind XVI]], [[Curse (ability)|Curse XVI]], [[Dispel|Dispel XVI]], [[Flare (ability)|Flare XVI]], [[Slow (ability)|Slow XVI]], physical attacks [[Drain (ability)|Drains]] HP
+| gba drop = None
+| gba abilities = [[Starfall (ability)|Starfall X]], [[Blind (ability)|Blind XVI]], [[Curse (ability)|Curse XVI]], [[Dispel|Dispel XVI]], [[Flare (ability)|Flare XVI]], [[Slow (ability)|Slow XVI]], physical attacks [[Drain (ability)|Drains]] HP
+| ps drop = None
+| ps abilities = [[Starfall (ability)|Meteo 10]], [[Blind (ability)|Blind 16]], [[Curse (ability)|Curse 16]], [[Dispel|Dispel 16]], [[Flare (ability)|Flare 16]], [[Slow (ability)|Slow 16]], physical attacks [[Drain (ability)|Drains]] HP
+| dsop drop = 
+| dsop abilities = [[Blind (ability)|Blind XVI]], [[Curse (ability)|Curse XVI]], [[Dispel|Dispel XVI]], [[Flare (ability)|Flare XVI]], [[Slow (ability)|Slow]], [[Starfall (ability)|Starfall X]]
+| nes drop = None
+| nes abilities = [[Starfall (ability)|Meteo10]], [[Blind (ability)|Blnd16]], [[Curse (ability)|Curs16]], [[Dispel|Dspl16]], [[Flare (ability)|Flar16]], [[Slow (ability)|Slow16]], physical attacks [[Drain (ability)|Drains]] HP
+}}
+
+== Battle ==
+[[File:FFII Blind XVI.png|Blind XVI in the PSP version.|thumb|left]]
+The Emperor is powerful and attacks relentlessly, similar to the [[Light Emperor]]. His physical attacks bear the same drain effect that [[Astaroth (Final Fantasy II)|Astaroth]] had, meaning every hit he lands will replenish his [[HP (stat)|HP]]. He will attempt to inflict a handful of [[Final Fantasy II statuses|status effects]] on the party to hamper their attack, including [[Blind (status)|Blind]], [[Slow (status)|Slow]], and [[Curse (status)|Curse]]. His offensive magic arsenal includes the powerful [[Flare (ability)|Flare XVI]] and [[Starfall (ability)|Starfall X]], which hits the whole party. The Emperor resists all elemental attack magic and absorbs all status ailments.
+
+=== Strategy ===
+It is advised to emphasize [[Evasion]] rather than raw [[Defense (stat)|Defense]], since the Emperor's extremely high attack power and number of hits can inflict major damage even to a character fully clad in [[Genji equipment]], causing him to regain large amounts of HP while dealing massive damage to the party. All party members should be equipped with shields and preferably light armor. [[Blink (ability)|Blink]] is preferable to [[Protect (ability)|Protect]], as it boosts evasion.
+
+[[Berserk (ability)|Berserk]] and [[Haste (ability)|Haste]] are important to cast on attackers to increase their damage output. The status effects the Emperor inflicts should be dealt with quickly, especially Curse, as its Defense drop leaves the afflicted vulnerable to being KO'd. Mages should use [[Holy (ability)#Final Fantasy II|Holy]], [[Flare (ability)#Final Fantasy II|Flare]], or [[Ultima (ability)#Final Fantasy II|Ultima]] to attack.
+
+The [[Blood Sword (weapon)#Final Fantasy II|Blood Sword]] is famously effective against the Emperor, draining at least 1/16th of the Emperor's HP and dealing more damage than most weapons. The [[Ancient Sword (Final Fantasy II)|Ancient Sword]] is also useful, as its Curse effect bypasses the Emperor's status protection and weakens his attacks and defenses. The Emperor does not have the Undead flag that would have negated the Blood Sword. 
+
+One particular strategy is to move all but one character with a high Evasion to the back [[row]] before casting Blink on the front-row character. The party can use [[Osmose (ability)|Osmose]] until the Emperor's MP is drained, leaving him unable to use his spells. If the front-row character's Evasion is high enough, they can avoid all or almost all of the Emperor's hits, allowing the party to whittle away the Emperor's HP.
+
+== Other appearances ==
+===''[[Dissidia Final Fantasy]]''===
+[[File:Dissidia Mateus ex.png|Emperor's "Dark Emperor" render from Dissidia Final Fantasy.|right|100px]]
+The [[Emperor Mateus (Dissidia PSP)|Emperor]] in ''[[Dissidia Final Fantasy (2008)|Dissidia Final Fantasy]]'' and ''[[Dissidia 012 Final Fantasy]]'' has an [[alternate outfit]] modeled after his final boss appearance from ''Final Fantasy II''.{{clear}}
+=== ''[[Theatrhythm Final Fantasy Curtain Call]]'' ===
+[[File:Theatrhythm CC Emperor.png|right|100x100px|Emperor]]
+{{Quote|The emperor of Palamecia covers all the world with darkness, using his army to try to make the entire planet his own. Even after death, he sets himself up as emperor over Hell itself.|The Emperor's CollectaCard}}
+Emperor appears as an enemy in [[Battle Music Sequence]]s. His design derives from the Famicom version.{{clear}}
+
+=== ''[[Pictlogica Final Fantasy]]'' ===
+[[File:PFF Emperor FFII.png|right]]
+{{Enemy section|Pictlogica Final Fantasy}}
+{{clear}}
+
+=== ''[[Final Fantasy All the Bravest]]'' ===
+[[File:Emperor Mateus ATB.png|right|100px]]
+{{Quote|Returned from Hell with all its power, this fiend is simply as evil as they come.|Description.}}
+The Emperor is fought in Palamecia Desert. He uses Knock Silly and Starfall and drops a Golden Spear. His design derives from the Famicom version.{{clear}}
+
+===''[[Final Fantasy Brave Exvius]]''===
+The Emperor of Hell appears in game as part of the [[Final Fantasy Series Boss Battles|Series Boss Battles]], representing ''Final Fantasy II''. The Emperor's arsenal of attacks almost exclusively Fire attacks, most of which are not used in his original incarnation. His drain attack is also replaced by his human counterpart's Elixir supply.
+
+=== ''[[Final Fantasy Trading Card Game]]'' ===
+[[File:TheEmperor PR TCG.png|right|100px]]
+The Emperor appears with an Ice-elemental card. His design derives from the Famicom version.
+
+=== ''[[Stranger of Paradise Final Fantasy Origin]]'' ===
+The Emperor of Hell appears as the secret final boss for the DLC storyline "Different Future", where he acts as the second phase of the second battle with the Emperor. It is called "The Hell Risen" in this game.{{clear}}
+
+== Behind the scenes ==
+[[File:EmperorF-ff2-nes.png|right]]
+In the original Famicom version, the Emperor has a unique targeting byte for the final boss battle. This results in [[Wizard Staff bug|a bug when using the Wizard Staff as an item]] to cast Scourge XVI. The spell will target one random enemy or ally, but it does not exclude the Emperor's unique targeting byte, potentially causing the spell to target the Emperor, despite him not being present (resulting in no effect). The Famicom version Emperor is the only final boss in the [[Final Fantasy series|''Final Fantasy'' series]] where the characters do a [[victory pose]] after winning. This is changed in the remakes.
+
+In the cutscene preceding the battle with the Light Emperor, where [[Minwu (Final Fantasy II)|Minwu]], [[Scott (Final Fantasy II)|Scott]], [[Ricard Highwind|Ricard]], and [[Josef (Final Fantasy II)|Josef]] experience a vision of the battle, [[Firion]] uses the [[Masamune (Final Fantasy II)|Masamune]] on the Emperor, with [[Maria (Final Fantasy II)|Maria]] following up with Holy Lv. 16; the Emperor retaliating by casting Flare XVI on Maria; [[Guy]] using an [[Elixir (Final Fantasy II)|Elixir]] on himself, [[Leon (Final Fantasy II)|Leon]] attempting to strike the Emperor down with the [[Excalibur (Final Fantasy II)|Excalibur]] and the [[Sun Blade (Final Fantasy II)|Sun Blade]], but missing him, and Guy and Maria following up with the [[Rune Axe (Final Fantasy II)|Rune Axe]] and [[Yoichi's Bow (Final Fantasy II)|Yoichi's Bow]], respectively; Leon casting Cure Lv. 16 on the party; the Emperor casting Starfall X, and Firion casting Ultima Lv. 16 on the Emperor in return.
+
+In the GBA and PS versions, the Emperor's battle sprite has a lower half and torso, while in all other appearances, he lacks these.
+
+== Gallery ==
+<gallery>
+FFII Starfall10 PS.png|Starfall X in the ''Origins'' version.
+FFII Starfall10 GBA.png|Starfall X in the ''Advance'' version.
+FFII Curse XVI.png|Curse XVI in the PSP version.
+FFII Flare XVI.png|Flare XVI in the PSP version.
+FFII Slow XVI.png|Slow XVI in the PSP version.
+</gallery>
+
+== Related enemies ==
+* [[Emperor (boss)|Emperor (#85)]]
+* [[Emperor (Soul of Rebirth)]]
+
+[[de:Imperator (Endgegner)]]
+[[it:Imperatore (boss finale)]]
+[[Category:Bosses in Final Fantasy II]]
+[[Category:Final bosses]]
+

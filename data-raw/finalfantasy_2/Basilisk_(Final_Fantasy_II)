@@ -1,0 +1,144 @@
+{{DISPLAYTITLE:Basilisk (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Basilisk
+| japanese = バシリスク
+| romaji = Bashirisuku
+| image = <gallery>
+Basilisk from FFII Pixel Remaster sprite.png|PR
+Basilisk-ff2-psp.png|PSP/Mobile
+Basilisk-ff2-gba.png|GBA
+Basilisk II PS.png|PS
+Basilisk-ff2-nes.png|NES
+</gallery>
+| location = [[Mysidian Tower]]
+
+Wyverns (Arcane Labyrinth)
+| recurring appearance = Basilisk
+}}
+The '''Basilisk''' is an enemy from ''[[Final Fantasy II]]''. It can use the [[Stone Gaze|Gaze V]] move, which inflicts [[Petrify (status)|Petrify]] on one target.
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Great Malboro (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 068
+| psp next = Salamander (Final Fantasy II)
+| psp next no = 
+| gba prev = Great Malboro (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 068
+| gba next = Salamander (Final Fantasy II)
+| gba next no = 
+| ps prev = Great Malboro (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 068
+| ps next = Salamander (Final Fantasy II)
+| ps next no = 
+| ps = Basilisk
+| gba = Basilisk
+| psp = Basilisk
+| psp location = [[Mysidian Tower]]
+| nes location = [[Mysidian Tower|Mysidia Tower]]
+| dsop location = [[Mysidian Tower]]
+| ps location = [[Mysidian Tower]]
+| gba location = [[Mysidian Tower]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 6
+| gba hp = 750
+| gba mp = 140
+| gba attack = 70
+| gba defense = 50
+| gba magic defense = 6 - 30
+| gba accuracy = 6 - 80
+| gba evasion = 1 - 65
+| gba gil = 740 - 1,500
+| ps rank = 6
+| ps hp = 750
+| ps mp = 140
+| ps attack = 70
+| ps defense = 50
+| ps magic defense = 6 - 30%
+| ps accuracy = 6 - 80%
+| ps evasion = 1 - 65%
+| ps gil = 500 - 1,000
+| nes rank = 6
+| nes hp = 750
+| nes mp = 140
+| nes attack = 70
+| nes defense = 50
+| nes magic defense = 6 - 30%
+| nes accuracy = 6 - 80%
+| nes evasion = 1 - 65%
+| nes gil = 500 - 1,000
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = 
+| ps ice = 
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = 
+| nes ice = 
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = 
+| psp abilities = [[Stone Gaze|Gaze V]]
+| gba drop = Nothing
+| gba abilities = [[Stone Gaze|Gaze V]]
+| ps drop = Nothing
+| ps abilities = [[Stone Gaze|Glare 5]]
+| dsop drop = Nothing
+| dsop abilities = Glare
+| nes drop = Nothing
+| nes abilities = [[Stone Gaze|Gaze5]]
+}}
+
+== Gallery ==
+<gallery>
+Amano Basilisk.jpg|Artwork by Yoshitaka Amano.
+Amano Basilisk (color).jpg|Colored version of artwork by Yoshitaka Amano.
+FFII Gaze5 PS.png|Gaze5 (PSX).
+FFII Gaze5 GBA.png|Gaze5 (GBA).
+</gallery>
+
+== Etymology ==
+{{Etym|Basilisk}}
+
+== Related enemies ==
+* [[Salamander (Final Fantasy II)|Salamander]]
+* [[Ice Lizard (Final Fantasy II)|Ice Lizard]]
+* [[Catoblepas (Final Fantasy II)|Catoblepas]]
+
+[[de:Basilisk (FFII)]]
+[[Category:Enemies in Final Fantasy II]]
+

@@ -1,0 +1,174 @@
+{{DISPLAYTITLE:Behemoth (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Behemoth
+| japanese = ベヒーモス
+| romaji = Behīmosu
+| lit = 
+| image = <gallery>
+Behemoth from FFII Pixel Remaster battle sprite.png|PR
+FFII Behemoth psp.png|PSP/Mobile
+Behemoth-ff2-gba.png|GBA
+Behemoth II PS.png|PS
+Behemoth-ff2-nes.png|NES
+</gallery>
+| sprite = [[File:Behemoth-Front-NES.png|Field sprite from the NES version.]] [[File:FFII PS - Behemoth-map.png|Field sprite from the PS version.]] [[File:Behemoth-map.png|Fielkd sprite from the PSP and iOS version.]] [[File:Behemoth from FFII Pixel Remaster field sprite.png|Field sprite from the PR version.]]
+| location = [[Coliseum (Final Fantasy II)|Coliseum]], [[Arcane Labyrinth]]<br>World Map: [[Mysidia (Final Fantasy II)|Mysidia]]
+| type =Boss, enemy 
+| formations = 
+| aiscript = 
+|recurring appearance=Behemoth
+}}
+The '''Behemoth''' is an enemy and a boss from ''[[Final Fantasy II]]''. It is a rare [[random encounter|encounter]] found fought near [[Mysidia (Final Fantasy II)|Mysidia]], making it an unfortunate find for those trying to journey to Mysidia early in the game.
+
+It is encountered as a boss when [[Firion]] and his party, along with [[Gordon (Final Fantasy II)|Gordon]], enter the Palamecian [[Coliseum (Final Fantasy II)|Coliseum]] to rescue the abducted [[Princess Hilda]]. They realize too late that it is a trap, and the Behemoth is unleashed on the heroes.
+
+With its defeat the party will gain access to the [[Coliseum (Final Fantasy II)|Coliseum's]] dungeon, from which Princess Hilda may be rescued.
+
+It also appears as a boss on the [[Arcane Labyrinth/Magic and Spirits#Ekmet Teloess|Ekmet Teloess]] floor of the [[Arcane Labyrinth]], and serves as the boss of the Arcane Labyrinth's Northwest Quarter if the player has learned between 7 and 12 main story [[Key Terms]].
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Thunder Gigas (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 118
+| psp next = King Behemoth (Final Fantasy II)
+| psp next no = 
+| gba prev = Thunder Gigas (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 118
+| gba next = King Behemoth (Final Fantasy II)
+| gba next no = 
+| ps prev = Thunder Gigas (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 118
+| ps next = King Behemoth (Final Fantasy II)
+| ps next no = 
+| nes = Behemoth
+| dsop = Behemoth
+| ps = Behemoth
+| gba = Behemoth
+| psp = Behemoth
+| psp location = [[Coliseum (Final Fantasy II)|Coliseum]], [[Arcane Labyrinth]]<br>World Map: [[Mysidia (Final Fantasy II)|Mysidia]]
+| nes location = [[Coliseum (Final Fantasy II)|Coliseum]]<br>World Map: [[Mysidia (Final Fantasy II)|Mysidia]]
+| dsop location = 
+| ps location = [[Coliseum (Final Fantasy II)|Coliseum]]<br>World Map: [[Mysidia (Final Fantasy II)|Mysidia]]
+| gba location = [[Coliseum (Final Fantasy II)|Coliseum]]<br>World Map: [[Mysidia (Final Fantasy II)|Mysidia]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 6
+| gba hp = 2,000
+| gba mp = 0
+| gba attack = 90
+| gba defense = 65
+| gba magic defense = 5 - 50
+| gba accuracy = 3 - 95
+| gba evasion = 1 - 40
+| gba gil = 0 - 0
+| ps rank = 6
+| ps hp = 1,620
+| ps mp = 0
+| ps attack = 85
+| ps defense = 50
+| ps magic defense = 4 - 50%
+| ps accuracy = 3 - 95%
+| ps evasion = 1 - 40%
+| ps gil = None
+| nes rank = 6
+| nes hp = 1,620
+| nes mp = 0
+| nes attack = 85
+| nes defense = 50
+| nes magic defense = 4 - 50%
+| nes accuracy = 3 - 95%
+| nes evasion = 1 - 40%
+| nes gil = None
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = 
+| ps ice = 
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = 
+| nes ice = 
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = 
+| psp abilities = None
+| gba drop = None
+| gba abilities = None
+| ps drop = None
+| ps abilities = None
+| dsop drop = 
+| dsop abilities = 
+| nes drop = None
+| nes abilities = None
+}}
+
+== Battle ==
+The Behemoth is a deadly foe, but a simpler than the [[Lamia Queen (Final Fantasy II)|Lamia Queen]], which precedes it. Behemoth does not use any status-effecting spells, but prefers brute force, which is backed by an impressive Attack stat. He boasts high HP and Defense stats, which lengthen the fight.
+
+=== Strategy ===
+The Behemoth, while intimidating, can be an easy fight. While it inflicts heavy damage with its attack, its low number of hits and sole use of physical attacks makes [[Blink (ability)|Blink]] very effective against it, potentially leaving it unable to inflict any damage at all.
+
+== Other appearances ==
+=== ''[[Pictlogica Final Fantasy]]'' ===
+[[File:PFF Behemoth FFII.png|thumb|150x150px]]
+{{Enemy section|Pictlogica Final Fantasy}}{{clear}}
+
+=== ''[[Final Fantasy Record Keeper]]'' ===
+[[File:FFRK Behemoth FFII.png|thumb|150x150px]]
+The Behemoth is fought in some ''Final Fantasy II'' dungeons, and as a boss in the [[Crushdown]] [[Nightmare Dungeon]]. In all its incarnations the Behemoth uses various physical attacks.{{clear}}
+
+===''[[Final Fantasy Brave Exvius]]''===
+[[File:Behemoth FFII from FFBE enemy sprite.png|thumb|150x150px]]
+{{Enemy section|Final Fantasy Brave Exvius}}{{clear}}
+
+== Gallery ==
+<gallery>
+Amano Behemoth FII.jpg|Artwork by Yoshitaka Amano.
+Amano Behemoth FII (color).jpg|Artwork colored.
+FFII_Behemoth.jpg|Behemoth in the PSP remake.
+</gallery>
+
+== Etymology ==
+{{Etym|Behemoth}}
+
+== Related enemies ==
+* [[King Behemoth (Final Fantasy II)|King Behemoth]]
+* [[Dark Behemoth (Final Fantasy II)|Dark Behemoth]]
+* [[Ultima Weapon (Final Fantasy II)|Ultima Weapon]]
+
+[[de:Behemoth (FFII)]]
+[[it:Behemoth (Final Fantasy II)]]
+[[Category:Bosses in Final Fantasy II]]
+

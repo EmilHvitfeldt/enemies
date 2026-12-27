@@ -1,0 +1,154 @@
+{{DISPLAYTITLE:Tiamat (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Tiamat
+| japanese = ティアマット
+| romaji = Tiamatto
+| lit = 
+| image = <gallery>
+Tiamat from FFII Pixel Remaster sprite.png|PR
+Ffiitiamat psp.png|PSP/Mobile
+Tiamat-ff2-gba.png|GBA
+Tiamat from FFII PS sprite.png|PS
+Tiamat-ff2-nes.png|NES
+</gallery>
+| location = [[Pandaemonium (Final Fantasy II)|Pandaemonium]], [[Arcane Labyrinth]]
+| type = Boss
+| formations = 
+| aiscript = 
+|recurring appearance=Tiamat (creature)
+}}
+'''Tiamat''' is a boss in ''[[Final Fantasy II]]'' that resembles the [[Tiamat (Final Fantasy)|Wind Fiend]] from the original ''[[Final Fantasy]]''. A top-rank demon from [[Pandaemonium (Final Fantasy II)|Pandaemonium]], it was one of [[Satan (Final Fantasy II)|Satan]]'s generals.
+
+It is found in [[Pandaemonium (Final Fantasy II)|Pandaemonium]] guarding a [[Treasure chest (object)|treasure chest]] that contains the [[Genji equipment|Genji Helm]].
+
+It also appears as the boss of the [[Arcane Labyrinth]]'s Northwest Quarter if the player has learned more than 12 main story [[Key Terms]].
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Iron Giant (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 125
+| psp next = Beelzebub (Final Fantasy II)
+| psp next no = 
+| gba prev = Iron Giant (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 125
+| gba next = Beelzebub (Final Fantasy II)
+| gba next no = 
+| ps prev = Iron Giant (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 125
+| ps next = Beelzebub (Final Fantasy II)
+| ps next no = 
+| ps = Tiamat
+| gba = Tiamat
+| psp = Tiamat
+| psp location = [[Pandaemonium (Final Fantasy II)|Pandaemonium]], [[Arcane Labyrinth]]
+| nes location = [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| dsop location = 
+| ps location = [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| gba location = [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 7
+| gba hp = 5,000
+| gba mp = 450
+| gba attack = 150
+| gba defense = 180
+| gba magic defense = 8 - 70
+| gba accuracy = 8 - 100
+| gba evasion = 1 - 80
+| gba gil = 15,000 - 15,000
+| ps rank = 7
+| ps hp = 5,000
+| ps mp = 450
+| ps attack = 150
+| ps defense = 180
+| ps magic defense = 8 - 70%
+| ps accuracy = 8 - 100%
+| ps evasion = 1 - 80%
+| ps gil = 10,000 - 10,000
+| nes rank = 7
+| nes hp = 5,000
+| nes mp = 450
+| nes attack = 150
+| nes defense = 180
+| nes magic defense = 8 - 70%
+| nes accuracy = 8 - 100%
+| nes evasion = 1 - 80%
+| nes gil = 10,000 - 10,000
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = Absorb
+| gba ice = Absorb
+| gba lightning = Absorb
+| gba poison = Absorb
+| gba body = Weak
+| gba death = 
+| gba matter = 
+| gba mind = Resist
+| ps fire = Absorb
+| ps ice = Absorb
+| ps lightning = Absorb
+| ps poison = Absorb
+| ps body = Weak
+| ps death = 
+| ps matter = 
+| ps mind = Resist
+| nes fire = Absorb
+| nes ice = Absorb
+| nes lightning = Absorb
+| nes poison = Absorb
+| nes body = Weak
+| nes death = 
+| nes matter = 
+| nes mind = Resist
+| psp drop = 
+| psp abilities = [[Blaze (ability)|Blaze XVI]], [[Snowstorm|Icestorm XVI]], [[Lightning (ability)|Thunderbolt XVI]], Poison Mist XVI
+| gba drop = [[Elixir (item)|Elixir]], [[Phoenix Down]], [[Raise (Life 1)|Life Tome]], [[Holy (ability)|Holy Tome]], [[Flare (ability)|Flare Tome]]
+| gba abilities = [[Blaze (ability)|Blaze XVI]], [[Snowstorm|Icestorm XVI]], [[Lightning (ability)|Thunderbolt XVI]], Poison Mist XVI
+| ps drop = [[Elixir (item)|Elixer]], [[Phoenix Down]], [[Raise (Life 1)|Life Scroll]], [[Holy (ability)|Holy Scroll]], [[Flare (ability)|Flare Scroll]]
+| ps abilities = [[Blaze (ability)|Blaze 16]], [[Snowstorm|Snowstorm 16]], [[Lightning (ability)|Lightning 16]], Toxin 16
+| dsop drop = 
+| dsop abilities = [[Blaze (ability)|Blaze XVI]], [[Snowstorm|Icestorm XVI]], Poison Mist XVI, [[Lightning (ability)|Thunderbolt XVI]]
+| nes drop = [[Elixir (item)|Elixir]], [[Phoenix Down|FenixDn]], [[Raise (Life 1)|Life Book]], [[Holy (ability)|Holy Book]], [[Flare (ability)|Flare Book]]
+| nes abilities = [[Blaze (ability)|Flame16]], [[Blizzard (ability)|Ice16]], [[Thunder (ability)|Bolt16]], Mist 16
+}}
+
+== Battle ==
+Tiamat tends to be a more straightforward fight than the other bosses in Pandaemonium. It has powerful stats, but does not do anything special beyond casting high-level spells of each major [[Element (term)|element]] ([[Blaze (ability)|Blaze XVI]], [[Snowstorm|Icestorm XVI]], [[Lightning (ability)|Thunderbolt XVI]], and Poison Mist XVI) and landing heavy physical blows. Tiamat resists most anything, so the fight can take a while. Tiamat will absorb any elemental spells, but [[Ultima (Final Fantasy II)|Ultima]] or [[Flare (Final Fantasy II)|Flare]] will work.
+
+===Strategy===
+It is advisable put up any magical barriers and cast [[Paralysis|Stun]] or [[Slow (ability)|Slow]] on Tiamat, then hammer at its HP with the party's strongest [[Blood Sword (Final Fantasy II)|Blood Sword]] wielder. An alternate method of winning is to simply cast a level 8 or higher [[Teleport (Final Fantasy II)|Teleport]], [[Mini (Final Fantasy II)|Mini]], and [[Toad (Final Fantasy II)|Toad]].
+
+== Gallery ==
+<gallery>
+Amano Tiamat FFII.jpg|Artwork by Yoshitaka Amano.
+Amano Tiamat FFII (color).jpg|Artwork colored.
+Icestorm-FFII.png|Icestorm XVI (PSP).
+FFII PSP Thunderbolt XVI.png|Thunderbolt XVI (PSP).
+</gallery>
+
+== Etymology ==
+{{Etym|Tiamat}}
+
+== Related enemies ==
+* [[Yamatano Orochi (Final Fantasy II)|Yamatano Orochi]]
+
+[[de:Tiamat (FFII)]]
+[[Category:Bosses in Final Fantasy II]]
+

@@ -1,0 +1,134 @@
+{{infobox enemy
+| release = FFII
+| name = Flying Ray
+| japanese = フライングレイ
+| romaji = Furaingurei
+| lit = 
+| image = <gallery>
+Flying Ray from FFII Pixel Remaster sprite.png|PR
+Flyingray-ff2-psp.png|PSP/Mobile
+FlyingRay-ff2-gba.png|GBA
+Winged Ray II PS.png|PS
+FlyingRay-ff2-nes.png|NES
+</gallery>
+| location = [[Cave of Mysidia]], [[Mysidian Tower]], [[Castle Palamecia]]
+
+Woodlands, Cauldron, Sorcery, Desert (Arcane Labyrinth)
+| type = 
+| formations = 
+| aiscript = 
+}}
+The '''Flying Ray''', also known as the '''Winged Ray''', is an enemy from ''[[Final Fantasy II]]''. It is a palette swap of the [[Land Ray (Final Fantasy II)|Land Ray]].
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Manta Ray
+| psp prev no = 
+| psp bestiary = 056
+| psp next = Changer
+| psp next no = 
+| gba prev = Manta Ray
+| gba prev no = 
+| gba bestiary = 056
+| gba next = Changer
+| gba next no = 
+| ps prev = Manta Ray
+| ps prev no = 
+| ps bestiary = 056
+| ps next = Changer
+| ps next no = 
+| ps = Winged Ray
+| gba = Flying Ray
+| psp = Flying Ray
+| psp location = [[Cave of Mysidia]], [[Mysidian Tower]]
+| nes location = [[Cave of Mysidia|Mysidia Cave]], [[Mysidian Tower|Mysidia Tower]]
+| dsop location = 
+| ps location = [[Cave of Mysidia|Mysidia Cave]], [[Mysidian Tower]]
+| gba location = [[Cave of Mysidia]], [[Mysidian Tower]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 5
+| gba hp = 750
+| gba mp = 0
+| gba attack = 60
+| gba defense = 50
+| gba magic defense = 4 - 40
+| gba accuracy = 6 - 80
+| gba evasion = 1 - 65
+| gba gil = 600 - 1,200
+| ps rank = 5
+| ps hp = 750
+| ps mp = 0
+| ps attack = 60
+| ps defense = 50
+| ps magic defense = 4 - 40%
+| ps accuracy = 6 - 80%
+| ps evasion = 1 - 65%
+| ps gil = 400 - 800
+| nes rank = 5
+| nes hp = 750
+| nes mp = 0
+| nes attack = 60
+| nes defense = 50
+| nes magic defense = 4 - 40%
+| nes accuracy = 6 - 80%
+| nes evasion = 1 - 65%
+| nes gil = 400 - 800
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = 
+| ps ice = 
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = 
+| nes ice = 
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = 
+| psp abilities = None
+| gba drop = Nothing
+| gba abilities = None
+| ps drop = Nothing
+| ps abilities = None
+| dsop drop = 
+| dsop abilities = 
+| nes drop = Nothing
+| nes abilities = None
+}}
+
+== Related enemies ==
+* [[Land Ray (Final Fantasy II)|Land Ray]]
+* [[Manta Ray]]
+
+[[de:Flugrochen]]
+[[Category:Enemies in Final Fantasy II]]
+

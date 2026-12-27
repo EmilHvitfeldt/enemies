@@ -1,0 +1,163 @@
+{{DISPLAYTITLE:Astaroth (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Astaroth
+| japanese = アスタロート
+| romaji = Asutarāto
+| lit = 
+| image = <gallery>
+FFII Astaroth psp.png|PSP/Mobile
+Astaroth-ff2-gba.png|GBA
+Astaroth-ff2-psx.png|PS
+Astaroth-ff2-nes.png|NES
+</gallery>
+| location = [[Pandaemonium (Final Fantasy II)|Pandaemonium]], [[Arcane Labyrinth/No Category#Hope|Hope]]
+| type = Boss
+| formations = 
+| aiscript = 
+}}
+'''Astaroth''' is one of four bosses in [[Pandaemonium (Final Fantasy II)|Pandaemonium]] in ''[[Final Fantasy II]]''. He guards the [[Treasure chest (object)|treasure chest]] containing a [[Ribbon (equipment)|Ribbon]]. A top-ranking demon from [[Pandaemonium (Final Fantasy II)|Pandaemonium]], they are one of [[Satan (Final Fantasy II)|Satan]]'s generals.
+
+In their appearance for ''[[Final Fantasy IV: The After Years]]'', dialogue after defeating Astaroth implies that the demon is female, while both ''[[Final Fantasy II Muma no Meikyū]]'' and earlier releases of ''Final Fantasy II'' itself portray Astaroth as male.
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Beelzebub (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 127
+| psp next = Emperor (final boss)
+| psp next no = 
+| gba prev = Beelzebub (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 127
+| gba next = Emperor (final boss)
+| gba next no = 
+| ps prev = Beelzebub (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 127
+| ps next = Emperor (final boss)
+| ps next no = 
+| ps = Astaroth
+| gba = Astaroth
+| psp = Astaroth
+| psp location = [[Pandaemonium (Final Fantasy II)|Pandaemonium]], [[Arcane Labyrinth/No Category#Hope|Hope]]
+| nes location = [[Pandaemonium (Final Fantasy II)|Pandemonium]]
+| dsop location = 
+| ps location = [[Pandaemonium (Final Fantasy II)|Pandemonium]]
+| gba location = [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 7
+| gba hp = 7,000
+| gba mp = 540
+| gba attack = 150
+| gba defense = 180
+| gba magic defense = 8 - 70
+| gba accuracy = 8 - 100
+| gba evasion = 1 - 80
+| gba gil = 15,000 - 15,000
+| ps rank = 7
+| ps hp = 7,000
+| ps mp = 540
+| ps attack = 150
+| ps defense = 180
+| ps magic defense = 8 - 70%
+| ps accuracy = 8 - 100%
+| ps evasion = 1 - 80%
+| ps gil = 10,000 - 10,000
+| nes rank = 7
+| nes hp = 7,000
+| nes mp = 540
+| nes attack = 150
+| nes defense = 180
+| nes magic defense = 8 - 70%
+| nes accuracy = 8 - 100%
+| nes evasion = 1 - 80%
+| nes gil = 10,000 - 10,000
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = Resist
+| gba ice = Resist
+| gba lightning = Resist
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = Resist
+| ps ice = Resist
+| ps lightning = Resist
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = Resist
+| nes ice = Resist
+| nes lightning = Resist
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = 
+| psp abilities = [[Fire (ability)|Fire XVI]], [[Scourge (poison ability)|Scourge XVI]], [[Drain (ability)|Drain XVI]], [[Blind (ability)|Blind XVI]], [[Death (ability)|Death XVI]]
+| gba drop = [[White Robe#Final Fantasy II|White Robe]], [[Final Fantasy II items|Mythril Mirror]], [[Spider's Silk]], [[Final Fantasy II items|Saint's Spirit]], [[Final Fantasy II items|Wind Flute]]
+| gba abilities = [[Fire (ability)|Fire XVI]], [[Scourge (poison ability)|Scourge XVI]], [[Drain (ability)|Drain XVI]], [[Blind (ability)|Blind XVI]], [[Death (ability)|Death XVI]], normal attack [[Drain (ability)|Drains]] HP
+| ps drop = [[White Robe#Final Fantasy II|White Robe]], [[Final Fantasy II items|Mythril Mirror]], [[Spider's Silk|Silk Web]], [[Final Fantasy II items|Saint's Spirit]], [[Final Fantasy II items|Zephyr Flute]]
+| ps abilities = [[Fire (ability)|Fire 16]], [[Scourge (poison ability)|Poison 16]], [[Drain (ability)|Drain 16]], [[Blind (ability)|Blind 16]], [[Death (ability)|Doom 16]], normal attack [[Drain (ability)|Drains]] HP
+| dsop drop = 
+| dsop abilities = Blind XVI, Death XVI, Drain XVI, Fire XVI, Scourge XVI
+| nes drop = [[White Robe#Final Fantasy II|Whiterobe Armor]], [[Final Fantasy II items|IceScyth]], [[Spider's Silk|Thread]], [[Final Fantasy II items|Heart]], [[Final Fantasy II items|WindFlut]]
+| nes abilities = [[Fire (ability)|Fire16]], [[Scourge (poison ability)|Aero16]], [[Drain (ability)|Drain16]], [[Blind (ability)|Blind16]], [[Death (ability)|Death16]], normal attack [[Drain (ability)|Drains]] HP
+}}
+
+== Battle ==
+Astaroth is a dangerous foe, second only to the [[Emperor (final boss)|Emperor]]. They wield a potent drain effect on every physical blow, and also utilize high-level spells, such as Scourge XVI, Fire XVI, and Drain XVI.
+
+=== Strategy ===
+The best bet is to equip a melee character with a [[Final Fantasy II weapons#Blood Sword|Blood Sword]], use [[Berserk (ability)|Berserk]] and [[Haste (ability)|Haste]] on them, then cast [[Blink (ability)|Blink]] and [[Shield (ability)|Shield]] on all the characters to minimize Astaroth's regeneration from [[Drain (ability)|Drain]]. Alternatively, using [[Osmose (ability)|Osmose]] to drain him of MP can significantly help.  The demon may score a few solid hits while the party is casting these preparatory spells, so it may be useful to employ a second mage in casting Cure on the whole party during this time.
+
+Astaroth resists most [[Element (term)|elemental]] [[Black Magic]], so once the protective spells are cast, one should start pounding them with the highest-level [[Ultima (ability)|Ultima]], [[Flare (ability)|Flare]], [[Poison (ability)|Poison]], and [[Holy (ability)|Holy]] spells. Drain is also worth a shot to steal back any HP the fiend may have siphoned from the party. As always, the player should make sure at least one character is devoted to watching over the party's health.
+
+Additionally, the Blood Sword will cause extreme damage to Astaroth, making this battle easy. An alternate method of winning is to simply cast a level 8 or higher [[Teleport]].
+
+Astaroth will only drain a unit's current HP. If multiple characters have low level Life spells, it may be possible to resurrect downed characters using Life, without healing, to minimize Astaroth's health drain. This will require Astaroth running out of mana first, ideally by casting Osmose.
+
+== Other appearances ==
+===''[[Dissidia Final Fantasy Opera Omnia]]''===
+{{Enemy section|Dissidia Final Fantasy Opera Omnia}}
+
+=== ''[[Pictlogica Final Fantasy]]'' ===
+
+[[File:PFF Astaroth FFII.png|left]]
+{{Enemy section|Pictlogica Final Fantasy}}
+
+== Gallery ==
+<gallery>
+Amano Astaroth.jpg|Artwork by [[Yoshitaka Amano]].
+Amano Astaroth (color).jpg|Colored version of artwork by Yoshitaka Amano.
+</gallery>
+
+== Etymology ==
+{{Etym|Astaroth}}
+
+== Related enemies ==
+* [[Lucifer (Final Fantasy II)|Lucifer]]
+
+[[de:Astaroth]]
+[[Category:Bosses in Final Fantasy II]]
+

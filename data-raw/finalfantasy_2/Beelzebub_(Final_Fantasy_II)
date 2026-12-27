@@ -1,0 +1,156 @@
+{{DISPLAYTITLE:Beelzebub (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Beelzebub
+| japanese = ベルゼブル
+| romaji = Beruzeburu
+| lit = 
+| image = <gallery>
+FFII Beezlebub psp.png|PSP/Mobile
+Beelzebub-ff2-gba.png|GBA
+Beelzebub PS II.png|PS
+Beelzebub-ff2-nes.png|NES
+</gallery>
+| location = [[Pandaemonium (Final Fantasy II)|Pandaemonium]], [[Arcane Labyrinth]]
+| type = Boss
+| formations = 
+| aiscript = 
+}}
+'''Beelzebub''' is a boss guarding a [[Treasure chest (object)|treasure chest]] containing the [[Genji equipment|Genji Armor]] in [[Pandaemonium (Final Fantasy II)|Pandaemonium]] in ''[[Final Fantasy II]]''. A top-rank demon, it was one of [[Satan (Final Fantasy II)|Satan]]'s generals.
+
+It also appears as a boss on the [[Arcane Labyrinth/Locations#Jade Passage|Jade Passage]] floor of the [[Arcane Labyrinth]], and serves as the boss of the Arcane Labyrinth's Northeast Quarter if the player has learned more than 12 main story [[Key Terms]].
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Tiamat (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 126
+| psp next = Astaroth (Final Fantasy II)
+| psp next no = 
+| gba prev = Tiamat (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 126
+| gba next = Astaroth (Final Fantasy II)
+| gba next no = 
+| ps prev = Tiamat (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 126
+| ps next = Astaroth (Final Fantasy II)
+| ps next no = 
+| ps = Beelzebub
+| gba = Beelzebub
+| psp = Beelzebub
+| psp location = [[Pandaemonium (Final Fantasy II)|Pandaemonium]], [[Arcane Labyrinth]]
+| nes location = [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| dsop location = 
+| ps location = [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| gba location = [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| psp rank = 7
+| psp hp = 5,000
+| psp mp = 450
+| psp attack = 150
+| psp defense = 180
+| psp magic defense = 8 - 70
+| psp accuracy = 8 - 100
+| psp evasion = 1 - 80
+| psp gil = 15,000 - 15,000
+| gba rank = 7
+| gba hp = 5,000
+| gba mp = 450
+| gba attack = 150
+| gba defense = 180
+| gba magic defense = 8 - 70
+| gba accuracy = 8 - 100
+| gba evasion = 1 - 80
+| gba gil = 15,000 - 15,000
+| ps rank = 7
+| ps hp = 5,000
+| ps mp = 450
+| ps attack = 150
+| ps defense = 180
+| ps magic defense = 8 - 70
+| ps accuracy = 8 - 100
+| ps evasion = 1 - 80
+| ps gil = 10,000
+| nes rank = 7
+| nes hp = 5,000
+| nes mp = 450
+| nes attack = 150
+| nes defense = 180
+| nes magic defense = 8 - 70
+| nes accuracy = 8 - 100
+| nes evasion = 1 - 80
+| nes gil = 10,000
+| psp fire =Absorb 
+| psp ice =Resist 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = Absorb
+| gba ice = Resist
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = Absorb
+| ps ice = Resist
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = Absorb
+| nes ice = Resist
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = [[Black Robe#Final Fantasy II|Black Robe]], [[Final Fantasy II items|Betrayal Fang]], [[Hermes Sandals#Final Fantasy II|Hermes Shoes]], [[Final Fantasy II items|Sage's Wisdom]], [[Final Fantasy II items|Gaia Drum]]
+| psp abilities = [[Blaze (ability)|Fire XVI]], [[Dispel|Dispel XVI]], [[Stun (ability)|Stun XVI]], [[Blink (ability)|Blink XVI]], [[Confuse (ability)|Confuse XVI]], [[Flare (ability)|Flare XVI]], normal attack inflicts [[Poison (status)|Poison]]
+| gba drop = [[Black Robe#Final Fantasy II|Black Robe]], [[Final Fantasy II items|Betrayal Fang]], [[Hermes Sandals#Final Fantasy II|Hermes Shoes]], [[Final Fantasy II items|Sage's Wisdom]], [[Final Fantasy II items|Gaia Drum]]
+| gba abilities = [[Blaze (ability)|Fire XVI]], [[Dispel|Dispel XVI]], [[Stun (ability)|Stun XVI]], [[Blink (ability)|Blink XVI]], [[Confuse (ability)|Confuse XVI]], [[Flare (ability)|Flare XVI]], normal attack inflicts [[Poison (status)|Poison]]
+| ps drop = [[Black Robe#Final Fantasy II|Black Robe]], [[Final Fantasy II items|Betrayal Fang]], [[Hermes Sandals#Final Fantasy II|Hermes Shoes]], [[Final Fantasy II items|Sage's Wisdom]], [[Final Fantasy II items|Gaia Drum]]
+| ps abilities = [[Blaze (ability)|Fire 16]], [[Dispel|Dispel 16]], [[Stun (ability)|Stun 16]], [[Blink (ability)|Blink 16]], [[Confuse (ability)|Confuse 16]], [[Flare (ability)|Flare 16]], normal attack inflicts [[Poison (status)|Poison]]
+| dsop drop = 
+| dsop abilities = Blink XVI, Confuse XVI, Dispel XVI, Fire XVI, Flare XVI, Stun XVI
+| nes drop = [[Black Robe#Final Fantasy II|Black Robe]], [[Final Fantasy II items|Betrayal Fang]], [[Hermes Sandals#Final Fantasy II|Hermes Shoes]], [[Final Fantasy II items|Sage's Wisdom]], [[Final Fantasy II items|Gaia Drum]]
+| nes abilities = [[Blaze (ability)|Fire16]], [[Dispel|Dispel16]], [[Stun (ability)|Stun16]], [[Blink (ability)|Blink16]], [[Confuse (ability)|Confuse16]], [[Flare (ability)|Flare16]], normal attack inflicts [[Poison (status)|Poison]]
+}}
+
+== Battle ==
+Though Beelzebub has a powerful attack stat at his disposal, he tends to focus on spell casting, so casting [[Shell (ability)|Shell]] and [[Wall (ability)|Wall]] spells on the party at the outset of the battle to guard against his deadly Flare 16 is important. Once the magical defenses are in place, the player may choose to put up physical defenses such as [[Protect (ability)|Protect]], but the battle may not last long enough for them to make a difference. Player should avoid attacking with the [[Fire (element)|Fire element]], as Beelzebub will absorb it. He also has a resistance to [[Ice (element)|Ice]], so the player should just use their highest-level [[Lightning (element)|Lightning]] or [[non-elemental]] spells. If the player has more than one warrior with the [[Basuna]] spell, they will be ready for Beelzebub's [[Confuse (ability)|Muddle]] and [[Paralysis|Stun]] spells. The player should equip their strongest sword-wielder with a [[Blood Sword (weapon)|Blood Sword]] and use [[Attack (command)|attack]].
+
+An alternate method of winning is to simply cast a level 8 or higher [[Teleport]].
+
+==Other appearances==
+===''[[Dissidia Final Fantasy Opera Omnia]]''===
+{{Enemy section|Dissidia Final Fantasy Opera Omnia}}
+
+===''[[Pictlogica Final Fantasy]]''===
+
+{{Enemy section|Pictlogica Final Fantasy}}
+
+== Gallery ==
+<gallery>
+Amano Beelzebub.jpg|Artwork by [[Yoshitaka Amano]].
+Amano Beelzebub (color).jpg|Alternate colored artwork by Yoshitaka Amano.
+Beelzebub (sketch).jpg|Sketch by Yoshitaka Amano.
+</gallery>
+
+== Etymology ==
+{{Etym|Beelzebub}}
+
+== Related enemies ==
+* [[Beelzebub Soul]]
+
+[[de:Beelzebub]]
+[[Category:Bosses in Final Fantasy II]]
+

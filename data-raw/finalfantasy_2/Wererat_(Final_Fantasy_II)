@@ -1,0 +1,158 @@
+{{DISPLAYTITLE:Wererat (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Wererat
+| japanese = ウェアラット
+| romaji = Uearatto
+| lit = 
+| image = <gallery>
+Wererat from FFII Pixel Remaster sprite.png|PR
+Wererat FFII psp.png|PSP/Mobile
+Wererat-ff2-gba.png|GBA
+Wererat from FFII PS sprite.png|PS
+Wererat-ff2-nes.png|NES
+</gallery>
+| location = [[Kashuan|Kashuan Keep]], [[Dreadnought (Final Fantasy II)|Dreadnought]] Area, [[Tropical Island]]
+
+Aquifer, Cave (Arcane Labyrinth)
+| type = 
+| formations = 
+| aiscript = 
+|recurring appearance=Wererat (enemy)
+}}
+The '''Wererat''' is a common enemy encountered in various locations in ''[[Final Fantasy II]]''. It usually attacks in groups of two to five, and wields a physical attack that may inflict [[Poison (status)|Poison]]. The only real danger in facing these rodents is the potential to be overwhelmed by their numbers.
+
+They can appear in the "Cave" floor of the Arcane Labyrinth, but they are not a regular encounter: they can appear if the player interacts with the wrong blue rock on the floor.
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Dual Deads
+| psp prev no = 
+| psp bestiary = 019
+| psp next = Stunner (Final Fantasy II)
+| psp next no = 
+| gba prev = Dual Deads
+| gba prev no = 
+| gba bestiary = 019
+| gba next = Stunner (Final Fantasy II)
+| gba next no = 
+| ps prev = Dual Deads
+| ps prev no = 
+| ps bestiary = 019
+| ps next = Stunner (Final Fantasy II)
+| ps next no = 
+| nes = Wererat
+| dsop = Were Rat
+| ps = Wererat
+| gba = Wererat
+| psp = Wererat
+| psp location = [[Kashuan|Kashuan Keep]], [[Dreadnought (Final Fantasy II)|Dreadnought]] Area, [[Tropical Island]]
+| nes location = [[Kashuan|Kashuon]], [[Tropical Island|B.Mask Island]]<br>World Map: [[Dreadnought (Final Fantasy II)|Dreadnought]]
+| dsop location = 
+| ps location = [[Kashuan|Kas'ion Ruins]], [[Tropical Island]]<br>World Map: [[Dreadnought (Final Fantasy II)|Dreadnought]]
+| gba location = [[Kashuan|Kashuan Keep]], [[Dreadnought (Final Fantasy II)|Dreadnought]] Area, [[Tropical Island]]
+| psp rank = 2
+| psp hp = 60
+| psp mp = 0
+| psp attack = 17
+| psp defense = 4
+| psp magic defense = 2 - 40
+| psp accuracy = 1 - 60
+| psp evasion = 2 - 20
+| psp gil = 37 - 300
+| gba rank = 2
+| gba hp = 60
+| gba mp = 0
+| gba attack = 17
+| gba defense = 4
+| gba magic defense = 2 - 40
+| gba accuracy = 1 - 60
+| gba evasion = 2 - 20
+| gba gil = 37 - 300
+| ps rank = 2
+| ps hp = 60
+| ps mp = 0
+| ps attack = 17
+| ps defense = 4
+| ps magic defense = 2 - 40%
+| ps accuracy = 1 - 60%
+| ps evasion = 2 - 20%
+| ps gil = 2 - 200
+| nes rank = 2
+| nes hp = 60
+| nes mp = 0
+| nes attack = 17
+| nes defense = 4
+| nes magic defense = 2 - 40%
+| nes accuracy = 1 - 60%
+| nes evasion = 2 - 20%
+| nes gil = 2 - 200
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = 
+| gba poison = 
+| gba body = Resist
+| gba death = Resist
+| gba matter = 
+| gba mind = 
+| ps fire = 
+| ps ice = 
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = 
+| nes ice = 
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = None
+| psp abilities = Normal attack may cause [[Poison (status)|Poison]].
+| gba drop = None
+| gba abilities = Normal attack may cause [[Poison (status)|Poison]].
+| ps drop = None
+| ps abilities = Normal attack may cause [[Poison (status)|Poison]].
+| dsop drop = 
+| dsop abilities = 
+| nes drop = None
+| nes abilities = Normal attack may cause [[Poison (status)|Poison]].
+}}
+
+==Other appearances==
+===''[[Final Fantasy Brave Exvius]]''===
+[[File:Dire Rat from FFBE enemy sprite.png|thumb|150x150px]]
+The Wererat, localized as the Dire Rat, appears as an enemy during the ''Final Fantasy II'' event "The Dreadnought", though it uses the same sprite as Dire Rats encountered outside of ''II'' content rather than being based on the ''II'' enemy. 
+{{clear}}
+
+== Gallery ==
+<gallery>
+Amano Wererat FFII.jpg|Artwork by Yoshitaka Amano.
+Wererat (color).jpg|Artwork by Yoshitaka Amano (color).
+</gallery>
+
+== Etymology ==
+{{Etym|Wererat}}
+
+{{etym|Were (prefix)}}
+
+== Related enemies ==
+* [[Stunner (Final Fantasy II)|Stunner]]
+
+[[de:Werratte (FFII)]]
+[[es:Toxirrata (Final Fantasy II)]]
+[[it:Ratto mannaro (Final Fantasy II)]]
+[[Category:Enemies in Final Fantasy II]]
+

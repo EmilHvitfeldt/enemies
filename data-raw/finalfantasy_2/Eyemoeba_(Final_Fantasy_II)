@@ -1,0 +1,146 @@
+{{DISPLAYTITLE:Eyemoeba (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Eyemoeba
+| japanese = アイメーバ
+| romaji = Aimēba
+| lit = 
+| image = <gallery>
+Eyemoeba from FFII Pixel Remaster sprite.png|PR
+Eyemoeba-ff2-psp.png|PSP/Mobile
+Eyemoeba-ff2-gba.png|GBA
+Hecteyes II PS.png|PS
+Eyemeba-ff2-nes.png|NES
+</gallery>
+| location = [[Cyclone (Final Fantasy II)|Cyclone]], [[Palamecia Castle]], Arcane Labyrinth ("Iron Bars", "Ekmet Teloess" and "Chronycles" floors)
+| type = 
+| formations = 
+| aiscript = 
+}}
+The '''Eyemoeba''', also known as the '''Hecteyes''', is an enemy from ''[[Final Fantasy II]]''. It has no [[Evasion]], so the party should target it with [[Attack (command)|physical attacks]].
+
+In the versions without the Arcane Labirynth, the Eyemoeba is one of the enemies that [[permanently missable content|can be missed]], as both the [[Cyclone (Final Fantasy II)|Cyclone]] and [[Palamecia Castle]] are [[unrevisitable locations]].
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Ice Lizard (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 071
+| psp next = Hecteyes (Final Fantasy II)
+| psp next no = 
+| gba prev = Ice Lizard (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 071
+| gba next = Hecteyes (Final Fantasy II)
+| gba next no = 
+| ps prev = Ice Lizard (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 071
+| ps next = Hecteyes (Final Fantasy II)
+| ps next no = 
+| ps = Hecteyes
+| gba = Eyemoeba
+| psp = Eyemoeba
+| psp location = [[Cyclone (Final Fantasy II)|Cyclone]], [[Palamecia Castle]]
+| nes location = [[Cyclone (Final Fantasy II)|Whirlwind]], [[Palamecia Castle|Parakmekia Castle]]
+| dsop location = [[Cyclone (Final Fantasy II)|Tornado]], [[Palamecia Castle|Palakian Castle]]
+| ps location = [[Cyclone (Final Fantasy II)|Cyclone]], [[Palamecia Castle]]
+| gba location = [[Cyclone (Final Fantasy II)|Cyclone]], [[Palamecia Castle]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 6
+| gba hp = 1,140
+| gba mp = 0
+| gba attack = 100
+| gba defense = 60
+| gba magic defense = 6 - 30
+| gba accuracy = 6 - 75
+| gba evasion = 0 - 0
+| gba gil = 1,200 - 3,000
+| ps rank = 6
+| ps hp = 1,140
+| ps mp = 0
+| ps attack = 100
+| ps defense = 60
+| ps magic defense = 6 - 30%
+| ps accuracy = 6 - 75%
+| ps evasion = 0 - 00%
+| ps gil = 800 - 2,000
+| nes rank = 6
+| nes hp = 1,140
+| nes mp = 0
+| nes attack = 100
+| nes defense = 60
+| nes magic defense = 6 - 30%
+| nes accuracy = 6 - 75%
+| nes evasion = 0 - 00%
+| nes gil = 800 - 2,000
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = 
+| gba poison = Absorb
+| gba body = Resistant
+| gba death = Resistant
+| gba matter = Resistant
+| gba mind = Resistant
+| ps fire = 
+| ps ice = 
+| ps lightning = 
+| ps poison = Absorb
+| ps body = Weak
+| ps death = Weak
+| ps matter = Weak
+| ps mind = Weak
+| nes fire = 
+| nes ice = 
+| nes lightning = 
+| nes poison = Absorb
+| nes body = Weak
+| nes death = Weak
+| nes matter = Weak
+| nes mind = Weak
+| psp drop = 
+| psp abilities = Attack (command)s may inflict [[Poison (status)|Poison]].
+| gba drop = None
+| gba abilities = Attack (command)s may inflict [[Poison (status)|Poison]].
+| ps drop = None
+| ps abilities = Attack (command)s may inflict [[Poison (status)|Poison]].
+| dsop drop = 
+| dsop abilities = 
+| nes drop = None
+| nes abilities = Attack (command)s may inflict [[Poison (status)|Poison]].
+}}
+
+== Gallery ==
+<gallery>
+Amano Eyemoeba.jpg|Artwork by Yoshitaka Amano.
+Amano Eyemoeba (color).jpg|Alternate colored artwork by Yoshitaka Amano.
+</gallery>
+
+== Etymology ==
+Its name is a portmanteau of "eye" and "amoeba."
+
+{{etym|Amoeba}}
+
+== Related enemies ==
+* [[Hecteyes (Final Fantasy II)|Hecteyes]]
+* [[Orukat (Final Fantasy II)|Orukat]]
+
+[[de:Argusschleim]]
+[[Category:Enemies in Final Fantasy II]]
+

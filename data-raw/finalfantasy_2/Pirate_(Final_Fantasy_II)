@@ -1,0 +1,140 @@
+{{DISPLAYTITLE:Pirate (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Pirate
+| japanese = かいぞく
+| romaji = Kaizoku
+| lit = Pirate
+| image = <gallery>
+Pirate from FFII Pixel Remaster sprite.png|PR
+Pirate FFII PSP.png|PSP/Mobile
+Pirate-ff2-gba.png|GBA
+Pirate from FFII PS sprite.png|PS
+Pirate-ff2-nes.png|NES
+</gallery>
+| location = [[Leila]]'s [[List of boats|Ship]]
+| recurring appearance = Pirate
+}}
+The '''Pirate''' is an enemy from ''[[Final Fantasy II]]''. A group of eight is fought to forcefully take control of [[Leila]]'s ship. They are relatively weak and should not pose a threat to a decently trained party. They attack the party under the orders of their captain to get rid of the betrayed trio.
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Cockatrice (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 044
+| psp next = Buccaneer (Final Fantasy II)
+| psp next no = 
+| gba prev = Cockatrice (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 044
+| gba next = Buccaneer (Final Fantasy II)
+| gba next no = 
+| ps prev = Cockatrice (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 044
+| ps next = Buccaneer (Final Fantasy II)
+| ps next no = 
+| ps = Pirate
+| gba = Pirate
+| psp = Pirate
+| psp location = [[Leila]]'s [[List of boats|Ship]]
+| nes location = [[Leila]]'s [[List of boats|Ship]]
+| dsop location = 
+| ps location = [[Leila]]'s [[List of boats|Ship]]
+| gba location = [[Leila]]'s [[List of boats|Ship]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 1
+| gba hp = 90
+| gba mp = 0
+| gba attack = 17
+| gba defense = 15
+| gba magic defense = 2 - 40
+| gba accuracy = 1 - 60
+| gba evasion = 1 - 30
+| gba gil = 150 - 600
+| ps rank = 1
+| ps hp = 45
+| ps mp = 0
+| ps attack = 17
+| ps defense = 15
+| ps magic defense = 2 - 40%
+| ps accuracy = 1 - 60%
+| ps evasion = 1 - 30%
+| ps gil = 100 - 400
+| nes rank = 1
+| nes hp = 45
+| nes mp = 0
+| nes attack = 17
+| nes defense = 15
+| nes magic defense = 2 - 40%
+| nes accuracy = 1 - 60%
+| nes evasion = 1 - 30%
+| nes gil = 100 - 400
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = 
+| ps ice = 
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = 
+| nes ice = 
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = 
+| psp abilities = None
+| gba drop = Nothing
+| gba abilities = None
+| ps drop = Nothing
+| ps abilities = None
+| dsop drop = 
+| dsop abilities = 
+| nes drop = Nothing
+| nes abilities = None
+}}
+
+== Gallery ==
+<gallery>
+Pirate FFII NES Map.png|Map sprite (NES).
+Pirate FFII PS Map.png|Map sprite (PS).
+Pirate FFII PSP Map.png|Mmap sprite (PSP).
+</gallery>
+
+== Etymology ==
+{{Etym|Pirate}}
+
+== Related enemies ==
+* [[Buccaneer (Final Fantasy II)|Buccaneer]]
+
+[[de:Pirat (FFII)]]
+[[Category:Enemies in Final Fantasy II]]
+

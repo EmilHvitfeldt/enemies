@@ -1,0 +1,160 @@
+{{DISPLAYTITLE:Chimera (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Chimera
+| japanese = キマイラ
+| romaji = Kimaira
+| image = <gallery>
+Chimera from FFII Pixel Remaster battle sprite.png|PR
+FFII Chimera psp.png|PSP/Mobile
+Chimera-ff2-gba.png|GBA
+Chimera PS II.png|PS
+NES FFII Chimera.png|NES
+</gallery>
+| sprite = [[File:Chimera-Front-NES-map.png|Field sprite from the NES version.]] [[File:Chimera-map.png|Field sprite from the PSP and smartphone versions.]] [[File:Chimera from FFII Pixel Remaster sprite.png|Field sprite in Pixel Remaster]]
+| location = [[Deist Cavern (Final Fantasy II)|Deist Cavern]], Desert near the Coliseum, [[Coliseum (Final Fantasy II)|Coliseum]], [[Fynn Castle]], [[Mysidian Tower]]
+
+Darkness, Ultima Tome, Desert, Oasis, Fire, Greed (Arcane Labyrinth)
+| type = Boss
+| recurring appearance = Chimera
+}}
+
+The '''Chimera''' is a boss from ''[[Final Fantasy II]]'', who can appear in a group of one to four in its initial encounter. It reappears soon after its defeat as a [[random encounter]].
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Beast Demon
+| psp prev no = 
+| psp bestiary = 035
+| psp next = Rhyos (Final Fantasy II)
+| psp next no = 
+| gba prev = Beast Demon
+| gba prev no = 
+| gba bestiary = 035
+| gba next = Rhyos (Final Fantasy II)
+| gba next no = 
+| ps prev = Beast Demon
+| ps prev no = 
+| ps bestiary = 035
+| ps next = Rhyos (Final Fantasy II)
+| ps next no = 
+| nes = Chimera
+| dsop = Chimera
+| ps = Chimera
+| gba = Chimera
+| psp = Chimera
+| psp location = [[Deist Cavern (Final Fantasy II)|Deist Cavern]], Desert near the Coliseum, [[Coliseum (Final Fantasy II)|Coliseum]], [[Fynn Castle]], [[Mysidian Tower]]
+| nes location = [[Deist Cavern (Final Fantasy II)|Dist Cave]], [[Coliseum (Final Fantasy II)|Coliseum]], [[Fynn Castle|Phin Castle]], [[Mysidian Tower|Mysidia Tower]]
+| dsop location = 
+| ps location = [[Deist Cavern (Final Fantasy II)|Deist Cavern]], [[Coliseum (Final Fantasy II)|Coliseum]], [[Fynn Castle]], [[Mysidian Tower]]
+| gba location = [[Deist Cavern (Final Fantasy II)|Deist Cavern]], Desert near the Coliseum, [[Coliseum (Final Fantasy II)|Coliseum]], [[Fynn Castle]], [[Mysidian Tower]]
+| psp rank = 5
+| psp hp = 700
+| psp mp = 80
+| psp attack = 60
+| psp defense = 50
+| psp magic defense = 3 - 50
+| psp accuracy = 4 - 75
+| psp evasion = 1 - 50
+| psp gil = 450 - 900
+| gba rank = 5
+| gba hp = 700
+| gba mp = 80
+| gba attack = 60
+| gba defense = 50
+| gba magic defense = 3 - 50
+| gba accuracy = 4 - 75
+| gba evasion = 1 - 50
+| gba gil = 450 - 900
+| ps rank = 5
+| ps hp = 640
+| ps mp = 80
+| ps attack = 60
+| ps defense = 50
+| ps magic defense = 3
+| ps accuracy = 75%
+| ps evasion = 50%
+| ps gil = 300 - 600
+| nes rank = 5
+| nes hp = 640
+| nes mp = 80
+| nes attack = 60
+| nes defense = 50
+| nes magic defense = 3
+| nes accuracy = 75%
+| nes evasion = 50%
+| nes gil = 300 - 600
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = 
+| ps ice = 
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = 
+| nes ice = 
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = None
+| psp abilities = [[Blaze (ability)|Blaze VII]]
+| gba drop = None
+| gba abilities = [[Blaze (ability)|Blaze VII]]
+| ps drop = None
+| ps abilities = [[Blaze (ability)|Blaze 7]]
+| dsop drop = 
+| dsop abilities = [[Blaze (ability)|Blaze 7]]
+| nes drop = None
+| nes abilities = Flame7
+}}
+
+== Battle ==
+Each Chimera is a powerful creature, with a robust physical attack and biting magical attack called [[Blaze (ability)|Blaze 7]], which hits the whole party.
+
+=== Strategy ===
+The difficulty of the fight with the Chimera depends largely on how many of them appear. If the player is having hard a time beating four of them, they can try reloading the game in hopes that fewer beasts appear. To survive the onslaught, the party should cast [[Blink (ability)|Blink]] and [[Shell (ability)|Shell]] as soon as the fight begins, then [[Protect (ability)|Protect]] soon after. The party is recommended to concentrate all efforts on one Chimera at a time to take them down faster.
+
+== Other appearances ==
+=== ''[[Final Fantasy Record Keeper]]'' ===
+[[File:FFRK Chimera FFII.png|right]]
+{{Enemy section|Final Fantasy Record Keeper}}
+
+== Gallery ==
+<gallery>
+Amano Chimera.jpg|Artwork by Yoshitaka Amano.
+Amano Chimera (color).jpg|Alternate colored artwork by Yoshitaka Amano.
+FFII Blaze7 GBA.png|Blaze7 (GBA).
+</gallery>
+
+== Etymology ==
+{{Etym|Chimera}}
+
+== Related enemies ==
+* [[Rhyos (Final Fantasy II)|Rhyos]]
+* [[Chimera Sphinx]]
+* [[Chimera Brain (Final Fantasy II)|Chimera Brain]]
+
+[[de:Chimära (FFII)]]
+[[Category:Bosses in Final Fantasy II]]
+[[Category:Enemies in Final Fantasy II]]
+

@@ -1,0 +1,161 @@
+{{DISPLAYTITLE:Coeurl (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Coeurl
+| japanese = クアール
+| romaji = Kuāru
+| lit = 
+| image = <gallery>
+Coeurl from FFII Pixel Remaster sprite.png|PR
+Coeurl FFII PSP.png|PSP/Mobile
+Coeurl-ff2-gba.png|GBA
+Coeurl II PS.png|PS
+Coeurl-ff2-nes.png|NES
+</gallery>
+| location = [[Palamecia (Final Fantasy II)|Palamecia]], [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+
+Miasma, Hope (Arcane Labyrinth)
+| type = 
+| formations = 
+| aiscript = 
+|recurring appearance=Coeurl
+}}
+The '''Coeurl''' is an enemy from ''[[Final Fantasy II]]''. This recurring monster makes his first appearance in this game and is a dangerous enemy for a few reasons, the most important being the use of [[Blaster (ability)|Blaster X]].
+
+A group of Coeurls guard a [[Treasure chest (object)|chest]] on the sixth floor of [[Castle Palamecia]] containing a Sun Blade.
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Werepanther (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 111
+| psp next = Lamia (Final Fantasy II)
+| psp next no = 
+| gba prev = Werepanther (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 111
+| gba next = Lamia (Final Fantasy II)
+| gba next no = 
+| ps prev = Werepanther (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 111
+| ps next = Lamia (Final Fantasy II)
+| ps next no = 
+| ps = Coeurl
+| gba = Coeurl
+| psp = Coeurl
+| psp location = [[Palamecia (Final Fantasy II)|Palamecia]], [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| nes location = [[Palamecia (Final Fantasy II)|Palamekia]], [[Pandaemonium (Final Fantasy II)|Pandemonium]]
+| dsop location = 
+| ps location = [[Palamecia (Final Fantasy II)|Palamecia]], [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| gba location = [[Palamecia (Final Fantasy II)|Palamecia]], [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 6
+| gba hp = 1,000
+| gba mp = 300
+| gba attack = 40
+| gba defense = 60
+| gba magic defense = 5 - 40
+| gba accuracy = 7 - 75
+| gba evasion = 1 - 70
+| gba gil = 1,500 - 3,000
+| ps rank = 6
+| ps hp = 1,000
+| ps mp = 300
+| ps attack = 40
+| ps defense = 60
+| ps magic defense = 5 - 40%
+| ps accuracy = 7 - 75%
+| ps evasion = 1 - 70%
+| ps gil = 1,000 - 2,000
+| nes rank = 6
+| nes hp = 1,000
+| nes mp = 300
+| nes attack = 40
+| nes defense = 60
+| nes magic defense = 5 - 40%
+| nes accuracy = 7 - 75%
+| nes evasion = 1 - 70%
+| nes gil = 1,000 - 2,000
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = 
+| ps ice = 
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = 
+| nes ice = 
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = 
+| psp abilities = [[Blaster (ability)|Blaster I]]
+| gba drop = Nothing
+| gba abilities = [[Blaster (ability)|Blaster I]]
+| ps drop = Nothing
+| ps abilities = [[Blaster (ability)|MindBlast 10]]
+| dsop drop = 
+| dsop abilities = [[Blaster (ability)|Blaster]]
+| nes drop = Nothing
+| nes abilities = [[Blaster (ability)|Blast10]]
+}}
+
+== Battle ==
+[[File:FFII Blaster1 PS.png|Blaster1 (PS).|thumb]]
+Coeurls can use the [[Blaster (ability)|Blaster X]] skill, which causes [[Paralysis]] and targets the entire party. Blaster X has a high hit rate and is non-elemental, which means it bypasses protection from equipment; even the [[Ribbon (Final Fantasy II)|Ribbon]] cannot block Blaster X. Its normal attacks can also inflict [[Instant Death]]. On top of that, they usually show up in groups and with [[Lamia (Final Fantasy II)|Lamias]] and/or [[Lamia Queen (Final Fantasy II)|Lamia Queens]], which are dangerous enemies in their own right.
+
+Coeurls should be dispatched quickly. If the player has it, a high-level [[Confuse (Final Fantasy II)|Confuse]] spell on a [[group-cast|group]] of Coeurls can be very effective, because they then use their instant death attacks and Blaster on each other; alternately, a high level instant death spell, such as [[Teleport (Final Fantasy II)|Teleport]] or [[Toad (Final Fantasy II)|Toad]], can write them off in one hit.
+
+==Other appearances==
+===''[[Final Fantasy Brave Exvius]]''===
+[[File:Coeurl FFII from FFBE enemy sprite.png|thumb|150x150px]]
+The Coeurl appears as an enemy encountered during the "Castle Palamecia - Exploration" ''Final Fantasy II'' event, though uses the same sprite as the [[Pale Leopard]] rather than one adapted from the ''II'' enemy.
+{{clear}}
+
+== Gallery ==
+<gallery>
+Amano Coeurl FFII.jpg|[[Final Fantasy II concept art|Artwork]] by [[Yoshitaka Amano]].
+Amano Coeurl FFII (color).jpg|Alternate colored artwork by Yoshitaka Amano.
+FFII Blaster1 GBA.png|Blaster1 (GBA).
+</gallery>
+
+== Etymology ==
+{{Etym|Coeurl}}
+
+== Related enemies ==
+* [[Werepanther (Final Fantasy II)|Werepanther]]
+* [[Cait Sith (Final Fantasy II)|Cait Sith]]
+
+[[de:Quahl (FFII)]]
+[[it:Iaguaro (Final Fantasy II)]]
+[[Category:Enemies in Final Fantasy II]]
+

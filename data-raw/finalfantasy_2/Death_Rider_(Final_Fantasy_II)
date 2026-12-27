@@ -1,0 +1,152 @@
+{{DISPLAYTITLE:Death Rider (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Death Rider
+| japanese = デスライダー
+| romaji = Desuraidā
+| lit = 
+| image = <gallery>
+Death Rider from FFII Pixel Remaster sprite.png|PR
+Deathrider-ff2-psp.png|PSP/Mobile
+DeathRider-ff2-gba.png|GBA
+Death Rider II PS.png|PS
+DeathRaider-ff2-nes.png|NES
+</gallery>
+| location = [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+
+Hope (Arcane Labyrinth)
+| type = 
+| formations = 
+| aiscript = 
+|recurring appearance=Death Rider
+}}
+'''Death Rider''' is an enemy from ''[[Final Fantasy II]]'' found in [[Pandaemonium (Final Fantasy II)|Pandaemonium]] and the strongest type of the [[Royal Guard (Final Fantasy II)|Royal Guard]] enemy family. 
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Black Knight (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 092
+| psp next = Wood Golem
+| psp next no = 
+| gba prev = Black Knight (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 092
+| gba next = Wood Golem
+| gba next no = 
+| ps prev = Black Knight (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 092
+| ps next = Wood Golem
+| ps next no = 
+| ps = Death Rider
+| gba = Death Rider
+| psp = Death Rider
+| psp location = [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| nes location = [[Pandaemonium (Final Fantasy II)|Pandemonium]]
+| dsop location = 
+| ps location = [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| gba location = [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 6
+| gba hp = 1,290
+| gba mp = 0
+| gba attack = 120
+| gba defense = 120
+| gba magic defense = 5 - 70
+| gba accuracy = 8 - 85
+| gba evasion = 1 - 70
+| gba gil = 15,000 - 15,000
+| ps rank = 6
+| ps hp = 1,290
+| ps mp = 190
+| ps attack = 120
+| ps defense = 120
+| ps magic defense = 5 - 70%
+| ps accuracy = 8 - 85%
+| ps evasion = 1 - 70%
+| ps gil = 10,000 - 10,000
+| nes rank = 6
+| nes hp = 1,290
+| nes mp = 190
+| nes attack = 120
+| nes defense = 120
+| nes magic defense = 5 - 70%
+| nes accuracy = 64 - 85%
+| nes evasion = 1 - 70%
+| nes gil = 10,000 - 10,000
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = Weak
+| gba ice = Resist
+| gba lightning = 
+| gba poison = 
+| gba body = Resist
+| gba death = Absorb
+| gba matter = 
+| gba mind = Resist
+| ps fire = Weak
+| ps ice = Resist
+| ps lightning = 
+| ps poison = 
+| ps body = Resist
+| ps death = Absorb
+| ps matter = 
+| ps mind = Resist
+| nes fire = Weak
+| nes ice = Resist
+| nes lightning = 
+| nes poison = 
+| nes body = Resist
+| nes death = Absorb
+| nes matter = 
+| nes mind = Resist
+| psp drop = 
+| psp abilities = Normal attacks [[Drain (ability)|Drains]] [[HP (stat)|HP]]
+| gba drop = [[Hi-Potion]], [[Ether]], [[Elixir (item)|Elixir]], [[Lightning equipment|Thunder Spear]], [[Ribbon (equipment)|Ribbon]]
+| gba abilities = Normal attacks [[Drain (ability)|Drains]] [[HP (stat)|HP]]
+| ps drop = 
+| ps abilities = Normal attacks [[Drain (ability)|Drains]] [[HP (stat)|HP]]
+| dsop drop = 
+| dsop abilities = 
+| nes drop = 
+| nes abilities = Normal attacks [[Drain (ability)|Drains]] [[HP (stat)|HP]]
+}}
+
+== Battle ==
+When a party member is attacked, Death Rider drains their [[HP (stat)|HP]]. It is best to use [[Fire (element)|Fire]] against it. Its attacks are among the strongest of non-[[boss]]es and also has fearsome [[Speed (stat)|Speed]].
+
+Death Rider is usually found on the fifth and sixth floor in Pandaemonium with either a [[Mythril Golem (Final Fantasy II)|Mythril Golem]], which also inflicts massive damage to players and may kill characters who were already attacked by the Death Rider, or in groups of four alongside the [[Coeurl (Final Fantasy II)|Coeurl]], which may spell annihilation for the unprepared. Using their weakness to [[Fire (ability)|Fire]] against them works better when focusing on one target at a time. Death Rider can break the damage limit, instakilling a character no matter what. The only other enemies who can do this are the [[Emperor (final boss)|final boss]] and possibly the Mythril Golem.
+
+Death Riders [[Item drop|drop]] valuable items such as the [[Final Fantasy II weapons#Thunder Lance|Thunder Lance]] and the [[Ribbon (Final Fantasy II)|Ribbon]], which makes exploring the Pandemonium easier.
+
+== Gallery ==
+<gallery>
+Amano Death Rider FFII.jpg|Artwork by [[Yoshitaka Amano]].
+Amano Death Rider FFII (color).jpg|Color version.
+Death Rider (sketch).jpg|Sketch by Yoshitaka Amano.
+</gallery>
+
+== Related enemies ==
+* [[Royal Guard (Final Fantasy II)|Royal Guard]]
+* [[Black Knight (Final Fantasy II)|Black Knight]]
+* [[Chaos Rider]]
+
+[[de:Todesritter (FFII)]]
+[[it:Necrofantino (Final Fantasy II)]]
+[[Category:Enemies in Final Fantasy II]]
+

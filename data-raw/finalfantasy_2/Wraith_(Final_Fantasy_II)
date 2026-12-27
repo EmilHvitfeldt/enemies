@@ -1,0 +1,150 @@
+{{DISPLAYTITLE:Wraith (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Wraith
+| japanese = レイス
+| romaji = Reisu
+| lit = 
+| image = <gallery>
+Wraith from FFII Pixel Remaster sprite.png|PR
+FF2PSPWraith.png|PSP/Mobile
+Wraith-ff2-gba.png|GBA
+Wraith from FFII PS sprite.png|PS
+Wraith-ff2-nes.png|NES
+</gallery>
+| location = [[Kashuan|Kashuan Keep]], ''[[Dreadnought (Final Fantasy II)|Dreadnought]]'', [[Deist (Final Fantasy II)|Deist]], [[Deist Cavern (Final Fantasy II)|Deist Cavern]], Southern Point, [[Fynn Castle]], [[Tropical Island]], [[Mysidia (Final Fantasy II)|Mysidia Area]], [[Mysidia Cave]], [[Mysidian Tower]]
+
+Ekmet Teloess, Sorcery, Mask, Dragoons (Arcane Labyrinth)
+| type = 
+| formations = 
+| aiscript = 
+|recurring appearance=Wraith (enemy)
+}}
+The '''Wraith''' is an undead enemy from ''[[Final Fantasy II]]''. It has a physical attack that can siphon a party member's [[Stats|HP]] and add it to its own, but despite the danger this presents, its attacks are not that powerful and it has a glaring weakness to the [[Fire (element)|Fire]] element just waiting to be exploited.
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Shadow (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 028
+| psp next = Specter (Final Fantasy II)
+| psp next no = 
+| gba prev = Shadow (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 028
+| gba next = Specter (Final Fantasy II)
+| gba next no = 
+| ps prev = Shadow (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 028
+| ps next = Specter (Final Fantasy II)
+| ps next no = 
+| nes = Wraith
+| dsop = Wraith
+| ps = Wraith
+| gba = Wraith
+| psp = Wraith
+| psp location = [[Kashuan|Kashuan Keep]], ''[[Dreadnought (Final Fantasy II)|Dreadnought]]'', [[Deist (Final Fantasy II)|Deist]], [[Deist Cavern (Final Fantasy II)|Deist Cavern]], Southern Point, [[Fynn Castle]], [[Tropical Island]], [[Mysidia (Final Fantasy II)|Mysidia Area]], [[Mysidia Cave]], [[Mysidian Tower]]
+| nes location = [[Kashuan|Kashuon]], ''[[Dreadnought (Final Fantasy II)|Dreadnought]]'', [[Deist (Final Fantasy II)|Dist]], [[Deist Cavern (Final Fantasy II)|Dist Cave]], [[Fynn Castle|Phin Castle]], [[Tropical Island|B.Mask Island]], [[Mysidia Cave]], [[Mysidian Tower|Mysidia Tower]]<br>World Map: [[Mysidia (Final Fantasy II)|Mysidia]]
+| dsop location = 
+| ps location = [[Kashuan|Kas'ion Ruins]], ''[[Dreadnought (Final Fantasy II)|Dreadnought]]'', [[Deist (Final Fantasy II)|Deist]], [[Deist Cavern (Final Fantasy II)|Deist Cave]], [[Fynn Castle]], [[Tropical Island|Tiny Island]], [[Mysidia Cave]], [[Mysidian Tower]]<br>World Map: [[Mysidia (Final Fantasy II)|Mysidia]]
+| gba location = [[Kashuan|Kashuan Keep]], ''[[Dreadnought (Final Fantasy II)|Dreadnought]]'', [[Deist (Final Fantasy II)|Deist]], [[Deist Cavern (Final Fantasy II)|Deist Cavern]], Southern Point, [[Fynn Castle]], [[Tropical Island]], [[Mysidia (Final Fantasy II)|Mysidia Area]], [[Mysidia Cave]], [[Mysidian Tower]]
+| psp rank = 2
+| psp hp = 60
+| psp mp = 0
+| psp attack = 9
+| psp defense = 9
+| psp magic defense = 2 - 50
+| psp accuracy = 1 - 65
+| psp evasion = 2 - 20
+| psp gil = 37 - 300
+| gba rank = 2
+| gba hp = 60
+| gba mp = 0
+| gba attack = 9
+| gba defense = 9
+| gba magic defense = 2 - 50
+| gba accuracy = 1 - 65
+| gba evasion = 2 - 20
+| gba gil = 37 - 300
+| ps rank = 2
+| ps hp = 60
+| ps mp = 0
+| ps attack = 9
+| ps defense = 9
+| ps magic defense = 2 - 50%
+| ps accuracy = 1 - 65%
+| ps evasion = 2 - 20%
+| ps gil = 25 - 200
+| nes rank = 2
+| nes hp = 60
+| nes mp = 0
+| nes attack = 9
+| nes defense = 9
+| nes magic defense = 2 - 50%
+| nes accuracy = 1 - 65%
+| nes evasion = 2 - 20%
+| nes gil = 25 - 200
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = Weak
+| gba ice = Resist
+| gba lightning = 
+| gba poison = Resist
+| gba body = Resist
+| gba death = Absorb
+| gba matter = Resist
+| gba mind = Resist
+| ps fire = Weak
+| ps ice = Resist
+| ps lightning = 
+| ps poison = Resist
+| ps body = Resist
+| ps death = Absorb
+| ps matter = Resist
+| ps mind = Resist
+| nes fire = Weak
+| nes ice = Resist
+| nes lightning = 
+| nes poison = Resist
+| nes body = Resist
+| nes death = Absorb
+| nes matter = Resist
+| nes mind = Resist
+| psp drop = None
+| psp abilities = Attack [[Drain (ability)|Drains]] HP.
+| gba drop = None
+| gba abilities = Attack [[Drain (ability)|Drains]] HP.
+| ps drop = None
+| ps abilities = Attack [[Drain (ability)|Drains]] HP.
+| dsop drop = 
+| dsop abilities = 
+| nes drop = None
+| nes abilities = Attack [[Drain (ability)|Drains]] HP.
+}}
+
+== Other appearances ==
+=== ''[[Final Fantasy Brave Exvius]]'' ===
+[[File:Wraith from FFBE enemy sprite.png|thumb|150x150px]]
+The Wraith appears as an enemy encountered during the ''Final Fantasy II'' "The Dreadnought" event, though its sprite is adapted from prior ''Brave Exvius'' enemies rather than being adapted from the ''II'' enemy, and it can appear outside of ''II'' content.
+{{clear}}
+
+== Etymology ==
+{{Etym|Wraith}}
+
+== Related enemies ==
+* [[Shadow (Final Fantasy II)|Shadow]]
+* [[Specter (Final Fantasy II)|Specter]]
+* [[Ghost (Final Fantasy II)|Ghost]]
+* [[Bloodbones (Final Fantasy II)|Bloodbones]]
+
+[[de:Todesabt (FFII)]]
+[[it:Spirito (Final Fantasy II)]]
+[[Category:Enemies in Final Fantasy II]]
+

@@ -1,0 +1,165 @@
+{{DISPLAYTITLE:Stalactite (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Stalactite
+| japanese = しょうにゅうせき
+| romaji = Shounyūseki
+| lit = 
+| image = <gallery>
+Stalactite from FFII Pixel Remaster sprite.png|PR
+Stalactite FFII psp.png|PSP/Mobile
+Stalactite-ff2-gba.png|GBA
+Sliver from FFII PS sprite.png|PS
+Stalactite-ff2-nes.png|NES
+</gallery>
+| location = [[Deist (Final Fantasy II)|Deist]], [[Deist Cavern (Final Fantasy II)|Deist Cavern]]
+
+Dragoons (Arcane Labyrinth)
+| type = 
+| formations = 
+| aiscript = 
+}}
+The '''Stalactite''', also known as the '''Sliver''', is an enemy from ''[[Final Fantasy II]]''. It is encountered exclusively upon the island nation of [[Deist (Final Fantasy II)|Deist]]. It has an abundance of [[HP (stat)|HP]] and a fairly powerful physical attack; but is weak to the Poison element, and can thus be defeated with a simple [[Scourge (poison ability)|Scourge]] spell.
+
+==Stats==
+{{infobox enemy stats FFII
+| pr prev = Icicle (Final Fantasy II)
+| pr prev no = 007
+| pr bestiary = 008
+| pr next = Stalagmite (Final Fantasy II)
+| pr next no = 009
+| psp prev = Icicle (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 008
+| psp next = Stalagmite (Final Fantasy II)
+| psp next no = 
+| gba prev = Icicle (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 008
+| gba next = Stalagmite (Final Fantasy II)
+| gba next no = 
+| ps prev = Icicle (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 008
+| ps next = Stalagmite (Final Fantasy II)
+| ps next no = 
+| ps = Sliver
+| gba = Stalactite
+| psp = Stalactite
+| psp location = [[Deist (Final Fantasy II)|Deist]], [[Deist Cavern (Final Fantasy II)|Deist Cavern]]
+| nes location = [[Deist (Final Fantasy II)|Deist]], [[Deist Cavern (Final Fantasy II)|Deist Cavern]]
+| ps location = [[Deist (Final Fantasy II)|Deist]], [[Deist Cavern (Final Fantasy II)|Deist Cavern]]
+| gba location = [[Deist (Final Fantasy II)|Deist]], [[Deist Cavern (Final Fantasy II)|Deist Cavern]]
+| psp rank = 4
+| psp hp = 240
+| psp mp = 0
+| psp attack = 35
+| psp defense = 35
+| psp magic defense = 3 - 40
+| psp accuracy = 2 - 70
+| psp evasion = 1 - 30
+| psp gil = 150 - 600
+| gba rank = 4
+| gba hp = 240
+| gba mp = 0
+| gba attack = 35
+| gba defense = 35
+| gba magic defense = 3 - 40
+| gba accuracy = 2 - 70
+| gba evasion = 1 - 30
+| gba gil = 150 - 600
+| ps rank = 4
+| ps hp = 240
+| ps mp = 0
+| ps attack = 35
+| ps defense = 35
+| ps magic defense = 3 - 40%
+| ps accuracy = 2 - 70%
+| ps evasion = 1 - 30%
+| ps gil = 100 - 400
+| nes rank = 4
+| nes hp = 240
+| nes mp = 0
+| nes attack = 35
+| nes defense = 35
+| nes magic defense = 3 - 40%
+| nes accuracy = 2 - 70%
+| nes evasion = 1 - 30%
+| nes gil = 100 - 400
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = 
+| gba poison = Weak
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = Resist
+| ps fire = 
+| ps ice = 
+| ps lightning = 
+| ps poison = Weak
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = Resist
+| nes fire = 
+| nes ice = 
+| nes lightning = 
+| nes poison = Weak
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = Resist
+| psp drop = 
+| psp abilities = None
+| gba drop = None
+| gba abilities = None
+| ps drop = None
+| ps abilities = None
+| dsop drop = 
+| dsop abilities = 
+| nes drop = None
+| nes abilities = None
+| pr = Stalactite
+| pr type = None
+| pr location = 
+| pr rank = 4
+| pr hp = 240
+| pr mp = 0
+| pr attack = 35
+| pr defense = 35
+| pr magic defense = 3 - 40%
+| pr accuracy = 2 - 70%
+| pr evasion = 1 - 30%
+| pr gil = 150 - 600
+| pr fire = 
+| pr ice = 
+| pr lightning = 
+| pr poison = Weak
+| pr psychic = 
+| pr instant death = 
+| pr changeable = 
+| pr spectral = Resist
+| pr drop = 
+| pr abilities = 
+}}
+
+== Etymology ==
+{{Etym|Stalactite}}
+
+== Related enemies ==
+* [[Icicle (Final Fantasy II)|Icicle]]
+* [[Stalagmite (Final Fantasy II)|Stalagmite]]
+
+[[de:Stalaktit]]
+[[es:Estalactita (Final Fantasy II)]]
+[[Category:Enemies in Final Fantasy II]]
+

@@ -1,0 +1,145 @@
+{{DISPLAYTITLE:Malboro Terra (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Malboro Terra
+| japanese = ランドモルボル
+| romaji = Randomoruboru
+| lit = 
+| image = <gallery>
+Malboro Terra from FFII Pixel Remaster sprite.png|PR
+Malboroterra-ff2-psp.png|PSP/Mobile
+MalboroTerra-ff2-gba.png|GBA
+Mezzo Malboro from FFII PS sprite.png|PS
+LandMarlboro-ff2-nes.png|NES
+</gallery>
+| location = [[Mysidian Tower]], World Map (Great Desert, [[Kashuan]] after obtaining [[Ultima (ability)|Ultima]]), [[Cyclone (Final Fantasy II)|Cyclone]]
+| type = 
+| formations = 
+| aiscript = 
+}}
+The '''Malboro Terra''', also known as the '''Mezzo Malboro''', is an enemy from ''[[Final Fantasy II]]''. It is a stronger blue palette swap of the [[Malboro (Final Fantasy II)|Malboro]] and its attacks can inflict [[Paralysis]] and [[Venom (status)|Venom]]. As its name implies and unlike its aquatic relatives, it lives on land, and is also an [[Earth (element)|Earth]] element creature—thus it does not share the [[Lightning (element)|Lightning]] weakness of its green cousin and, in fact, resists it. They are usually fought alongside [[Sand Worm (Final Fantasy II)|Sand Worms]].
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Malboro (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 066
+| psp next = Great Malboro (Final Fantasy II)
+| psp next no = 
+| gba prev = Malboro (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 066
+| gba next = Great Malboro (Final Fantasy II)
+| gba next no = 
+| ps prev = Malboro (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 066
+| ps next = Great Malboro (Final Fantasy II)
+| ps next no = 
+| ps = Mezzo Malboro
+| gba = Malboro Terra
+| psp = Malboro Terra
+| psp location = [[Mysidian Tower]], World Map (Great Desert, [[Kashuan]] after obtaining [[Ultima (ability)|Ultima]]), [[Cyclone (Final Fantasy II)|Cyclone]]
+| nes location = [[Mysidian Tower|Mysidia Tower]], World Map (Great Desert, [[Kashuan|Kashuon]] after obtaining [[Ultima (ability)|Ultima]]), [[Cyclone (Final Fantasy II)|Whirlwind]]
+| dsop location = 
+| ps location = [[Mysidian Tower]], World Map (Great Desert, [[Kashuan|Kas'ion]] after obtaining [[Ultima (ability)|Ultima]]), [[Cyclone (Final Fantasy II)|Cyclone]]
+| gba location = [[Mysidian Tower]], World Map (Great Desert, [[Kashuan]] after obtaining [[Ultima (ability)|Ultima]]), [[Cyclone (Final Fantasy II)|Cyclone]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 6
+| gba hp = 1,000
+| gba mp = 0
+| gba attack = 60
+| gba defense = 60
+| gba magic defense = 6 - 30
+| gba accuracy = 7 - 80
+| gba evasion = 1 - 65
+| gba gil = 750 - 1,500
+| ps rank = 6
+| ps hp = 1,000
+| ps mp = 0
+| ps attack = 60
+| ps defense = 60
+| ps magic defense = 6 - 30%
+| ps accuracy = 7 - 80%
+| ps evasion = 1 - 65%
+| ps gil = 500 - 1,000
+| nes rank = 6
+| nes hp = 1,000
+| nes mp = 0
+| nes attack = 60
+| nes defense = 60
+| nes magic defense = 6 - 30%
+| nes accuracy = 7 - 80%
+| nes evasion = 1 - 65%
+| nes gil = 500 - 1,000
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = Resist
+| gba poison = Resist
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = Resist
+| ps ice = 
+| ps lightning = Resist
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = Resist
+| nes ice = 
+| nes lightning = Resist
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = 
+| psp abilities = Normal attack may inflict [[Venom (status)|Venom]] or [[Paralysis]].
+| gba drop = Nothing
+| gba abilities = Normal attack may inflict [[Venom (status)|Venom]] or [[Paralysis]].
+| ps drop = [[Hi-Potion]], [[Ether]], [[Elixir (item)|Elixer]]
+| ps abilities = Normal attack may inflict [[Venom (status)|Venom]] or [[Paralysis]].
+| dsop drop = 
+| dsop abilities = 
+| nes drop = [[Hi-Potion|XPotion]], [[Ether]], [[Elixir (item)|Elixir]]
+| nes abilities = Normal attack may inflict [[Venom (status)|Venom]] or [[Paralysis|Stun]].
+}}
+
+==Other appearances==
+===''[[Final Fantasy Brave Exvius]]''===
+[[File:Malboro Terra FFII from FFBE enemy sprite.png|thumb|150x150px]]
+The Malboro Terra appears as an enemy encountered during the ''Final Fantasy II'' "Mysidian Tower - Exploration" event, though it uses the same sprite as the [[Doom Malboro]] rather than one adapted from the ''II'' enemy.{{clear}}
+
+== Etymology ==
+{{Etym|Malboro}}
+
+{{Etym|Terra}}
+
+== Related enemies ==
+* [[Malboro (Final Fantasy II)|Malboro]]
+* [[Great Malboro (Final Fantasy II)|Great Malboro]]
+* [[Malboro Menace (Final Fantasy II)|Malboro Menace]]
+
+[[de:Land-Morbol]]
+[[it:Molboro (Final Fantasy II)]]
+[[Category:Enemies in Final Fantasy II]]
+

@@ -1,0 +1,155 @@
+{{DISPLAYTITLE:Helldiver (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Helldiver
+| japanese = ダイブイーグル
+| romaji = Daibuīguru
+| lit = 
+| image = <gallery>
+Helldiver from FFII Pixel Remaster sprite.png|PR
+Helldiver-ff2-psp.png|PSP/Mobile
+Helldiver-ff2-gba.png|GBA
+Helldiver II PS.png|PS
+DiveEagle-ff2-nes.png|NES
+</gallery>
+| location = [[Dreadnought (Final Fantasy II)|Dreadnought]], World Map (Ocean before [[Ultima (ability)|Ultima]])
+| type = 
+| formations = 
+| aiscript = 
+| recurring appearance=Helldiver
+}}
+The '''Helldiver''' is an enemy found in ''[[Final Fantasy II]]''. They are extremely weak enemies and can be dispatched without any problems. They tend to appear in groups.
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Bolt Fish
+| psp prev no = 
+| psp bestiary = 042
+| psp next =  Cockatrice (Final Fantasy II)
+| psp next no = 
+| gba prev = Bolt Fish
+| gba prev no = 
+| gba bestiary = 042
+| gba next = Cockatrice (Final Fantasy II)
+| gba next no = 
+| ps prev = Bolt Fish
+| ps prev no = 
+| ps bestiary = 042
+| ps next = Cockatrice (Final Fantasy II)
+| ps next no = 
+| ps = Helldiver
+| gba = Helldiver
+| psp = Helldiver
+| psp location = [[Dreadnought (Final Fantasy II)|Dreadnought]], World Map (Ocean before [[Ultima (ability)|Ultima]])
+| nes location = [[Dreadnought (Final Fantasy II)|Warship]], World Map (Ocean before [[Ultima (ability)|Ultima]])
+| dsop location = 
+| ps location = [[Dreadnought (Final Fantasy II)|Dreadnought]], World Map (Ocean before [[Ultima (ability)|Ultima]])
+| gba location = [[Dreadnought (Final Fantasy II)|Dreadnought]], World Map (Ocean before [[Ultima (ability)|Ultima]])
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 3
+| gba hp = 140
+| gba mp = 0
+| gba attack = 35
+| gba defense = 17
+| gba magic defense = 2 - 50
+| gba accuracy = 2 - 65
+| gba evasion = 1 - 50
+| gba gil = 75 - 450
+| ps rank = 3
+| ps hp = 140
+| ps mp = 0
+| ps attack = 35
+| ps defense = 17
+| ps magic defense = 2
+| ps accuracy = 65%
+| ps evasion = 50%
+| ps gil = 50 - 300
+| nes rank = 3
+| nes hp = 140
+| nes mp = 0
+| nes attack = 35
+| nes defense = 17
+| nes magic defense = 2
+| nes accuracy = 65%
+| nes evasion = 50%
+| nes gil = 50 - 300
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = 
+| ps ice = 
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = 
+| nes ice = 
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = 
+| psp abilities = None
+| gba drop = None
+| gba abilities = None
+| ps drop = None
+| ps abilities = None
+| dsop drop = 
+| dsop abilities = 
+| nes drop = None
+| nes abilities = None
+}}
+
+== Other appearances ==
+=== ''[[Pictlogica Final Fantasy]]'' ===
+[[File:PFF Helldiver FFII.png|right]]
+{{Enemy section|Pictlogica Final Fantasy}}
+{{clear}}
+
+===''[[Final Fantasy Brave Exvius]]''===
+[[File:Dive Talon from FFBE enemy sprite.png|thumb|150x150px]]
+The Helldiver, localized as Dive Talon, appears as an enemy encountered during the ''Final Fantasy II'' event "The Dreadnought", though it uses the same sprite as Dive Talons encountered outside of ''II'' content rather than being based on the ''II'' enemy. 
+{{clear}}
+
+== Gallery ==
+<gallery>
+Amano Helldiver FFII.jpg|Artwork by Yoshitaka Amano.
+Amano Helldiver FFII (color).jpg|Artwork colored.
+</gallery>
+
+== Etymology ==
+{{etym|Hell}}
+
+== Related enemies ==
+* [[Cockatrice (Final Fantasy II)|Cockatrice]]
+* [[Pyrolisk (Final Fantasy II)|Pyrolisk]]
+
+[[de:Höllentaucher (FFII)]]
+[[it:Avvoltoio (Final Fantasy II)]]
+[[Category:Enemies in Final Fantasy II]]
+

@@ -1,0 +1,173 @@
+{{DISPLAYTITLE:Lamia Queen (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Lamia Queen
+| japanese = ラミアクィーン
+| romaji = Ramiakuīn
+| lit = 
+| image = <gallery>
+Lamia Queen from FFII Pixel Remaster battle sprite.png|PR
+FFII Lamia Queen psp.png|PSP/Mobile
+LamiaQueen-ff2-gba.png|GBA
+FFII Lamia Queen ps.png|PS
+LamiaQueen-ff2-nes.png|NES
+</gallery>
+| sprite = [[File:Hilda NES.png|Field sprite (NES).]] [[File:FFII GBA Lamia Queen Field.png|Field sprite (PS/GBA).]] [[File:FFII lamia queen sprite.png|Field sprite (PSP).]] [[File:Lamia Queen from FFII Pixel Remaster sprite.png|Field sprite in Pixel Remaster.]]
+| location = [[Altair (Final Fantasy II)|Altair]], [[Palamecia Castle]], [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| type = Boss
+| formations = 
+| aiscript = 
+|recurring appearance=Lamia Queen
+}}
+The '''Lamia Queen''' is a [[boss]] from ''[[Final Fantasy II]]''. The player's first encounter with her is more integral to the story than most other bosses.
+
+Later, the party will encounter another Lamia Queen guarding a [[Treasure chest (object)|treasure chest]] in [[Castle Palamecia]], and as a [[random encounter]] in [[Pandaemonium (Final Fantasy II)|Pandaemonium]].
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Lamia (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 113
+| psp next = Hill Gigas (Final Fantasy II)
+| psp next no = 
+| gba prev = Lamia (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 113
+| gba next = Hill Gigas (Final Fantasy II)
+| gba next no = 
+| ps prev = Lamia (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 113
+| ps next = Hill Gigas (Final Fantasy II)
+| ps next no = 
+| ps = Lamia Queen
+| gba = Lamia Queen
+| psp = Lamia Queen
+| psp location = [[Altair (Final Fantasy II)|Altair]], [[Palamecia Castle]], [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| nes location = [[Altair (Final Fantasy II)|Altea]], [[Palamecia Castle|Paramekia]], [[Pandaemonium (Final Fantasy II)|Pandemonium]]
+| dsop location = 
+| ps location = [[Altair (Final Fantasy II)|Altair]], [[Palamecia Castle|Palamecia]], [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| gba location = [[Altair (Final Fantasy II)|Altair]], [[Palamecia Castle|Palamecia]], [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 7
+| gba hp = 1,290
+| gba mp = 370
+| gba attack = 50
+| gba defense = 50
+| gba magic defense = 7 - 40
+| gba accuracy = 8 - 90
+| gba evasion = 2 - 75
+| gba gil = 15,000 - 15,000
+| ps rank = 7
+| ps hp = 1,290
+| ps mp = 370
+| ps attack = 50
+| ps defense = 50
+| ps magic defense = 7 - 40
+| ps accuracy = 8 - 95
+| ps evasion = 2 - 75
+| ps gil = 10,000 - 10,000
+| nes rank = 7
+| nes hp = 1,290
+| nes mp = 370
+| nes attack = 50
+| nes defense = 50
+| nes magic defense = 7 - 40
+| nes accuracy = 8 - 95
+| nes evasion = 2 - 75
+| nes gil = 10,000 - 10,000
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = 
+| ps ice = 
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = 
+| nes ice = 
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = 
+| psp abilities = Attack may inflict [[Sleep (status)|sleep]], [[Blink (ability)|Blink XVI]], [[Entice|Charm IX]]
+| gba drop = [[Final Fantasy II armor#Diamond Cuirass|Diamond Cuirass]], [[Final Fantasy II armor#Protect Ring|Protect Ring]], [[Final Fantasy II armor#Gold Hairpin|Gold Hairpin]], [[Final Fantasy II items#Sage's Wisdom|Sage's Wisdom]], [[Final Fantasy II armor#Ribbon|Ribbon]]
+| gba abilities = Attack may inflict [[Sleep (status)|sleep]], [[Blink (ability)|Blink XVI]], [[Entice|Charm IX]]
+| ps drop = [[Final Fantasy II armor#Diamond Cuirass|Diamond Plate]], [[Final Fantasy II armor#Protect Ring|Protect Ring]], [[Final Fantasy II armor#Gold Hairpin|Gold Hairpin]], [[Final Fantasy II items#Sage's Wisdom|Sage's Wisdom]], [[Final Fantasy II items#Ribbon|Ribbon]]
+| ps abilities = Attack may inflict [[Sleep (status)|sleep]], [[Blink (ability)|Blink 16]], [[Entice|Charm 9]]
+| dsop drop = 
+| dsop abilities = Attack may inflict [[Sleep (status)|sleep]], [[Blink (ability)|Blink XVI]], [[Entice|Charm IX]]
+| nes drop = [[Final Fantasy II armor#Diamond Plate|Diamond Plate]], [[Final Fantasy II armor#Protect Ring|Defense Gauntlets]], [[Gold Hairpin|Goldpin Helmet]], Elder I.Q., [[Ribbon (equipment)|Ribbon Helmet]]
+| nes abilities = Attack may inflict [[Sleep (status)|sleep]], [[Blink (ability)|Blink16]], [[Entice|Temptation9]]
+}}
+
+== Story ==
+{{spoiler}}
+While in [[Palamecia (Final Fantasy II)|Palamecian]] custody on the ''[[Dreadnought (Final Fantasy II)|Dreadnought]]'', [[Princess Hilda]] is switched with a Lamia Queen disguised as her to fool the [[Wild Rose Rebellion|rebel forces]]. [[Firion]] and his party storm the empire's warship and rescue [[Cid (Final Fantasy II)|Cid]] and the false princess, taking them back to [[Altair (Final Fantasy II)|Altair]]. After the party returns from [[Deist (Final Fantasy II)|Deist]], the Lamia Queen attempts to seduce Firion, revealing her true form, and the party engages her in battle.
+{{Endspoiler}}
+
+== Battle ==
+The Lamia Queen is a notoriously tricky foe that employs dangerous status effects. Her regular physical attack frequently puts its targets to [[Sleep (status)|Sleep]], and she uses [[Entice|Charm IX]] to [[Confuse (status)|confuse]] the party members. She may cast [[Blink (ability)|Blink XVI]] on herself, making it nearly impossible to hit her with physical attacks. The Sleep effect tends to wear off quickly, but can be dangerous if it disables the party's main healer.
+
+She sometimes [[Item drop|drops]] useful equipment giving the party an edge for what is to come, most commonly the [[Final Fantasy II armor#Diamond Cuirass|Diamond Cuirass]], [[Final Fantasy II armor#Protect Ring|Protect Ring]], and the [[Final Fantasy II armor#Ribbon|Ribbon]].
+
+=== Strategy ===
+A Level 5 [[Basuna]] spell cures confused characters. [[Shell (status)|Shell]] increases resistance to confusion—if needed, several Shell Tomes can be procured before the battle and used on the first turn to cast Shell IV on everyone. [[Silence (ability)|Silence]] or [[Fog (ability)|Fog]] can work if leveled high, but the Lamia Queen's Magic Defense makes inflicting either status unlikely. The party should have sufficient [[MP (stat)|MP]] before, as a cast of Blink XVI can make her impossible to damage with normal attacks.
+
+==Musical themes==
+The battle has one of the first instances of the theme "Battle Scene A". The music prior to the battle is the main theme from the ballet ''Swan Lake'' by Tchaikovsky, also known as "Swan Theme".
+
+== Other appearances ==
+=== ''[[Final Fantasy Record Keeper]]'' ===
+[[File:FFRK Lamia Queen FFII.png|right]]
+{{Enemy section|Final Fantasy Record Keeper}}
+{{clear}}
+
+===''[[Final Fantasy Brave Exvius]]''===
+[[File:Lamia Queen FFII from FFBE enemy sprite.png|thumb|150x150px]]
+{{Enemy section|Final Fantasy Brave Exvius}}{{clear}}
+
+== Gallery ==
+<gallery>
+FFII Charm9 GBA.png|Charm 9 (GBA).
+</gallery>
+
+== Etymology ==
+{{Etym|Lamia}}
+
+== Related enemies ==
+* [[Lamia (Final Fantasy II)|Lamia]]
+* [[Lamia Matriarch (Final Fantasy II)|Lamia Matriarch]]
+
+[[de:Lamia-Königin (FFII)]]
+[[it:Lamia regina (Final Fantasy II)]]
+[[Category:Bosses in Final Fantasy II]]
+[[Category:Enemies in Final Fantasy II]]
+

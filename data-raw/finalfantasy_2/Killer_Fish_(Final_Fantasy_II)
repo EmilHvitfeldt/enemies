@@ -1,0 +1,141 @@
+{{DISPLAYTITLE:Killer Fish (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Killer Fish
+| japanese = キラーフィッシュ
+| romaji = Kirāfisshu
+| lit = 
+| image = <gallery>
+Killer Fish from FFII Pixel Remaster sprite.png|PR
+Killerfish-ff2-psp.png|PSP/Mobile
+KillerFish-ff2-gba.png|GBA
+Killer Fish II PS.png|PS
+KillerFish-ff2-nes.png|NES
+</gallery>
+| location = Ocean (before Ultima)
+
+Aquifer (Arcane Labyrinth)
+| type = 
+| formations = 
+| aiscript = 
+|recurring appearance=Killer Fish
+}}
+The '''Killer Fish''' is a common enemy encountered when sailing the seas of ''[[Final Fantasy II]]''. It tends to attack in groups because of its weak stats. A single [[Thunder (ability)|Thunder]] spell or a few physical attacks should be enough to defeat it.
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Devil's Bloom (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 040
+| psp next = Bolt Fish (Final Fantasy II)
+| psp next no = 
+| gba prev = Devil's Bloom (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 040
+| gba next = Bolt Fish (Final Fantasy II)
+| gba next no = 
+| ps prev = Devil's Bloom (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 040
+| ps next = Bolt Fish (Final Fantasy II)
+| ps next no = 
+| ps = Killer Fish
+| gba = Killer Fish
+| psp = Killer Fish
+| psp location = Ocean (before Ultima)
+| nes location = Ocean (before Ultima)
+| dsop location = 
+| ps location = Ocean (before Ultima)
+| gba location = Ocean (before Ultima)
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 3
+| gba hp = 100
+| gba mp = 0
+| gba attack = 25
+| gba defense = 17
+| gba magic defense = 2 - 50
+| gba accuracy = 2 - 65
+| gba evasion = 1 - 30
+| gba gil = 37 - 300
+| ps rank = 3
+| ps hp = 100
+| ps mp = 0
+| ps attack = 25
+| ps defense = 17
+| ps magic defense = 2
+| ps accuracy = 65%
+| ps evasion = 30%
+| ps gil = 25 - 200
+| nes rank = 3
+| nes hp = 100
+| nes mp = 0
+| nes attack = 25
+| nes defense = 17
+| nes magic defense = 2
+| nes accuracy = 65%
+| nes evasion = 30%
+| nes gil = 25 - 200
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = Resist
+| gba ice = 
+| gba lightning = Weak
+| gba poison = Resist
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = Resist
+| ps ice = 
+| ps lightning = Weak
+| ps poison = Resist
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = Resist
+| nes ice = 
+| nes lightning = Weak
+| nes poison = Resist
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = 
+| psp abilities = None
+| gba drop = None
+| gba abilities = None
+| ps drop = None
+| ps abilities = None
+| dsop drop = 
+| dsop abilities = 
+| nes drop = None
+| nes abilities = None
+}}
+
+== Gallery ==
+<gallery>
+|Image:Amano Ugly Fish FFII.jpg|Artwork by Yoshitaka Amano.
+Amano Killer Fish FFII (color).jpg|Artwork colored.
+</gallery>
+
+== Related enemies ==
+* [[Bolt Fish (Final Fantasy II)|Bolt Fish]]
+
+[[de:Killerfisch (FFII)]]
+[[Category:Enemies in Final Fantasy II]]
+

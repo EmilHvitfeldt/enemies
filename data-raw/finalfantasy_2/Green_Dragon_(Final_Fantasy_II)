@@ -1,0 +1,163 @@
+{{DISPLAYTITLE:Green Dragon (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Green Dragon
+| japanese = グリーンドラゴン
+| romaji = Gurīndoragon
+| lit = 
+| image = <gallery>
+Green Dragon from FFII Pixel Remaster sprite.png|PR
+Ffiigreendragon psp.png|PSP/Mobile
+GreenDragon-ff2-gba.png|GBA
+Green Dragon II PS.png|PS
+GreenDragon-ff2-nes.png|NES
+</gallery>
+| location = [[Cyclone (Final Fantasy II)|Cyclone]], [[Jade Passage]]
+
+Miasma, Iron bars, Jade Passage (Arcane Labyrinth)
+| type = Boss
+| formations = 
+| aiscript = 
+|recurring appearance=Green Dragon
+}}
+The '''Green Dragon''' is a boss in ''[[Final Fantasy II]]''. He is a [[Poison (element)|Poison]]-type creature guarding a Wind Flute in a [[Treasure chest (object)|treasure chest]] in the [[Emperor Mateus|Emperor's]] [[Cyclone (Final Fantasy II)|Cyclone Fortress]]. After defeating this [[monster-in-a-box]], he may be seen again as a [[random encounter]] in the lower levels of the [[Jade Passage]].
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = White Dragon (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 121
+| psp next = Blue Dragon (Final Fantasy II)
+| psp next no = 
+| gba prev = White Dragon (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 121
+| gba next = Blue Dragon (Final Fantasy II)
+| gba next no = 
+| ps prev = White Dragon (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 121
+| ps next = Blue Dragon (Final Fantasy II)
+| ps next no = 
+| ps = Green Dragon
+| gba = Green Dragon
+| psp = Green Dragon
+| psp location = [[Cyclone (Final Fantasy II)|Cyclone]], [[Jade Passage]]
+| nes location = [[Cyclone (Final Fantasy II)|Whirlwind]], [[Jade Passage|Jade]]
+| dsop location = 
+| ps location = [[Cyclone (Final Fantasy II)|Cyclone]], [[Jade Passage]]
+| gba location = [[Cyclone (Final Fantasy II)|Cyclone]], [[Jade Passage]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 7
+| gba hp = 3,000
+| gba mp = 190
+| gba attack = 150
+| gba defense = 150
+| gba magic defense = 8 - 40
+| gba accuracy = 7 - 100
+| gba evasion = 1 - 75
+| gba gil = 3,000 - 15,000
+| ps rank = 7
+| ps hp = 3,000
+| ps mp = 190
+| ps attack = 150
+| ps defense = 150
+| ps magic defense = 8 - 40%
+| ps accuracy = 7 - 100%
+| ps evasion = 1 - 75%
+| ps gil = 2,000 - 10,000
+| nes rank = 7
+| nes hp = 3,000
+| nes mp = 190
+| nes attack = 150
+| nes defense = 150
+| nes magic defense = 8 - 40%
+| nes accuracy = 7 - 100%
+| nes evasion = 1 - 75%
+| nes gil = 2,000 - 10,000
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = Weak
+| gba poison = Absorb
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = 
+| ps ice = 
+| ps lightning = Weak
+| ps poison = Absorb
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = 
+| nes ice = 
+| nes lightning = Weak
+| nes poison = Absorb
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = 
+| psp abilities = Poison Cloud XVI
+| gba drop = Betrayal Fang, [[Healing Staff]], Acid Phial, [[Diamond equipment|Diamond Helm]], Gaia Drum
+| gba abilities = Poison Cloud XVI
+| ps drop = Backstabber, [[Healing Staff]], Acid Bottle, [[Diamond equipment|Diamond Helm]], Gaia Drum
+| ps abilities = Toxin 16
+| dsop drop = 
+| dsop abilities = Poison Mist XVI
+| nes drop = Fang, [[Healing Staff|Greed Cane]], Drgn Beam, [[Diamond equipment|Diamond Helmet]], ErthDrum
+| nes abilities = Mist16
+}}
+
+== Battle ==
+Like the [[White Dragon (Final Fantasy II)|White Dragon]] before it, the Green Dragon represents the biggest challenge of its respective dungeon, as the fight with the Emperor following it poses little threat. The greatest danger in this fight is the creature's Poison Cloud 16 attack, which affects the whole party. Like the White Dragon before it, the Green Dragon can be [[Blind (status)|Blinded]] to avoid his powerful physical blows.
+
+=== Strategy ===
+The party should cast [[Shell (ability)|Shell]] on everyone to dull the effect of the beast's magic and equip [[Lightning (element)|Lightning]]-based weapons. The player should keep an eye on the party's HP and dedicate a mage to healing but if the monster's weakness is exploited early enough, the dragon should not last long.
+
+== Other appearances ==
+=== ''[[Final Fantasy Record Keeper]]'' ===
+
+[[File:FFRK Green Dragon FFII.png|left]]
+{{Enemy section|Final Fantasy Record Keeper}}
+{{clear|left}}
+
+== Gallery ==
+<gallery>
+Amano Dragon FFII.jpg|Artwork by Yoshitaka Amano.
+Amano Dragon FFII (color).jpg|Alternate colored artwork by Yoshitaka Amano.
+</gallery>
+
+== Etymology ==
+{{Etym|Dragon}}
+
+{{Etym|Chromatic dragon}} Green dragons are the third-most powerful of the classic chromatic dragons who are aggressive, and prefer to use magic before attacking physically.
+
+== Related enemies ==
+* [[White Dragon (Final Fantasy II)|White Dragon]]
+* [[Blue Dragon (Final Fantasy II)|Blue Dragon]]
+* [[Red Dragon (Final Fantasy II)|Red Dragon]]
+* [[Black Dragon (Final Fantasy II)|Black Dragon]]
+
+[[de:Grüner Drache (FFII)]]
+[[Category:Bosses in Final Fantasy II]]
+[[Category:Enemies in Final Fantasy II]]
+

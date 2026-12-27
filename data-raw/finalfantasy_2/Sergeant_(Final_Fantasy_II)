@@ -1,0 +1,170 @@
+{{DISPLAYTITLE:Sergeant (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Sergeant
+| japanese = サージェント
+| romaji = Sājento
+| lit = 
+| image = <gallery>
+Sergeant from FFII Pixel Remaster sprite.png|PR
+FFII Sergeant psp.png‎|PSP/Mobile
+Sergeant-ff2-gba.png|GBA
+Sergeant from FFII PS sprite.png|PS
+Sergeant-ff2-nes.png|NES
+</gallery>
+| location = [[Semitt Falls]], [[Dreadnought (Final Fantasy II)|Dreadnought]], [[Coliseum (Final Fantasy II)|Coliseum]], [[Fynn Castle]], most of the World Map after obtaining [[Ultima (ability)|Ultima]], [[Raqia|Unknown Cave]]
+
+Dreadnought, Candelabra (Arcane Labyrinth)
+| type = Boss
+| formations = 
+| aiscript = 
+|recurring appearance = Sergeant
+}}
+{{Quote|Heh, rebels. Never thought I'd have to deal with your kind down here. Well, if you think you're getting mythril, you're right. My mythril blade straight through your heart!|Sergeant}}
+
+The '''Sergeant''' is the first boss encounter in ''[[Final Fantasy II]]''. It is fought as [[Firion]] and the party attempt to procure a supply of [[Mythril (item)|Mythril]]. The party will encounter many more Sergeants later on in the game as [[random encounter]]s, especially after obtaining the [[Ultima (ability)|Ultima]] spell, when it begins appearing on the [[world map]] where [[Goblin (Final Fantasy II)|Goblins]], [[Hornet (Final Fantasy II)|Hornets]], and [[Leg Eater (Final Fantasy II)|Leg Eater]]s used to be found. 2 more Sergeants are also fought as a boss alongside a [[Black Knight (Final Fantasy II)|Black Knight]] early on in the [[Soul of Rebirth]] adventure, in the [[Raqia|Unknown Cave]].
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Soldier (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 104
+| psp next = Captain (Final Fantasy II)
+| psp next no = 
+| gba prev = Soldier (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 104
+| gba next = Captain (Final Fantasy II)
+| gba next no = 
+| ps prev = Soldier (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 104
+| ps next = Captain (Final Fantasy II)
+| ps next no = 
+| ps = Sergeant
+| gba = Sergeant
+| psp = Sergeant
+| psp location = [[Semitt Falls]], [[Dreadnought (Final Fantasy II)|Dreadnought]], [[Coliseum (Final Fantasy II)|Coliseum]], [[Fynn Castle]], most of the World Map after obtaining [[Ultima (ability)|Ultima]], [[Raqia|Unknown Cave]]
+| nes location = [[Semitt Falls|Semite Falls]], [[Dreadnought (Final Fantasy II)|Warship]], [[Coliseum (Final Fantasy II)|Coliseum]], [[Fynn Castle|Phin Castle]], most of the World Map after obtaining [[Ultima (ability)|Ultima]]
+| dsop location = [[Semitt Falls|Semite Falls]], [[Dreadnought (Final Fantasy II)|Warship]], [[Coliseum (Final Fantasy II)|Palakian Arena]], [[Fynn Castle|Fin Castle]], most of the World Map
+| ps location = [[Semitt Falls]], [[Dreadnought (Final Fantasy II)|Dreadnought]], [[Coliseum (Final Fantasy II)|Coliseum]], [[Fynn Castle]], most of the World Map after obtaining [[Ultima (ability)|Ultima]]
+| gba location = [[Semitt Falls]], [[Dreadnought (Final Fantasy II)|Dreadnought]], [[Coliseum (Final Fantasy II)|Coliseum]], [[Fynn Castle]], most of the World Map after obtaining [[Ultima (ability)|Ultima]], [[Raqia|Unknown Cave]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 3
+| gba hp = 420
+| gba mp = 10
+| gba attack = 35
+| gba defense = 25
+| gba magic defense = 3 - 50
+| gba accuracy = 2 - 70
+| gba evasion = 1 - 30
+| gba gil = 150 - 300
+| ps rank = 3
+| ps hp = 140
+| ps mp = 10
+| ps attack = 35
+| ps defense = 25
+| ps magic defense = 3 - 50%
+| ps accuracy = 2 - 70%
+| ps evasion = 1 - 30%
+| ps gil = 100 - 200
+| nes rank = 3
+| nes hp = 140
+| nes mp = 10
+| nes attack = 35
+| nes defense = 25
+| nes magic defense = 3 - 50%
+| nes accuracy = 2 - 70%
+| nes evasion = 1 - 30%
+| nes gil = 100 - 200
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = 
+| ps ice = 
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = 
+| nes ice = 
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = 
+| psp abilities = [[Bow (weapon type)|Bow III]]
+| gba drop = [[Mythril equipment|Mythril Helm]], [[Mythril equipment|Mythril Axe]], [[Mythril equipment|Mythril Armor]], [[Mythril equipment|Mythril Bow]]
+| gba abilities = [[Bow (weapon type)|Bow III]]
+| ps drop = None
+| ps abilities = [[Bow (weapon type)|Bow 3]]
+| dsop drop = [[Final Fantasy II armor#Mythril Helm|Silver Helmet]], [[Final Fantasy II weapons#Mythril Axe|Silver Axe]], [[Final Fantasy II armor#Mythril Armor|Silver Armor]], [[Final Fantasy II weapons#Mythril Bow|Silver Bow]]
+| dsop abilities = [[Bow (weapon type)|Arrow III]]
+| nes drop = None
+| nes abilities = [[Bow (weapon type)|Bow3]]
+}}
+
+== Battle ==
+It has the Bow 3 ability, enabling it to hit back [[row]] characters for substantial damage.
+
+=== Strategy ===
+The Sergeant can be surprisingly difficult if one has failed to upgrade their characters' abilities and equipment, due to his hefty defense stat and attack power. Physical attackers will do little or no damage if still equipped with basic weapons. An [[Brawler (ability)|unarmed]] fighter with a few skill levels will easily deal heavy damage, and magic attacks will pierce his defense. One may want to consider shielding party members with [[Protect (ability)|Protect]] and [[Blink (ability)|Blink]].
+
+== Other appearances ==
+=== ''[[Final Fantasy Record Keeper]]'' ===
+
+[[File:FFRK Sergeant FFII.png|left|70px]]
+Sergeant from ''Final Fantasy II'' appears as an enemy in ''Final Fantasy Record Keeper''.
+{{clear|left}}
+
+=== ''[[Final Fantasy Brave Exvius]]'' ===
+
+[[File:FFBE Sergeant FFII Sprite.png|left]]
+{{Enemy section|Final Fantasy Brave Exvius}}
+{{clear|left}}
+
+== Gallery ==
+<gallery>
+Sergeant-map.png|In-game sprite from PSP and iOS versions.
+FFII Arrows3 PS.png|Arrows 3 (PSX).
+|</gallery>
+
+== Etymology ==
+{{Etym|Sergeant}}
+
+== Related enemies ==
+* [[Soldier (Final Fantasy II)|Soldier]]
+* [[Captain (Final Fantasy II)|Captain]]
+* [[General (Final Fantasy II)|General]]
+* [[Death Knight (Final Fantasy II)|Death Knight]]
+
+[[de:Sergeant (FFII)]]
+[[it:Sergente (Final Fantasy II)]]
+[[Category:Bosses in Final Fantasy II]]
+[[Category:Enemies in Final Fantasy II]]
+

@@ -1,0 +1,142 @@
+{{infobox enemy
+| release = FFII
+| name = Borghen
+| japanese = ボーゲン
+| romaji = Bōgen
+| lit = 
+| image = <gallery>
+Borghen from FFII Pixel Remaster battle sprite.png|PR
+Ffiiborgen psp.png|PSP/Mobile
+Borghen-ff2-gba.png|GBA
+Borghen II PS.png|PS
+Borgen-ff2-nes.png|NES
+</gallery>
+| location = [[Snow Cave (Final Fantasy II)|Snow Cave]]
+| type = Boss
+| formations = 
+| aiscript = 
+|character=Borghen
+}}
+The traitor '''Borghen''' shows up as the [[boss]] of the [[Snow Cave (Final Fantasy II)|Snow Cave]] in ''[[Final Fantasy II]]''. Fearing the actions the rebel army would take to destroy their [[Dreadnought (Final Fantasy II)|Dreadnought]], the [[Palamecia (Final Fantasy II)|Palamecian]] army dispatches Borghen to guard the [[Goddess's Bell]], but he arrives too late and meets [[Firion|Firion's]] party as they are leaving the Snow Cave with the Bell. Recognizing the rebels from [[Bafsk]], Borghen attacks.
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Buccaneer (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 046
+| psp next = Zombie Borghen
+| psp next no = 
+| gba prev = Buccaneer (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 046
+| gba next = Zombie Borghen
+| gba next no = 
+| ps prev = Buccaneer (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 046
+| ps next = Zombie Borghen
+| ps next no = 
+| ps = Borghen
+| gba = Borghen
+| psp = Borghen
+| psp location = [[Snow Cave (Final Fantasy II)|Snow Cave]]
+| nes location = [[Snow Cave (Final Fantasy II)|Snow Cave]]
+| dsop location = 
+| ps location = [[Snow Cave (Final Fantasy II)|Snow Cave]]
+| gba location = [[Snow Cave (Final Fantasy II)|Snow Cave]]
+| psp rank = 4
+| psp hp = 240
+| psp mp = 20
+| psp attack = 45
+| psp defense = 17
+| psp magic defense = 3 - 50
+| psp accuracy = 1 - 75
+| psp evasion = 1 - 40
+| psp gil = 600 - 600
+| gba rank = 4
+| gba hp = 240
+| gba mp = 20
+| gba attack = 45
+| gba defense = 17
+| gba magic defense = 3 - 50
+| gba accuracy = 1 - 75
+| gba evasion = 1 - 40
+| gba gil = 600 - 600
+| ps rank = 4
+| ps hp = 240
+| ps mp = 20
+| ps attack = 45
+| ps defense = 17
+| ps magic defense = 3 - 50
+| ps accuracy = 1 - 75
+| ps evasion = 1 - 40
+| ps gil = 400 - 400
+| nes rank = 4
+| nes hp = 240
+| nes mp = 20
+| nes attack = 45
+| nes defense = 17
+| nes magic defense = 3 - 50
+| nes accuracy = 1 - 75
+| nes evasion = 1 - 40
+| nes gil = 400 - 400
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = 
+| ps ice = 
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = 
+| nes ice = 
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = [[Final Fantasy II items#Hi-Potion|Hi-Potion]], [[Final Fantasy II weapons#Mythril Knife|Mythril Knife]]
+| psp abilities = Restore III
+| gba drop = [[Final Fantasy II items#Hi-Potion|Hi-Potion]], [[Final Fantasy II weapons#Mythril Knife|Mythril Knife]]
+| gba abilities = Restore III
+| ps drop = [[Final Fantasy II items#Hi-Potion|Hi-Potion]], [[Final Fantasy II weapons#Mythril Knife|Mythril Knife]]
+| ps abilities = Heal 3
+| dsop drop = 
+| dsop abilities = Restore III
+| nes drop = [[Final Fantasy II items#Hi-Potion|Hi-Potion]], [[Final Fantasy II weapons#Mythril Knife|Mithril Knife]]
+| nes abilities = Recover
+}}
+
+== Battle ==
+Borghen is a pushover. The only trick Borghen has up his sleeve is the Restore 3 ability, which is the equivalent of using a Hi-Potion on himself. In some cases, a single punch from [[Josef (Final Fantasy II)|Josef]] will be enough to dispatch him.
+
+Despite Borghen being vulnerable to the teleport magic, with its description stating that it will "banish enemies to another dimension", Borghen will remain in the area after battle mode ends, activating his final trap and dying up front, the same as if the player had beaten him normally.
+
+== Gallery ==
+<gallery>
+Amano Borghen II.jpg|Artwork by Yoshitaka Amano.
+</gallery>
+
+== Related enemies ==
+* [[Zombie Borghen]]
+
+[[de:Borghen (Boss)]]
+[[Category:Bosses in Final Fantasy II]]
+

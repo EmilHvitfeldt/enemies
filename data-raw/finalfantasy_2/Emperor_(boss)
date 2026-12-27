@@ -1,0 +1,154 @@
+{{Table incomplete|FFII|DSOP Location and Item Dropped}}
+{{infobox enemy
+| release = FFII
+| name = Emperor
+| japanese = こうてい
+| romaji = Kōtei
+| lit = 
+| image = <gallery>
+Emperor from FFII Pixel Remaster battle sprite.png|PR
+Emperor psp.png|PSP/Mobile
+Emperor-ff2-gba.png|GBA
+Emperor PS II.png|PS
+Emperor-ff2-nes.png|NES
+</gallery>
+| location = [[Cyclone (Final Fantasy II)|Cyclone]]
+| type = Boss
+| formations = 
+| aiscript = 
+|character=Emperor Mateus
+}}
+{{Quote|You should consider what I am about to do a great honor... I shall kill you personally!|The Emperor}}
+
+The '''Emperor''' is a boss fought twice in ''[[Final Fantasy II]]''. The first encounter takes place at the climax of the party's invasion of the Emperor's [[Cyclone (Final Fantasy II)|Cyclone]] fortress, where he is accompanied by two [[Royal Guard (Final Fantasy II)|Royal Guards]] and one [[Wood Golem]].
+
+In the NES version, the Emperor holds a scepter. He lacks this in subsequent versions until it returned in the ''Pixel Remaster'' version. This scepter may have acted as the inspiration for the [[Mateus's Malice]] weapon.
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Vampire Lady
+| psp prev no = 
+| psp bestiary = 085
+| psp next = Imperial Shadow (Final Fantasy II)
+| psp next no = 
+| gba prev = Vampire Lady
+| gba prev no = 
+| gba bestiary = 085
+| gba next = Imperial Shadow (Final Fantasy II)
+| gba next no = 
+| ps prev = Vampire Lady
+| ps prev no = 
+| ps bestiary = 085
+| ps next = Imperial Shadow (Final Fantasy II)
+| ps next no = 
+| ps = Emperor
+| gba = Emperor
+| psp = Emperor
+| psp location = [[Cyclone (Final Fantasy II)|Cyclone]]
+| nes location = [[Cyclone (Final Fantasy II)|Cyclone]]
+| dsop location = 
+| ps location = [[Cyclone (Final Fantasy II)|Cyclone]]
+| gba location = [[Cyclone (Final Fantasy II)|Cyclone]]
+| psp rank = 6
+| psp hp = 3,000
+| psp mp = 190
+| psp attack = 70
+| psp defense = 75
+| psp magic defense = 6 - 40
+| psp accuracy = 6 - 80
+| psp evasion = 1 - 65
+| psp gil = 15,000 - 15,000
+| gba rank = 6
+| gba hp = 3,000
+| gba mp = 190
+| gba attack = 70
+| gba defense = 75
+| gba magic defense = 6 - 40
+| gba accuracy = 6 - 80
+| gba evasion = 1 - 65
+| gba gil = 15,000 - 15,000
+| ps rank = 6
+| ps hp = 1,290
+| ps mp = 190
+| ps attack = 70
+| ps defense = 75
+| ps magic defense = 6 - 40
+| ps accuracy = 6 - 80
+| ps evasion = 1 - 65
+| ps gil = 10,000
+| nes rank = 6
+| nes hp = 1,290
+| nes mp = 190
+| nes attack = 70
+| nes defense = 75
+| nes magic defense = 6 - 40
+| nes accuracy = 6 - 80
+| nes evasion = 1 - 65
+| nes gil = 10,000
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = 
+| ps ice = 
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = 
+| nes ice = 
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = [[Elixir (item)|Elixir]], [[Eye Drops]], [[Phoenix Down]], [[Cottage]], [[Diamond equipment#Final Fantasy II|Diamond Armor]]<br/>[[Defender (weapon)|Defender]]
+| psp abilities = [[Barrier (ability)|Barrier VIII]], [[Blink (ability)|Blink VIII]], Elixir, [[Haste (ability)|Haste VIII]], [[Slow (ability)|Slow IX]], [[Thunder (ability)|Thunder X]]
+| gba drop = [[Elixir (item)|Elixir]], [[Eye Drops]], [[Phoenix Down]], [[Cottage]], [[Diamond equipment#Final Fantasy II|Diamond Armor]]<br/>[[Defender (weapon)|Defender]]
+| gba abilities = [[Barrier (ability)|Barrier VIII]], [[Blink (ability)|Blink VIII]], Elixir, [[Haste (ability)|Haste VIII]], [[Slow (ability)|Slow IX]], [[Thunder (ability)|Thunder X]]
+| ps drop = [[Elixir (item)|Elixir]], [[Eye Drops]], [[Phoenix Down]], [[Cottage]], [[Diamond equipment#Final Fantasy II|Diamond Armor]]<br/>[[Defender (weapon)|Defender]]
+| ps abilities = [[Barrier (ability)|Barrier 8]], [[Blink (ability)|Blink 8]], Elixir, [[Haste (ability)|Haste 8]], [[Slow (ability)|Slow 9]], [[Thunder (ability)|Bolt 10]]
+| dsop drop = 
+| dsop abilities = [[Barrier (ability)|Barrier VIII]], [[Blink (ability)|Blink VIII]], Elixir, [[Haste (ability)|Haste VIII]], [[Slow (ability)|Slow IX]], [[Thunder (ability)|Thunder X]]
+| nes drop = [[Elixir (item)|Elixir]], [[Eye Drops]], [[Phoenix Down]], [[Cottage]], [[Diamond equipment#Final Fantasy II|Diamond Armor]]<br/>[[Defender (weapon)|Defender]]
+| nes abilities = [[Barrier (ability)|Barrier8]], Blink8, Elixir, [[Haste (ability)|Haste8]], [[Slow (ability)|Slow9]], [[Thunder (ability)|Bolt10]]
+}}
+
+== Battle ==
+The battle is simple, since the Emperor is only slightly more powerful than his cohorts, whom the party has been fighting regularly. The Emperor cannot be attacked directly while his henchmen are alive. The Emperor attempts to strengthen himself, along with his guardians with [[Blink (ability)|Blink 8]] and [[Haste (ability)|Haste 6]], but the difference will be negligible. His level 10 [[Thunder (ability)|Thunder]] spell can be a nuisance, but otherwise the Emperor is not much of a threat. The Emperor can use an [[Elixir (item)|Elixir]] to restore himself to full [[HP (stat)|HP]] and [[MP (stat)|MP]], and he can use it at any point, even if he has high levels of both.
+
+===Strategy===
+The party should defeat the extra foes first, and attack the Wood Golem with [[Fire (element)|Fire]]-element abilities.
+
+One can abuse the Emperor's ability to use an Elixir by using [[Lightning (element)|Thunder]]-resistant equipment and [[Magic Defense (stat)|Magic Defense]] buffs to render the Emperor's attack useless, and use his high HP and low offensive powers to train the Magic of the party, as with 3000 HP and Elixir, he can last for a decent amount of time to [[Level grinding#Final Fantasy II|level up]] plenty of spells and [[stats]] by the time he is defeated.
+
+== Gallery ==
+<gallery>
+FF2 Emperor.jpg|Artwork by [[Yoshitaka Amano]].
+FFII Elixir1 GBA.png|Elixir1 (GBA).
+FFII Blink VIII.png|Blink VIII (PSP).
+</gallery>
+
+== Related enemies ==
+* [[Imperial Shadow (Final Fantasy II)|Imperial Shadow]]
+* [[Emperor (final boss)]]
+* [[Emperor (Soul of Rebirth)]]
+
+[[de:Imperator (Boss)]]
+[[Category:Bosses in Final Fantasy II]]
+

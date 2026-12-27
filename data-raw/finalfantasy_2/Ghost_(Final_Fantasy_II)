@@ -1,0 +1,162 @@
+{{DISPLAYTITLE:Ghost (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Ghost
+| japanese = ゴースト
+| romaji = Gōsuto
+| image = <gallery>
+Ghost from FFII Pixel Remaster sprite.png|PR
+Ghost-FF2-PSP.png|PSP/Mobile
+Ghost-ff2-gba.png|GBA
+Ghost PS II.png|PS
+Ghost-ff2-nes.png|NES
+</gallery>
+| location = [[Mysidia (Final Fantasy II)|Mysidia]] Land Bridge, [[Mysidia Cave]], [[Mysidian Tower]], Around Mysidia, 
+
+Cauldron, Northeast Quarter ([[Arcane Labyrinth]])
+| recurring appearance = Ghost
+}}
+
+'''Ghost''' is an [[undead]] enemy in ''[[Final Fantasy II]]''. It attacks with [[Mini (ability)|Mini VII]], which targets the whole party, and [[Scourge (poison ability)|Scourge XVI]] and [[Paralysis|Stun XVI]] that target a single character. Due to its low level, the Mini spell rarely works, but the Stun spell presents a viable danger. Like any undead enemy, it can be destroyed relatively simply using a few [[Fire (ability)|Fire]] spells.
+
+Ghosts are some of the most powerful undead enemies, because their physical attacks drain [[HP (stat)|HP]] and inflict a lot of damage. Even if the player's party has maxed stats, they might still struggle to win.
+
+One also appears as the boss of the [[Arcane Labyrinth]]'s Northeast Quarter if the player has learned fewer than 7 main story [[Key Terms]].
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Specter (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 030
+| psp next = Antlion (Final Fantasy II)
+| psp next no = 
+| gba prev = Specter (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 030
+| gba next = Antlion (Final Fantasy II)
+| gba next no = 
+| ps prev = Specter (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 030
+| ps next = Antlion (Final Fantasy II)
+| ps next no = 
+| nes = Ghost
+| dsop = Ghost
+| ps = Ghost
+| gba = Ghost
+| psp = Ghost
+| psp location = [[Mysidia (Final Fantasy II)|Mysidia]] Land Bridge, [[Mysidia Cave]], [[Mysidian Tower]], Around Mysidia, [[Arcane Labyrinth]]
+| nes location = [[Mysidia Cave]], [[Mysidian Tower|Mysidia Tower]]<br/>World Map: [[Mysidia (Final Fantasy II)|Mysidia]] Land Bridge, Around Mysidia
+| dsop location = 
+| ps location = [[Mysidia Cave]], [[Mysidian Tower]]<br/>World Map: [[Mysidia (Final Fantasy II)|Mysidia]] Land Bridge, Around Mysidia
+| gba location = [[Mysidia (Final Fantasy II)|Mysidia]] Land Bridge, [[Mysidia Cave]], [[Mysidian Tower]], Around Mysidia
+| psp rank = 5
+| psp hp = 540
+| psp mp = 140
+| psp attack = 35
+| psp defense = 35
+| psp magic defense = 3 - 50
+| psp accuracy = 5 - 75
+| psp evasion = 1 - 60
+| psp gil = 750 - 1,500
+| gba rank = 5
+| gba hp = 540
+| gba mp = 140
+| gba attack = 35
+| gba defense = 35
+| gba magic defense = 3 - 50
+| gba accuracy = 5 - 75
+| gba evasion = 1 - 60
+| gba gil = 750 - 1,500
+| ps rank = 5
+| ps hp = 540
+| ps mp = 140
+| ps attack = 35
+| ps defense = 35
+| ps magic defense = 3
+| ps accuracy = 5 - 75%
+| ps evasion = 1 - 60%
+| ps gil = 500 - 1,000
+| nes rank = 5 - 50%
+| nes hp = 540
+| nes mp = 140
+| nes attack = 35
+| nes defense = 35
+| nes magic defense = 3
+| nes accuracy = 5 - 75%
+| nes evasion = 1 - 60%
+| nes gil = 500 - 1,000
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = Weak
+| gba ice = Resist
+| gba lightning = 
+| gba poison = Resist
+| gba body = Resist
+| gba death = Absorb
+| gba matter = Resist
+| gba mind = Resist
+| ps fire = Weak
+| ps ice = Resist
+| ps lightning = 
+| ps poison = Resist
+| ps body = Resist
+| ps death = Absorb
+| ps matter = Resist
+| ps mind = Resist
+| nes fire = Weak
+| nes ice = Resist
+| nes lightning = 
+| nes poison = Resist
+| nes body = Resist
+| nes death = Absorb
+| nes matter = Resist
+| nes mind = Resist
+| psp drop = None
+| psp abilities = [[Scourge (poison ability)|Scourge XVI]], [[Paralysis|Stun XVI]], [[Mini (ability)|Mini VII]], [[Curse (ability)|Curse VIII]], attack [[Drain (ability)|Drains]] HP
+| gba drop = None
+| gba abilities = [[Scourge (poison ability)|Scourge XVI]], [[Paralysis|Stun XVI]], [[Mini (ability)|Mini VII]], [[Curse (ability)|Curse VIII]], attack [[Drain (ability)|Drains]] HP
+| ps drop = None
+| ps abilities = [[Scourge (poison ability)|Scourge 16]], [[Paralysis|Stun 16]], [[Mini (ability)|Mini 7]], [[Curse (ability)|Curse 8]], attack [[Drain (ability)|Drains]] HP
+| dsop drop = 
+| dsop abilities = Curse VIII, Mini VII, Scourge XVI, Stun XVI
+| nes drop = None
+| nes abilities = [[Scourge (poison ability)|Aero16]], [[Paralysis|Stun16]], [[Mini (ability)|Mini7]], [[Curse (ability)|Curse8]], attack [[Drain (ability)|Drains]] HP
+}}
+
+==Other appearances==
+===''[[Pictlogica Final Fantasy]]''===
+[[File:PFF Ghost FFII.png|right]]
+{{Enemy section|Pictlogica Final Fantasy}}
+{{clear}}
+
+===''[[Final Fantasy Brave Exvius]]''===
+[[File:Ghost FFII from FFBE enemy sprite.png|thumb|150x150px]]
+{{Enemy section|Final Fantasy Brave Exvius}}
+{{clear}}
+
+== Gallery ==
+<gallery>
+Amano Ghost FFII.jpg|Artwork by Yoshitaka Amano.
+Amano Ghost FFII (color).jpg|Alternate artwork by Yoshitaka Amano.
+</gallery>
+
+== Etymology ==
+{{Etym|Ghost}}
+
+== Related enemies ==
+* [[Shadow (Final Fantasy II)|Shadow]]
+* [[Wraith (Final Fantasy II)|Wraith]]
+* [[Specter (Final Fantasy II)|Specter]]
+* [[Bloodbones (Final Fantasy II)|Bloodbones]]
+
+[[de:Geist (FFII)]]
+[[it:Fantasma (Final Fantasy II)]]
+[[Category:Enemies in Final Fantasy II]]
+

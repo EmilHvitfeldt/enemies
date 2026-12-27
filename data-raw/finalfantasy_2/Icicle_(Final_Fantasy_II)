@@ -1,0 +1,178 @@
+{{DISPLAYTITLE:Icicle (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Icicle
+| japanese = アイシクル
+| romaji = Aishikuru
+| lit = 
+| image = <gallery>
+Icicle from FFII Pixel Remaster sprite.png|PR
+Icicle FFII psp.png|PSP/Mobile
+Icicle-ff2-gba.png|GBA
+Icicle PS II.png|PS
+Icicle-ff2-nes.png|NES
+</gallery>
+| location =Goddess' Bell (Arcane Labyrinth) 
+| type = 
+| formations = 
+| aiscript = 
+}}
+'''Icicles''' are enemies encountered in the snowy regions of ''[[Final Fantasy II]]''. Like most enemies of the [[Ice (element)|Ice]] element, it is very weak to [[Fire (element)|Fire]] spells, but will absorb spells of its own element. It has pretty standard stats, and will only attack physically.
+
+==Stats==
+{{infobox enemy stats FFII
+| pr prev = Sasquatch (Final Fantasy II)
+| pr prev no = 006
+| pr bestiary = 007
+| pr next = Stalactite (Final Fantasy II)
+| pr next no = 008
+| psp prev = Sasquatch (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 007
+| psp next = Stalactite (Final Fantasy II)
+| psp next no = 
+| gba prev = Sasquatch (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 007
+| gba next = Stalactite (Final Fantasy II)
+| gba next no = 
+| ps prev = Sasquatch (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 007
+| ps next = Stalactite (Final Fantasy II)
+| ps next no = 
+| nes = Icicle
+| dsop = Icicle
+| ps = Icicle
+| gba = Icicle
+| psp = Icicle
+| psp location = 
+| nes location = Snow Plains<br>World Map: [[Snow Cave (Final Fantasy II)|Snow Cave]]
+| dsop location = 
+| ps location = Snow Plains<br>World Map: [[Snow Cave (Final Fantasy II)|Snow Cave]]
+| gba location = Snow Plains<br>World Map: [[Snow Cave (Final Fantasy II)|Snow Cave]]
+| psp rank = 2
+| psp hp = 60
+| psp mp = 0
+| psp attack = 17
+| psp defense = 17
+| psp magic defense = 2 - 40
+| psp accuracy = 1 - 60
+| psp evasion = 0 - 0
+| psp gil = 18 - 150
+| gba rank = 2
+| gba hp = 60
+| gba mp = 0
+| gba attack = 17
+| gba defense = 17
+| gba magic defense = 2 - 40
+| gba accuracy = 1 - 60
+| gba evasion = 0 - 0
+| gba gil = 18 - 150
+| ps rank = 2
+| ps hp = 60
+| ps mp = 0
+| ps attack = 17
+| ps defense = 17
+| ps magic defense = 2 - 40%
+| ps accuracy = 1 - 60%
+| ps evasion = 0 - 0%
+| ps gil = 12 - 100
+| nes rank = 2
+| nes hp = 60
+| nes mp = 0
+| nes attack = 17
+| nes defense = 17
+| nes magic defense = 2 - 40%
+| nes accuracy = 1 - 60%
+| nes evasion = 0 - 0%
+| nes gil = 12 - 100
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = Weak
+| gba ice = Absorb
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = Resist
+| ps fire = Weak
+| ps ice = Absorb
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = Weak
+| nes ice = Absorb
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = Resist
+| psp drop = 
+| psp abilities = None
+| gba drop = None
+| gba abilities = None
+| ps drop = None
+| ps abilities = None
+| dsop drop = 
+| dsop abilities = 
+| nes drop = None
+| nes abilities = None
+| pr = Icicle
+| pr type = None
+| pr location = 
+| pr rank = 2
+| pr hp = 60
+| pr mp = 0
+| pr attack = 17
+| pr defense = 17
+| pr magic defense = 2 - 40%
+| pr accuracy = 1 - 60%
+| pr evasion = 0 - 0%
+| pr gil = 18 - 150
+| pr fire = Weak
+| pr ice = Absorb
+| pr lightning = 
+| pr poison = 
+| pr psychic = 
+| pr instant death = 
+| pr changeable = 
+| pr spectral = Resist
+| pr drop = 
+| pr abilities = 
+}}
+
+== Other appearances ==
+=== ''[[Final Fantasy Record Keeper]]'' ===
+[[File:FFRK Icicle FFII.png|thumb|150x150px]]
+Icicle from ''Final Fantasy II'' appears as an enemy in ''Final Fantasy Record Keeper''.{{clear}}
+
+=== ''[[Final Fantasy Brave Exvius]]'' ===
+[[File:Icicle FFII from FFBE enemy sprite.png|thumb|150x150px]]
+{{enemy section|Final Fantasy Brave Exvius}}{{clear}}
+
+== Gallery ==
+<gallery>
+Amano Icicle FFII.jpg|Artwork by Yoshitaka Amano.
+Amano Icicle FFII (color).jpg|Colored artwork.
+</gallery>
+
+== Related enemies ==
+* [[Stalactite (Final Fantasy II)|Stalactite]]
+* [[Stalagmite (Final Fantasy II)|Stalagmite]]
+
+[[de:Eiszapfen]]
+[[es:Iciclo (Final Fantasy II)]]
+[[Category:Enemies in Final Fantasy II]]
+

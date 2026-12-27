@@ -1,0 +1,165 @@
+{{DISPLAYTITLE:Magician (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Magician
+| japanese = マジシャン
+| romaji = Majishan
+| lit = 
+| image = <gallery>
+Magician from FFII Pixel Remaster sprite.png|PR
+Magician-ff2-psp.png|PSP/Mobile
+Magician-ff2-gba.png|GBA
+Warlock from FFII PS sprite.png|PS
+Magician-ff2-nes.png|NES
+</gallery>
+| location = [[Dreadnought (Final Fantasy II)|Dreadnought]], [[Coliseum (Final Fantasy II)|Coliseum]], [[Fynn Castle]], World Map: [[Dreadnought (Final Fantasy II)|Dreadnought]]
+Tracking, Mirror, [[Arcane Labyrinth/Life and Nature#Wizard|Wizard]], Darkness, Ultima Tome (Arcane Labyrinth)
+| type = 
+| formations = 
+| aiscript = 
+|recurring appearance=Magician (enemy)
+}}
+The '''Magician''', also known as the '''Warlock''', is an enemy from ''[[Final Fantasy II]]''. A low key, magical enemy, its arsenal of spells is large and includes:
+* [[Blind (ability)|Blind IV]]
+* [[Thunder (ability)|Thunder V]]
+* [[Scourge (poison ability)|Scourge V]]
+* [[Fire (ability)|Fire V]]
+* [[Blizzard (ability)|Blizzard V]]
+* [[Berserk (ability)|Berserk III]]
+* [[Sleep (ability)|Sleep IV]]
+When defeated, a Magician may give up a variety of Tomes, most of which contain spells that the Magician itself knew.
+
+The Magician appears as a chest guardian on the second floor of the [[Dreadnought (Final Fantasy II)|Dreadnought]], protecting a Sleep Blade, and on the fourth floor of the same dungeon, protecting an Ice Shield.
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = General (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 107
+| psp next = Sorcerer (Final Fantasy II)
+| psp next no = 
+| gba prev = General (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 107
+| gba next = Sorcerer (Final Fantasy II)
+| gba next no = 
+| ps prev = General (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 107
+| ps next = Sorcerer (Final Fantasy II)
+| ps next no = 
+| ps = Warlock
+| gba = Magician
+| psp = Magician
+| psp location = [[Dreadnought (Final Fantasy II)|Dreadnought]], [[Coliseum (Final Fantasy II)|Coliseum]], [[Fynn Castle]], World Map: [[Dreadnought (Final Fantasy II)|Dreadnought]], ,  [[Arcane Labyrinth/Life and Nature#Wizard|Wizard Floor]]
+| nes location = [[Dreadnought (Final Fantasy II)|Warship]], [[Coliseum (Final Fantasy II)|Coliseum]], [[Fynn Castle|Phin Castle]], World Map: [[Dreadnought (Final Fantasy II)|Warship]]
+| dsop location = 
+| ps location = [[Dreadnought (Final Fantasy II)|Dreadnought]], [[Coliseum (Final Fantasy II)|Coliseum]], [[Fynn Castle]], World Map: [[Semit Mountain Area]], [[Dreadnought (Final Fantasy II)|Dreadnought]]
+| gba location = [[Dreadnought (Final Fantasy II)|Dreadnought]], [[Coliseum (Final Fantasy II)|Coliseum]], [[Fynn Castle]], World Map: [[Dreadnought (Final Fantasy II)|Dreadnought]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 3
+| gba hp = 80
+| gba mp = 30
+| gba attack = 17
+| gba defense = 9
+| gba magic defense = 3 - 60
+| gba accuracy = 1 - 65
+| gba evasion = 1 - 40
+| gba gil = 75 - 75
+| ps rank = 3
+| ps hp = 80
+| ps mp = 30
+| ps attack = 17
+| ps defense = 9
+| ps magic defense = 3 - 60%
+| ps accuracy = 1 - 65%
+| ps evasion = 1 - 40%
+| ps gil = 50 - 50
+| nes rank = 3
+| nes hp = 80
+| nes mp = 30
+| nes attack = 17
+| nes defense = 9
+| nes magic defense = 3 - 60%
+| nes accuracy = 1 - 65%
+| nes evasion = 1 - 40%
+| nes gil = 50 - 50
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = 
+| ps ice = 
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = 
+| nes ice = 
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = 
+| psp abilities = [[Blind (ability)|Blind IV]], [[Thunder (ability)|Thunder V]], [[Scourge (poison ability)|Scourge V]]. [[Fire (ability)|Fire V]], [[Blizzard (ability)|Blizzard V]], [[Berserk (ability)|Berserk III]], [[Sleep (ability)|Sleep IV]]
+| gba drop = [[Berserk (ability)|Berserk Tome]], [[Scourge (poison ability)|Scourge Tome]], [[Thunder (ability)|Thunder Tome]], [[Fire (ability)|Fire Tome]], [[Paralysis|Stun Tome]], [[Mage's Staff]]
+| gba abilities = [[Blind (ability)|Blind IV]], [[Thunder (ability)|Thunder V]], [[Scourge (poison ability)|Scourge V]]. [[Fire (ability)|Fire V]], [[Blizzard (ability)|Blizzard V]], [[Berserk (ability)|Berserk III]], [[Sleep (ability)|Sleep IV]]
+| ps drop = [[Berserk (ability)|Berserk Scroll]], [[Scourge (poison ability)|Poison Scroll]], [[Thunder (ability)|Bolt Scroll]], [[Fire (ability)|Fire Scroll]], [[Ice (ability)|Ice Scroll]], [[Paralysis|Stun Scroll]], [[Mage's Staff]]
+| ps abilities = [[Blind (ability)|Blind 4]], [[Thunder (ability)|Bolt 5]], [[Scourge (poison ability)|Poison 5]]. [[Fire (ability)|Fire 5]], [[Blizzard (ability)|Ice 5]], [[Berserk (ability)|Berserk 3]], [[Sleep (ability)|Sleep 4]]
+| dsop drop = 
+| dsop abilities = [[Berserk (ability)|Berserk III]], [[Blind (ability)|Blind IV]], [[Blizzard (ability)|Blizzard V]], [[Fire (ability)|Fire V]], [[Scourge (poison ability)|Scourge V]], [[Sleep (ability)|Sleep IV]], [[Thunder (ability)|Thunder V]]
+| nes drop = [[Berserk (ability)|Berserk Book]], [[Scourge (poison ability)|Aero Book]], [[Thunder (ability)|Bolt Book]], [[Fire (ability)|Fire Book]], [[Paralysis|Stun Book]], [[Mage's Staff|Magic Cane]]
+| nes abilities = [[Blind (ability)|Blind4]], [[Thunder (ability)|Bolt5]], [[Scourge (poison ability)|Aero5]]. [[Fire (ability)|Fire5]], [[Blizzard (ability)|Ice5]], [[Berserk (ability)|Berserk3]], [[Sleep (ability)|Sleep4]]
+}}
+
+==Other appearances==
+===''[[Pictlogica Final Fantasy]]''===
+
+{{Enemy section|Pictlogica Final Fantasy}}
+
+=== ''[[Final Fantasy Record Keeper]]'' ===
+
+[[File:FFRK Magician FFII.png|left]]
+{{Enemy section|Final Fantasy Record Keeper}}
+{{clear|left}}
+
+=== ''[[Final Fantasy Brave Exvius]]'' ===
+[[File:Magician FFII from FFBE enemy sprite.png|thumb|150x150px]]
+{{Enemy section|Final Fantasy Brave Exvius}}
+{{clear}}
+
+==Etymology==
+{{Etym|Warlock}}
+
+== Related enemies ==
+* [[Sorcerer (Final Fantasy II)|Sorcerer]]
+* [[Wizard (Final Fantasy II)|Wizard]]
+* [[Dark Magician (Final Fantasy II)|Dark Magician]]
+
+[[de:Magier (FFII)]]
+[[Category:Enemies in Final Fantasy II]]
+

@@ -1,0 +1,147 @@
+{{infobox enemy
+| release = FFII
+| name = Beast Demon
+| japanese = ビーストデーモン
+| romaji = Bīsutodēmon
+| lit = 
+| image = <gallery>
+Beast Demon from FFII Pixel Remaster sprite.png|PR
+Beast Demon FFII PSP.png|PSP/Mobile
+BeastDemon-ff2-gba.png|GBA
+Blood Fiend II PS.png|PS
+BeastDemon-ff2-nes.png|NES
+</gallery>
+| location = [[Pandaemonium (Final Fantasy II)|Pandaemonium]], 
+Arcane Labyrinth ([[Arcane Labyrinth/No Category#Hope|"Hope" floor]])
+| type = 
+| formations = 
+| aiscript = 
+}}
+The '''Beast Demon''', also known the '''Blood Fiend''', is an enemy fought in the last dungeon of ''[[Final Fantasy II]]'', usually accompanied by [[Devil's Bloom (Final Fantasy II)|Devil's Bloom]]s. Its standard attack is not very powerful, so it relies on [[Stop (ability)|Stop VIII]] and [[Fog (ability)|Fog VI]] spells to riddle the party with status effects. Most of its spells, however, are too weak to really affect the party. Defeat it with the party's best physical attacks.
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Gottos
+| psp prev no = 
+| psp bestiary = 034
+| psp next = Chimera (Final Fantasy II)
+| psp next no = 
+| gba prev = Gottos
+| gba prev no = 
+| gba bestiary = 034
+| gba next = Chimera (Final Fantasy II)
+| gba next no = 
+| ps prev = Gottos
+| ps prev no = 
+| ps bestiary = 034
+| ps next = Chimera (Final Fantasy II)
+| ps next no = 
+| ps = Blood Fiend
+| gba = Beast Demon
+| psp = Beast Demon
+| psp location = [[Pandaemonium (Final Fantasy II)|Pandaemonium]], [[Arcane Labyrinth/No Category#Hope|Hope]]
+| nes location = [[Pandaemonium (Final Fantasy II)|Pandemonium]]
+| dsop location = 
+| ps location = [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| gba location = [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| psp rank = 7
+| psp hp = 1,000
+| psp mp = 140
+| psp attack = 70
+| psp defense = 60
+| psp magic defense = 6 - 60
+| psp accuracy = 6 - 80
+| psp evasion = 1 - 75
+| psp gil = 3,000 - 3,000
+| gba rank = 7
+| gba hp = 1,000
+| gba mp = 140
+| gba attack = 70
+| gba defense = 60
+| gba magic defense = 6 - 60
+| gba accuracy = 6 - 80
+| gba evasion = 1 - 75
+| gba gil = 3,000 - 3,000
+| ps rank = 7
+| ps hp = 1,000
+| ps mp = 140
+| ps attack = 70
+| ps defense = 60
+| ps magic defense = 6 - 60%
+| ps accuracy = 6 - 80%
+| ps evasion = 1 - 75%
+| ps gil = 2,000 - 2,000
+| nes rank = 7
+| nes hp = 1,000
+| nes mp = 140
+| nes attack = 70
+| nes defense = 60
+| nes magic defense = 6 - 60%
+| nes accuracy = 6 - 80%
+| nes evasion = 1 - 75%
+| nes gil = 2,000 - 2,000
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = Resist
+| gba ice = Resist
+| gba lightning = Resist
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = Resist
+| ps ice = Resist
+| ps lightning = Resist
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = Resist
+| nes ice = Resist
+| nes lightning = Resist
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = None
+| psp abilities = [[Fog (ability)|Fog VI]], [[Dispel|Dispel VIII]], [[Thunder (ability)|Thunder X]], [[Stop (ability)|Stop VIII]]
+| gba drop = None
+| gba abilities = [[Fog (ability)|Fog VI]], [[Dispel|Dispel VIII]], [[Thunder (ability)|Thunder X]], [[Stop (ability)|Stop VIII]]
+| ps drop = None
+| ps abilities = [[Fog (ability)|Fog 6]], [[Dispel|Dispel 8]], [[Thunder (ability)|Bolt 10]], [[Stop (ability)|Stop 8]]
+| dsop drop = 
+| dsop abilities = [[Dispel|Dispel VIII]], [[Fog (ability)|Fog VI]], Restore III, [[Stop (ability)|Stop VIII]], [[Thunder (ability)|Bolt X]]
+| nes drop = None
+| nes abilities = [[Fog (ability)|Fog 6]], [[Dispel|Dispel 8]], [[Thunder (ability)|Bolt 10]], [[Stop (ability)|Stop 8]]
+}}
+
+== Other appearances ==
+=== ''[[Pictlogica Final Fantasy]]'' ===
+
+{{Enemy section|Pictlogica Final Fantasy}}
+
+== Gallery ==
+<gallery>
+Beastdemon-map.png|Field sprite
+</gallery>
+
+== Etymology ==
+{{Etym|Demon}}
+
+== Related enemies ==
+* [[Gottos]] (Boss)
+* [[Beast Devil]]
+
+[[de:Barbar]]
+[[it:Emodemone]]
+[[Category:Enemies in Final Fantasy II]]
+

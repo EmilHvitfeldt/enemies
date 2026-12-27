@@ -1,0 +1,154 @@
+{{DISPLAYTITLE:Imperial Shadow (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Imperial Shadow
+| japanese = こうていののろい
+| romaji = Koutei no Noroi
+| lit = 
+| image = <gallery>
+Imperial Shadow from FFII Pixel Remaster sprite.png|PR
+Imperial Shadow FFII PSP.png|PSP/Mobile
+ImperialShadow-ff2-gba.png|GBA
+Fallen Emperor II PS.png|PS
+EmperorsCurse-ff2-nes.png|NES
+</gallery>
+| location = World Map: Great Desert and [[Altair (Final Fantasy II)|Altair]] after obtaining [[Ultima (ability)|Ultima]], [[Palamecia (Final Fantasy II)|Palamecia]]
+| type = 
+| formations = 
+| aiscript = 
+}}
+The '''Imperial Shadow''', also known as the '''Fallen Emperor''', is an enemy from ''[[Final Fantasy II]]''. It is an [[undead]] specter of the [[Emperor Mateus|Emperor]], and a quite powerful enemy. However, it is not the real Emperor who came back to life, but merely a shadow. It has a nearly boss-level [[HP (stat)|HP]], high Attack power, and the [[Curse (ability)|Curse 8]] move, which can hinder the player's Attack power greatly. In [[Palamecia (Final Fantasy II)|Palamecia]], an Imperial Shadow guards the [[Treasure chest (object)|treasure chest]] containing the [[Thunder Spear (Final Fantasy II)|Thunder Spear]] in the lower left area of the third floor.
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Emperor (boss)
+| psp prev no = 
+| psp bestiary = 086
+| psp next = Killer Mantis (Final Fantasy II)
+| psp next no = 
+| gba prev = Emperor (boss)
+| gba prev no = 
+| gba bestiary = 086
+| gba next = Killer Mantis (Final Fantasy II)
+| gba next no = 
+| ps prev = Emperor (boss)
+| ps prev no = 
+| ps bestiary = 086
+| ps next = Killer Mantis (Final Fantasy II)
+| ps next no = 
+| ps = Fallen Emperor
+| gba = Imperial Shadow
+| psp = Imperial Shadow
+| psp location = World Map: Great Desert and [[Altair (Final Fantasy II)|Altair]] after obtaining [[Ultima (ability)|Ultima]], [[Palamecia (Final Fantasy II)|Palamecia]]
+| nes location = World Map: Great Desert after obtaining [[Ultima (ability)|Ultima]], [[Palamecia (Final Fantasy II)|Paramekia]]
+| dsop location = 
+| ps location = World Map: Great Desert and [[Altair (Final Fantasy II)|Altair]] after obtaining [[Ultima (ability)|Ultima]], [[Palamecia (Final Fantasy II)|Palamecia]]
+| gba location = World Map: Great Desert and [[Altair (Final Fantasy II)|Altair]] after obtaining [[Ultima (ability)|Ultima]], [[Palamecia (Final Fantasy II)|Palamecia]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 7
+| gba hp = 3,000
+| gba mp = 240
+| gba attack = 120
+| gba defense = 120
+| gba magic defense = 8 - 30
+| gba accuracy = 8 - 100
+| gba evasion = 1 - 80
+| gba gil = None
+| ps rank = 7
+| ps hp = 3,000
+| ps mp = 240
+| ps attack = 120
+| ps defense = 120
+| ps magic defense = 8 - 30%
+| ps accuracy = 8 - 100%
+| ps evasion = 1 - 80%
+| ps gil = None
+| nes rank = 7
+| nes hp = 3,000
+| nes mp = 240
+| nes attack = 120
+| nes defense = 120
+| nes magic defense = 8 - 30%
+| nes accuracy = 8 - 100%
+| nes evasion = 1 - 80%
+| nes gil = None
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = Resist
+| gba lightning = 
+| gba poison = Resist
+| gba body = Resist
+| gba death = Absorb
+| gba matter = Resist
+| gba mind = Resist
+| ps fire = 
+| ps ice = Resist
+| ps lightning = 
+| ps poison = Resist
+| ps body = Resist
+| ps death = Absorb
+| ps matter = Resist
+| ps mind = Resist
+| nes fire = 
+| nes ice = Resist
+| nes lightning = 
+| nes poison = Resist
+| nes body = Resist
+| nes death = Absorb
+| nes matter = Resist
+| nes mind = Resist
+| psp drop = 
+| psp abilities = [[Blink (ability)|Blink VIII]], [[Wall (ability)|Wall VIII]], [[Slow (ability)|Slow IX]], [[Thunder (ability)|Thunder VIII]], [[Haste (ability)|Haste VII]], [[Curse (ability)|Curse VIII]], [[Death (ability)|Death VIII]], [[Elixir (item)|Elixir]]
+| gba drop = None
+| gba abilities = [[Blink (ability)|Blink VIII]], [[Wall (ability)|Wall VIII]], [[Slow (ability)|Slow IX]], [[Thunder (ability)|Thunder VIII]], [[Haste (ability)|Haste VII]], [[Curse (ability)|Curse VIII]], [[Death (ability)|Death VIII]], [[Elixir (item)|Elixir]]
+| ps drop = None
+| ps abilities = [[Blink (ability)|Blink 8]], [[Wall (ability)|Barrier 8]], [[Slow (ability)|Slow 9]], [[Thunder (ability)|Bolt 8]], [[Haste (ability)|Haste 7]], [[Curse (ability)|Curse 8]], [[Death (ability)|Death 8]] [[Elixir (item)|Elixer]]
+| dsop drop = 
+| dsop abilities = Curse VIII, Death VIII
+| nes drop = None
+| nes abilities = [[Blink (ability)|Blink8]], [[Wall (ability)|Barrier8]], [[Slow (ability)|Slow9]], [[Thunder (ability)|Bolt8]], [[Haste (ability)|Haste7]], [[Curse (ability)|Curse8]], [[Death (ability)|Death8]], [[Elixir (item)|Elixir]]
+}}
+
+==Other appearances==
+===''[[Pictlogica Final Fantasy]]''===
+[[File:PFF Imperial Shadow.png|right]]
+{{Enemy section|Pictlogica Final Fantasy}}
+{{clear}}
+
+===''[[Final Fantasy Brave Exvius]]''===
+[[File:Imperial Shadow FFII from FFBE enemy sprite.png|thumb|150x150px]]
+{{Enemy section|Final Fantasy Brave Exvius}}
+{{clear}}
+
+== Etymology ==
+Imperial is that which relates to an Empire, an Emperor, or imperialism as a whole.
+
+{{etym|Emperor}}
+
+{{etym|Empire}}
+
+{{etym|Shadow}}
+
+{{etym|Shade}}
+
+== Related enemies ==
+* [[Emperor (boss)|Emperor]]
+
+[[de:Imperator-Fluch]]
+[[Category:Enemies in Final Fantasy II]]
+

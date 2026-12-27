@@ -1,0 +1,143 @@
+{{DISPLAYTITLE:Goblin Prince (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Goblin Prince
+| japanese = ゴブリンプリンス
+| romaji = Goburinpurinsu
+| lit = 
+| image = <gallery>
+Goblin Prince from FFII Pixel Remaster sprite.png|PR
+Goblin Prince FFII PSP.png|PSP/Mobile
+GoblinPrince-ff2-gba.png|GBA
+Goblin Prince II PS.png|PS
+GoblinPrince-ff2-nes.png|NES
+</gallery>
+| location = [[Kashuan|Kashuan Keep]] (near entrance), World Map
+
+Candelabra, Sunfire (Arcane Labyrinth)
+| type = 
+| formations = 
+| aiscript = 
+|recurring appearance=Goblin Prince
+}}
+The '''Goblin Prince''' is an enemy from ''[[Final Fantasy II]]''. It is a stronger palette swap of the [[Goblin (Final Fantasy)|Goblin]]. They are generally weak like Goblins, but drop better items upon death.
+
+The Goblin Prince is a rare enemy, fought in a rare encounter on the first floor of [[Kashuan Keep]], and even more rarely on various bridges in the overworld before the [[Cyclone (Final Fantasy II)|Cyclone]].
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Goblin Guard (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 098
+| psp next = Balloon (Final Fantasy II)
+| psp next no = 
+| gba prev = Goblin Guard (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 098
+| gba next = Balloon (Final Fantasy II)
+| gba next no = 
+| ps prev = Goblin Guard (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 098
+| ps next = Balloon (Final Fantasy II)
+| ps next no = 
+| ps = Goblin Prince
+| gba = Goblin Prince
+| psp = Goblin Prince
+| psp location = [[Kashuan|Kashuan Keep]] (near entrance), World Map
+| nes location = [[Kashuan|Kashuon Castle]], World Map
+| dsop location = [[Kashuan|Casheon]], World Map
+| ps location = [[Kashuan|Kas'ion Castle]], World Map
+| gba location = [[Kashuan|Kashuan Keep]], World Map
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 1
+| gba hp = 30
+| gba mp = 10
+| gba attack = 9
+| gba defense = 4
+| gba magic defense = 2 - 40
+| gba accuracy = 1 - 60
+| gba evasion = 1 - 10
+| gba gil = 18 - 75
+| ps rank = 1
+| ps hp = 30
+| ps mp = 10
+| ps attack = 9
+| ps defense = 4
+| ps magic defense = 2 - 40%
+| ps accuracy = 1 - 60%
+| ps evasion = 1 - 10%
+| ps gil = 12 - 50
+| nes rank = 1
+| nes hp = 30
+| nes mp = 10
+| nes attack = 9
+| nes defense = 4
+| nes magic defense = 2 - 40%
+| nes accuracy = 1 - 60%
+| nes evasion = 1 - 10%
+| nes gil = 12 - 50
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = 
+| ps ice = 
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = 
+| nes ice = 
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = 
+| psp abilities = [[Sleep (ability)|Sleep IV]], Bow III
+| gba drop = [[Potion (item)|Potion]], [[Longbow]], [[Bronze equipment|Bronze Shield]], [[Longsword]]
+| gba abilities = [[Sleep (ability)|Sleep IV]], Bow III
+| ps drop = [[Potion (item)|Potion]], Long Bow, [[Bronze equipment|Bronze Shield]], [[Longsword|Long Sword]]
+| ps abilities = [[Sleep (ability)|Sleep 4]], Arrow 3
+| dsop drop = [[Potion (item)|Cure]], Long Bow, [[Bronze equipment|Buckler]], [[Longsword|Long Sword]]
+| dsop abilities = [[Sleep (ability)|Sleep 4]], Arrow 3
+| nes drop = [[Potion (item)|Potion]], Long Bow, [[Bronze equipment|Bronze Shield]], [[Longsword|Long Sword]]
+| nes abilities = [[Sleep (ability)|Slep 4]], Bow 3
+}}
+
+== Etymology ==
+{{Etym|Goblin}}
+
+== Related enemies ==
+* [[Goblin (Final Fantasy II)|Goblin]]
+* [[Goblin Guard (Final Fantasy II)|Goblin Guard]]
+* [[Li'l Murderer (Final Fantasy II)|Li'l Murderer]]
+
+[[de:Goblin-Prinz (FFII)]]
+[[it:Principe goblin (Final Fantasy II)]]
+[[Category:Enemies in Final Fantasy II]]
+

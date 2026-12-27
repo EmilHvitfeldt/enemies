@@ -1,0 +1,170 @@
+{{DISPLAYTITLE:Phorusracos (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Phorusracos
+| japanese = ビッグバード
+| romaji = Biggu Bādo
+| lit = Big Bird
+| image = <gallery>
+Phorusracos from FFII Pixel Remaster sprite.png|PR
+Phorusracos FFII psp.png|PSP/Mobile
+Phorusracos-ff2-gba.png|GBA
+Phorusracos PS II.png|PS
+BigBird-ff2-nes.png|NES
+</gallery>
+| location =[[Dreadnought]] Northwest of [[Fynn]] area (Before Ultima);  [[Arcane Labyrinth]] (Airship, Tracking) 
+| type = 
+| formations = 
+| aiscript = 
+}}
+The '''Phorusracos''' is an enemy from ''[[Final Fantasy II]]''. It appears as a random encounter around the area where the [[Palamecia (Final Fantasy II)|Palamecian]] army keeps its [[Dreadnought (Final Fantasy II)|Dreadnought]] after launching it from [[Bafsk]]; and northwest of [[Fynn]]. It can be eliminated easily with physical attacks and offensive spells.
+
+The enemy only appears on the [[world map]], and once the [[Cyclone (Final Fantasy II)|Cyclone]] appears and the formations change, the Phorusracos can no longer be fought, making it a [[Permanently missable content|missable enemy]] for the [[Bestiary (Final Fantasy II)|Bestiary]] unless the player transverses through the [[Arcane Labyrinth]], which is available only in the ''20th Anniversary Edition,'' iOS, and Android versions.
+
+==Stats==
+{{infobox enemy stats FFII
+| pr prev = Sprinter (Final Fantasy II)
+| pr prev no = 010
+| pr bestiary = 011
+| pr next = Adamantoise (Final Fantasy II)
+| pr next no = 012
+| psp prev = Sprinter (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 011
+| psp next = Adamantoise (Final Fantasy II)
+| psp next no = 
+| gba prev = Sprinter (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 011
+| gba next = Adamantoise (Final Fantasy II)
+| gba next no = 
+| ps prev = Sprinter (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 011
+| ps next = Adamantoise (Final Fantasy II)
+| ps next no = 
+| ps = Phorusracos
+| gba = Phorusracos
+| psp = Phorusracos
+| psp location = 
+| nes location = World Map: [[Dreadnought (Final Fantasy II)|Dreadnought]], [[Mysidia (Final Fantasy II)|Mysidia]]
+| dsop location = 
+| ps location = World Map: [[Dreadnought (Final Fantasy II)|Dreadnought]], [[Mysidia (Final Fantasy II)|Mysidia]]
+| gba location = [[Dreadnought (Final Fantasy II)|Dreadnought]] Area, [[Mysidia (Final Fantasy II)|Mysidia]] Land Bridge
+| psp rank = 3
+| psp hp = 140
+| psp mp = 0
+| psp attack = 35
+| psp defense = 25
+| psp magic defense = 2 - 50
+| psp accuracy = 2 - 65
+| psp evasion = 1 - 30
+| psp gil = 37 - 300
+| gba rank = 3
+| gba hp = 140
+| gba mp = 0
+| gba attack = 35
+| gba defense = 25
+| gba magic defense = 2 - 50
+| gba accuracy = 2 - 65
+| gba evasion = 1 - 30
+| gba gil = 37 - 300
+| ps rank = 3
+| ps hp = 140
+| ps mp = 0
+| ps attack = 35
+| ps defense = 25
+| ps magic defense = 2 - 50%
+| ps accuracy = 2 - 65%
+| ps evasion = 1 - 30%
+| ps gil = 25 - 200
+| nes rank = 3
+| nes hp = 140
+| nes mp = 0
+| nes attack = 35
+| nes defense = 25
+| nes magic defense = 2 - 50%
+| nes accuracy = 2 - 65%
+| nes evasion = 1 - 30%
+| nes gil = 25 - 200
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = 
+| ps ice = 
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = 
+| nes ice = 
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = 
+| psp abilities = None
+| gba drop = None
+| gba abilities = None
+| ps drop = None
+| ps abilities = None
+| dsop drop = 
+| dsop abilities = 
+| nes drop = None
+| nes abilities = None
+| pr = Phorusracos
+| pr type = None
+| pr location = 
+| pr rank = 3
+| pr hp = 140
+| pr mp = 0
+| pr attack = 35
+| pr defense = 25
+| pr magic defense = 2 - 50%
+| pr accuracy = 2 - 65%
+| pr evasion = 1 - 30%
+| pr gil = 37 - 300
+| pr fire = 
+| pr ice = 
+| pr lightning = 
+| pr poison = 
+| pr psychic = 
+| pr instant death = 
+| pr changeable = 
+| pr spectral = 
+| pr drop = 
+| pr abilities = 
+}}
+
+==Other appearances==
+===''[[Pictlogica Final Fantasy]]''===
+
+{{Enemy section|Pictlogica Final Fantasy}}
+
+== Etymology ==
+{{etym|Phorusrhacos}}
+
+== Related enemies ==
+* [[Sprinter (Final Fantasy II)|Sprinter]]
+
+[[de:Aves]]
+[[es:Phorusraco (Final Fantasy II)]]
+[[Category:Enemies in Final Fantasy II]]
+

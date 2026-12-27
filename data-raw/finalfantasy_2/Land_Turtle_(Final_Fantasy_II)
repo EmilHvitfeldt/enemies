@@ -1,0 +1,167 @@
+{{DISPLAYTITLE:Land Turtle (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Land Turtle
+| japanese = ランドタートル
+| romaji = Randotātoru
+| lit = 
+| image = <gallery>
+Land Turtle from FFII Pixel Remaster sprite.png|PR
+LandTurtle FFII psp.png|PSP/Mobile
+LandTurtle-ff2-gba.png|GBA
+Spiketoise PS II.png|PS
+Land Turtle FFII NES.png|NES
+</gallery>
+| location =[[Semitt Falls]], World Map (Deist Island, Northwest of Fynn, Deadnought Area), Kashuan Keep
+
+Mythril, Wind, Dragoons (Arcane Labyrinth) 
+| type = 
+| formations = 
+| aiscript = 
+| recurring appearance=Land Turtle
+}}
+The '''Land Turtle''', also known as the '''Spiketoise''', is an enemy from ''[[Final Fantasy II]]''. It is first introduced as a "[[monster-in-a-box]]" encounter in the [[Semitt Falls]] dungeon guarding a [[Teleport|Teleport Tome]]. Later, it appears as a [[random encounter]] in numerous areas. In the PS and GBA versions, it had its colors switched with the [[Adamantoise (Final Fantasy II)|Adamantoise]]
+
+It is well armored and resists physical attacks, but possesses a weakness to [[Ice (element)|Ice]], and will fall to a few [[Blizzard (ability)|Blizzard]] spells.
+
+==Stats==
+{{infobox enemy stats FFII
+| pr prev = Adamantoise (Final Fantasy II)
+| pr prev no = 012
+| pr bestiary = 013
+| pr next = Ogre (Final Fantasy II)
+| pr next no = 014
+| psp prev = Adamantoise (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 013
+| psp next = Ogre (Final Fantasy II)
+| psp next no = 
+| gba prev = Adamantoise (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 013
+| gba next = Ogre (Final Fantasy II)
+| gba next no = 
+| ps prev = Adamantoise (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 013
+| ps next = Ogre (Final Fantasy II)
+| ps next no = 
+| ps = Spiketoise
+| gba = Land Turtle
+| psp = Land Turtle
+| psp location = 
+| nes location = [[Semitt Falls|Semite Cave]]
+| dsop location = 
+| ps location = [[Semitt Falls]]
+| gba location = [[Semitt Falls]]<br>[[Kashuan|Kashuan Keep]]<br>[[Dreadnought (Final Fantasy II)|Dreadnought]] area<br>[[Deist (Final Fantasy II)|Deist]]<br>[[Deist Cavern (Final Fantasy II)|Deist Cavern]]
+| psp rank = 3
+| psp hp = 140
+| psp mp = 0
+| psp attack = 35
+| psp defense = 35
+| psp magic defense = 2 - 50
+| psp accuracy = 2 - 65
+| psp evasion = 0 - 0
+| psp gil = 2 - 50
+| gba rank = 3
+| gba hp = 140
+| gba mp = 0
+| gba attack = 35
+| gba defense = 35
+| gba magic defense = 2 - 50
+| gba accuracy = 2 - 65
+| gba evasion = 0 - 0
+| gba gil = 37 - 300
+| ps rank = 3
+| ps hp = 140
+| ps mp = 0
+| ps attack = 35
+| ps defense = 35
+| ps magic defense = 2 - 50%
+| ps accuracy = 2 - 65%
+| ps evasion = 0 - 0%
+| ps gil = 25 - 200
+| nes rank = 3
+| nes hp = 140
+| nes mp = 0
+| nes attack = 35
+| nes defense = 35
+| nes magic defense = 2 - 50%
+| nes accuracy = 2 - 65%
+| nes evasion = 0 - 0%
+| nes gil = 25 - 200
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = Weak
+| gba lightning = Resist
+| gba poison = Resist
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = 
+| ps ice = Weak
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = 
+| nes ice = Weak
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = 
+| psp abilities = None
+| gba drop = [[Final Fantasy II armor#Mythril Shield|Mythril Shield]]
+| gba abilities = None
+| ps drop = None
+| ps abilities = None
+| dsop drop = 
+| dsop abilities = 
+| nes drop = None
+| nes abilities = None
+| pr = Land Turtle
+| pr type = Dragon<br>Earth
+| pr location = 
+| pr rank = 3
+| pr hp = 140
+| pr mp = 0
+| pr attack = 35
+| pr defense = 35
+| pr magic defense = 2 - 50%
+| pr accuracy = 2 - 65%
+| pr evasion = 0 - 0%
+| pr gil = 37 - 300
+| pr fire = 
+| pr ice = Weak
+| pr lightning = Resist
+| pr poison = Resist
+| pr psychic = 
+| pr instant death = 
+| pr changeable = 
+| pr spectral = 
+| pr drop = [[Mythril_Shield#Final_Fantasy_II|Mythril Shield]]
+| pr abilities = 
+}}
+
+== Related enemies ==
+* [[Adamantoise (Final Fantasy II)|Adamantoise]]
+* [[Gil Snapper (Final Fantasy II)|Gil Snapper]]
+
+[[de:Landkröte]]
+[[es:Tortuga (Final Fantasy II)]]
+[[it:Testuggine (Final Fantasy II)]]
+[[Category:Enemies in Final Fantasy II]]
+

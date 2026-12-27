@@ -1,0 +1,143 @@
+{{DISPLAYTITLE:Mythril Golem (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Mythril Golem
+| japanese = ミスリルゴーレム
+| romaji = Misurirugōremu
+| lit = 
+| image = <gallery>
+Mythril Golem from FFII Pixel Remaster sprite.png|PR
+Mythrilgolem-ff2-psp.png|PSP/Mobile
+MythrilGolem-ff2-gba.png|GBA
+Mythril Golem from FFII PS sprite.png|PS
+MithrilGolem-ff2-nes.png|NES
+</gallery>
+| location = [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+
+Hope (Arcane Labyrinth)
+| type = 
+| formations = 
+| aiscript = 
+|recurring appearance=Mythril Golem
+}}
+The '''Mythril Golem''' is an enemy from ''[[Final Fantasy II]]''. The strongest of the Golems, its phenomenal HP, Attack, and Defense stats prolong the fight. Come to [[Pandaemonium (Final Fantasy II)|Pandaemonium]] with a high-leveled [[Magic (Final Fantasy II)#Thunder|Thunder]] spell, preferably level 9 or higher, in preparation for pairs of these creatures. Alternately, one could use the [[Final Fantasy II weapons#Blood Sword|Blood Sword]] to quickly kill the fiends.
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Stone Golem (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 095
+| psp next = Goblin (Final Fantasy II)
+| psp next no = 
+| gba prev = Stone Golem (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 095
+| gba next = Goblin (Final Fantasy II)
+| gba next no = 
+| ps prev = Stone Golem (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 095
+| ps next = Goblin (Final Fantasy II)
+| ps next no = 
+| ps = Mythril Golem
+| gba = Mythril Golem
+| psp = Mythril Golem
+| psp location = [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| nes location = [[Pandaemonium (Final Fantasy II)|Pandemonium]]
+| dsop location = 
+| ps location = [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| gba location = [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 7
+| gba hp = 2,000
+| gba mp = 0
+| gba attack = 150
+| gba defense = 180
+| gba magic defense = 14 - 100
+| gba accuracy = 8 - 95
+| gba evasion = 1 - 50
+| gba gil = 1,500 - 3,000
+| ps rank = 7
+| ps hp = 2,000
+| ps mp = 0
+| ps attack = 150
+| ps defense = 180
+| ps magic defense = 14 - 100%
+| ps accuracy = 8 - 95%
+| ps evasion = 1 - 50%
+| ps gil = 1,000 - 2,000
+| nes rank = 7
+| nes hp = 2,000
+| nes mp = 0
+| nes attack = 150
+| nes defense = 180
+| nes magic defense = 14 - 100%
+| nes accuracy = 8 - 95%
+| nes evasion = 1 - 50%
+| nes gil = 1,000 - 2,000
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = Resist
+| gba ice = Resist
+| gba lightning = Weak
+| gba poison = Resist
+| gba body = Resist
+| gba death = Resist
+| gba matter = Resist
+| gba mind = Resist
+| ps fire = Resist
+| ps ice = Resist
+| ps lightning = Weak
+| ps poison = Resist
+| ps body = Resist
+| ps death = Resist
+| ps matter = Resist
+| ps mind = Resist
+| nes fire = Resist
+| nes ice = Resist
+| nes lightning = Weak
+| nes poison = Resist
+| nes body = Resist
+| nes death = Resist
+| nes matter = Resist
+| nes mind = Resist
+| psp drop = 
+| psp abilities = None
+| gba drop = Nothing
+| gba abilities = None
+| ps drop = Nothing
+| ps abilities = None
+| dsop drop = 
+| dsop abilities = 
+| nes drop = Nothing
+| nes abilities = None
+}}
+
+== Etymology ==
+{{Etym|Mythril}}
+
+{{Etym|Golem}}
+
+== Related enemies ==
+* [[Wood Golem]]
+* [[Stone Golem (Final Fantasy II)|Stone Golem]]
+* [[Gold Golem (Final Fantasy II)|Gold Golem]]
+
+[[de:Mithril-Golem (FFII)]]
+[[it:Golem di mithril (Final Fantasy II)]]
+[[Category:Enemies in Final Fantasy II]]
+

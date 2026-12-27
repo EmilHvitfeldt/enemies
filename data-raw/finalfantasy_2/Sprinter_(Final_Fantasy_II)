@@ -1,0 +1,184 @@
+{{DISPLAYTITLE:Sprinter (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Sprinter
+| japanese = スプリンター
+| romaji = Supurintā
+| lit = 
+| image = <gallery>
+Sprinter from FFII Pixel Remaster sprite.png|PR
+Sprinter FFII psp.png|PSP/Mobile
+Sprinter-ff2-gba.png|GBA
+Loper from FFII PS sprite.png|PS
+Sprinter-ff2-nes.png|NES
+</gallery>
+| location = [[Fynn]], [[Semitt Falls]], [[Paloom]] Area<br>[[Poft]] Area
+
+Wild Rose, Mythril, Tracking, Dreadnought, Airship, Wind (Arcane Labyrinth)
+| type = 
+| formations = 
+| aiscript = 
+|recurring appearance=Sprinter
+}}
+The '''Sprinter''', also known as the '''Loper''', is an enemy encountered in several places on the [[world map]] in ''[[Final Fantasy II]]''. It is more uncommon and more powerful than most of the early in-game encounters, such as [[Goblin (Final Fantasy II)|Goblins]], [[Hornet (Final Fantasy II)|Hornets]], and [[Leg Eater (Final Fantasy II)|Leg Eater]]s. It normally appears alone, and attacks with semi-powerful physical attacks. The Sprinter has no elemental weaknesses.
+
+==Stats==
+{{infobox enemy stats FFII
+| pr prev = Stalagmite (Final Fantasy II)
+| pr prev no = 009
+| pr bestiary = 010
+| pr next = Phorusracos (Final Fantasy II)
+| pr next no = 011
+| psp prev = Stalagmite (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 010
+| psp next = Phorusracos (Final Fantasy II)
+| psp next no = 
+| gba prev = Stalagmite (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 010
+| gba next = Phorusracos (Final Fantasy II)
+| gba next no = 
+| ps prev = Stalagmite (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 010
+| ps next = Phorusracos (Final Fantasy II)
+| ps next no = 
+| nes = Sprinter
+| dsop = Sprinter
+| ps = Loper
+| gba = Sprinter
+| psp = Sprinter
+| psp location = [[Fynn]], [[Semitt Falls]], [[Paloom]] Area<br>[[Poft]] Area
+| nes location = [[Semitt Falls|Semite Cave]]<br>World Map: [[Fynn|Phin]], [[Semitt Falls|Semite Cave]], [[Paloom|Palm]], [[Poft]] Area
+| dsop location = 
+| ps location = [[Semitt Falls]]<br>World Map: [[Fynn]], [[Semitt Falls]], [[Paloom]], [[Poft]] Area
+| gba location = [[Fynn]], [[Semitt Falls]], [[Paloom]] Area<br>[[Poft]] Area
+| psp rank = 1
+| psp hp = 30
+| psp mp = 0
+| psp attack = 9
+| psp defense = 0
+| psp magic defense = 1 - 50
+| psp accuracy = 1 - 50
+| psp evasion = 1 - 40
+| psp gil = 4 - 37
+| gba rank = 1
+| gba hp = 30
+| gba mp = 0
+| gba attack = 9
+| gba defense = 0
+| gba magic defense = 1 - 50
+| gba accuracy = 1 - 50
+| gba evasion = 1 - 40
+| gba gil = 4 - 37
+| ps rank = 1
+| ps hp = 30
+| ps mp = 0
+| ps attack = 9
+| ps defense = 0
+| ps magic defense = 1 - 50%
+| ps accuracy = 1 - 50%
+| ps evasion = 1 - 40%
+| ps gil = 3 - 25
+| nes rank = 1
+| nes hp = 30
+| nes mp = 0
+| nes attack = 9
+| nes defense = 0
+| nes magic defense = 1 - 50%
+| nes accuracy = 1 - 50%
+| nes evasion = 1 - 40%
+| nes gil = 3 - 25
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = 
+| ps ice = 
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = 
+| nes ice = 
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = None
+| psp abilities = None
+| gba drop = None
+| gba abilities = None
+| ps drop = None
+| ps abilities = None
+| dsop drop = 
+| dsop abilities = 
+| nes drop = None
+| nes abilities = None
+| pr = Sprinter
+| pr type = None
+| pr location = 
+| pr rank = 1
+| pr hp = 30
+| pr mp = 0
+| pr attack = 9
+| pr defense = 0
+| pr magic defense = 1 - 50%
+| pr accuracy = 1 - 50%
+| pr evasion = 1 - 40%
+| pr gil = 4 - 37
+| pr fire = 
+| pr ice = 
+| pr lightning = 
+| pr poison = 
+| pr psychic = 
+| pr instant death = 
+| pr changeable = 
+| pr spectral = 
+| pr drop = 
+| pr abilities = 
+}}
+
+== Other appearances ==
+=== ''[[Pictlogica Final Fantasy]]'' ===
+
+[[File:PFF Sprinter FFII.png|left]]
+{{Enemy section|Pictlogica Final Fantasy}}
+
+=== ''[[Final Fantasy Record Keeper]]'' ===
+
+[[File:FFRK Sprinter FFII.png|left|60px]]
+Sprinter from ''Final Fantasy II'' appears as an enemy in ''Final Fantasy Record Keeper''.
+{{clear|left}}
+
+== Gallery ==
+<gallery>
+Amano Loper.jpg|Artwork by [[Yoshitaka Amano]].
+Amano Loper (color).jpg|Artwork colored.
+</gallery>
+
+== Related enemies ==
+* [[Phorusracos (Final Fantasy II)|Phorusracos]]
+
+[[de:Splinter]]
+[[es:Velocista (Final Fantasy II)]]
+[[it:Sprinter (Final Fantasy II)]]
+[[Category:Enemies in Final Fantasy II]]
+

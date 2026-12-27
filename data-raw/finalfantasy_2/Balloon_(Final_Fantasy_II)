@@ -1,0 +1,155 @@
+{{DISPLAYTITLE:Balloon (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Balloon
+| japanese = バルーン
+| romaji = Barūn
+| lit = 
+| image = <gallery>
+Balloon from FFII Pixel Remaster sprite.png|PR
+Balloon FFII PSP.png|PSP/Mobile
+Balloon-ff2-gba.png|GBA
+Ballon II PS.png|PS
+Balloon-ff2-nes.png|NES
+</gallery>
+| location = [[Semitt Falls]], [[Bafsk Sewers|Bafsk Cave]], [[Snow Cave (Final Fantasy II)|Snow Cavern]], World Map (around [[Kashuan]]), [[Kashuan|Kashuan Keep]], [[Dreadnought (Final Fantasy II)|Dreadnought]]
+
+Wild Rose, Mythril, Mirror, Candelabra, Dreadnought, Aquifer, Sunfire, Goddes' Bell, Dense Fog (Arcane Labyrinth)
+| type = 
+| formations = 
+| aiscript = 
+|recurring appearance=Balloon
+}}
+The '''Balloon''' is an enemy from ''[[Final Fantasy II]]''. A common and weak monster, they often appear in groups of three or more. A low-level [[Fire (ability)|Fire]] or [[Thunder (ability)|Thunder]] spell is sufficient to take out whole groups of them. If it is hit by an attack and lives it is likely to [[Self-Destruct|Self-Destruct I]] on its turn.
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Goblin Prince (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 099
+| psp next = Grenade (Final Fantasy II)
+| psp next no = 
+| gba prev = Goblin Prince (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 099
+| gba next = Grenade (Final Fantasy II)
+| gba next no = 
+| ps prev = Goblin Prince (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 099
+| ps next = Grenade (Final Fantasy II)
+| ps next no = 
+| nes = Balloon
+| dsop = Balloon
+| ps = Balloon
+| gba = Balloon
+| psp = Balloon
+| psp location = [[Semitt Falls]], [[Bafsk Sewers|Bafsk Cave]], [[Snow Cave (Final Fantasy II)|Snow Cavern]], World Map (around [[Kashuan]]), [[Kashuan|Kashuan Keep]], [[Dreadnought (Final Fantasy II)|Dreadnought]]
+| nes location = [[Semitt Falls|Semite Falls]]
+| dsop location = [[Semitt Falls|Semite Falls]], [[Bafsk Sewers|Bafsuk Sewers]]
+| ps location = [[Semitt Falls]]
+| gba location = [[Semitt Falls]], [[Bafsk Sewers|Bafsk Cave]], [[Snow Cave (Final Fantasy II)|Snow Cavern]], World Map (around [[Kashuan]]), [[Kashuan|Kashuan Keep]], [[Dreadnought (Final Fantasy II)|Dreadnought]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 1
+| gba hp = 20
+| gba mp = 10
+| gba attack = 9
+| gba defense = 0
+| gba magic defense = 1 - 50
+| gba accuracy = 1 - 50
+| gba evasion = 0 - 0
+| gba gil = 4 - 37
+| ps rank = 1
+| ps hp = 20
+| ps mp = 10
+| ps attack = 9
+| ps defense = 0
+| ps magic defense = 1 - 50%
+| ps accuracy = 1 - 50%
+| ps evasion = 0 - 00%
+| ps gil = 3 - 25
+| nes rank = 1
+| nes hp = 20
+| nes mp = 10
+| nes attack = 9
+| nes defense = 0
+| nes magic defense = 1 - 50%
+| nes accuracy = 1 - 50%
+| nes evasion = 0 - 00%
+| nes gil = 3 - 25
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = Weak
+| gba ice = 
+| gba lightning = Weak
+| gba poison = 
+| gba body = Resist
+| gba death = 
+| gba matter = 
+| gba mind = Resist
+| ps fire = Weak
+| ps ice = 
+| ps lightning = Weak
+| ps poison = 
+| ps body = Resist
+| ps death = 
+| ps matter = 
+| ps mind = Resist
+| nes fire = Weak
+| nes ice = 
+| nes lightning = Weak
+| nes poison = 
+| nes body = Resist
+| nes death = 
+| nes matter = 
+| nes mind = Resist
+| psp drop = 
+| psp abilities = [[Self-Destruct|Self-Destruct I]]
+| gba drop = None
+| gba abilities = [[Self-Destruct|Self-Destruct I]]
+| ps drop = None
+| ps abilities = [[Self-Destruct|Self-Destruct 1]]
+| dsop drop = None
+| dsop abilities = [[Self-Destruct|Self-Destruct I]]
+| nes drop = None
+| nes abilities = [[Self-Destruct|Explode1]]
+}}
+
+==Other appearances==
+===''[[Final Fantasy Brave Exvius]]''===
+[[File:Balloon from FFBE enemy sprite.png|thumb|150x150px]]
+The Balloon appears as an enemy encountered during the ''Final Fantasy II'' event "The Dreadnought", though it uses the same sprite as Balloons encountered outside of ''II'' content rather than being based on the ''II'' enemy. 
+{{clear}}
+
+== Gallery ==
+<gallery>
+FFII Self-Destruct PS.png|Self-Destruct (PSX).
+</gallery>
+
+== Etymology ==
+{{Etym|Balloon}}
+
+== Related enemies ==
+* [[Grenade (Final Fantasy II)|Grenade]]
+* [[Mine (Final Fantasy II)|Mine]]
+* [[Bomb (Final Fantasy II)|Bomb]]
+* [[Puroboros (Final Fantasy II)|Puroboros]]
+
+[[de:Ballon (FFII)]]
+[[it:Pallone (Final Fantasy II)]]
+[[Category:Enemies in Final Fantasy II]]
+

@@ -1,0 +1,160 @@
+{{infobox enemy
+| release = FFII
+| name = Wood Golem
+| japanese = ウッドゴーレム
+| romaji = Uddogōremu
+| lit = 
+| image = <gallery>
+Wood Golem from FFII Pixel Remaster sprite.png|PR
+FFII - Woodgolem PSP.png|PSP/Mobile
+WoodGolem-ff2-gba.png|GBA
+Wood Golem from FFII PS sprite.png|PS
+WoodGolem-ff2-nes.png|NES
+</gallery>
+| location = [[Cyclone (Final Fantasy II)|Cyclone]], [[Palamecia (Final Fantasy II)|Palamecia]], 
+
+Woodlands, Ultima Tome ([[Arcane Labyrinth]])
+| type = 
+| formations = 
+| aiscript = 
+}}
+The '''Wood Golem''' is an enemy from ''[[Final Fantasy II]]''. They are sturdy [[Monster (term)|monsters]] with high Attack and Defense stats, who normally appear in groups of two. If the player does not have a strong [[Fire (ability)|Fire]] spell (level 9 or higher works wonders), they can be a nightmare. One Wood Golem helps defend the [[Emperor Mateus|Emperor]] on the seventh floor of the [[Cyclone (Final Fantasy II)|Cyclone]].
+
+One also appears as the boss of the [[Arcane Labyrinth]]'s Southern Keep if the player has learned between 7 and 12 main story [[Key Terms]].
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Death Rider (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 093
+| psp next = Stone Golem (Final Fantasy II)
+| psp next no = 
+| gba prev = Death Rider (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 093
+| gba next = Stone Golem (Final Fantasy II)
+| gba next no = 
+| ps prev = Death Rider (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 093
+| ps next = Stone Golem (Final Fantasy II)
+| ps next no = 
+| ps = Wood Golem
+| gba = Wood Golem
+| psp = Wood Golem
+| psp location = [[Cyclone (Final Fantasy II)|Cyclone]], [[Palamecia (Final Fantasy II)|Palamecia]], [[Arcane Labyrinth]]
+| nes location = [[Cyclone (Final Fantasy II)|Whirlwind]], [[Palamecia (Final Fantasy II)|Paramekia]]
+| dsop location = 
+| ps location = [[Cyclone (Final Fantasy II)|Cyclone]], [[Palamecia (Final Fantasy II)|Palamecia]]
+| gba location = [[Cyclone (Final Fantasy II)|Cyclone]], [[Palamecia (Final Fantasy II)|Palamecia]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 7
+| gba hp = 1,620
+| gba mp = 0
+| gba attack = 100
+| gba defense = 120
+| gba magic defense = 14 - 100
+| gba accuracy = 6 - 95
+| gba evasion = 1 - 50
+| gba gil = 900 - 2,250
+| ps rank = 7
+| ps hp = 1,620
+| ps mp = 0
+| ps attack = 100
+| ps defense = 120
+| ps magic defense = 14 - 100%
+| ps accuracy = 6 - 95%
+| ps evasion = 1 - 50%
+| ps gil = 600 - 1,500
+| nes rank = 7
+| nes hp = 1,620
+| nes mp = 0
+| nes attack = 100
+| nes defense = 120
+| nes magic defense = 14 - 100%
+| nes accuracy = 6 - 95%
+| nes evasion = 1 - 50%
+| nes gil = 600 - 1,500
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = Weak
+| gba ice = Resist
+| gba lightning = 
+| gba poison = Resist
+| gba body = Resist
+| gba death = Resist
+| gba matter = Resist
+| gba mind = Resist
+| ps fire = Weak
+| ps ice = Resist
+| ps lightning = 
+| ps poison = Resist
+| ps body = Resist
+| ps death = Resist
+| ps matter = Resist
+| ps mind = Resist
+| nes fire = Weak
+| nes ice = Resist
+| nes lightning = 
+| nes poison = Resist
+| nes body = Resist
+| nes death = Resist
+| nes matter = Resist
+| nes mind = Resist
+| psp drop = 
+| psp abilities = Normal attack may inflict [[Sleep (status)|Sleep]]
+| gba drop = Nothing
+| gba abilities = Normal attack may inflict [[Sleep (status)|Sleep]]
+| ps drop = Nothing
+| ps abilities = Normal attack may inflict [[Sleep (status)|Sleep]]
+| dsop drop = 
+| dsop abilities = 
+| nes drop = Yoichi's bow
+| nes abilities = Normal attack may inflict [[Sleep (status)|Sleep]]
+}}
+
+== Other appearances ==
+=== ''[[Pictlogica Final Fantasy]]'' ===
+
+[[File:PFF WoodGolem.png|left|50px]]
+{{Enemy section|Pictlogica Final Fantasy}}
+{{clear|left}}
+
+===''[[Final Fantasy Brave Exvius]]''===
+[[File:Wood Golem FFII from FFBE enemy sprite.png|thumb|150x150px]]
+{{Enemy section|Final Fantasy Brave Exvius}}
+{{clear}}
+
+== Gallery ==
+<gallery>
+Amano Golem FFII.jpg|Artwork by Yoshitaka Amano.
+Golem (sketch) FFII.jpg|Sketch by Yoshitaka Amano.
+Amano Golem FFII (color).jpg|Colored artwork.
+</gallery>
+
+== Etymology ==
+{{Etym|Golem}}
+
+== Related enemies ==
+* [[Stone Golem (Final Fantasy II)|Stone Golem]]
+* [[Mythril Golem (Final Fantasy II)|Mythril Golem]]
+* [[Gold Golem (Final Fantasy II)|Gold Golem]]
+
+[[de:Holz-Golem]]
+[[it:Golem di legno]]
+[[Category:Enemies in Final Fantasy II]]
+

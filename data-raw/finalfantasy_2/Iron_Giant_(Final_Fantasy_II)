@@ -1,0 +1,149 @@
+{{DISPLAYTITLE:Iron Giant (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Iron Giant
+| japanese = テツキョジン
+| romaji = Tetsukyojin
+| lit = 
+| image = <gallery>
+Iron_Giant_from_FFII_Pixel_Remaster_sprite.png|PR
+Ffiiironman psp.png|PSP/Mobile
+IronGiant-ff2-gba.png|GBA
+Iron Giant PS II.png|PS
+IronGiant-ff2-nes.png|NES
+</gallery>
+| location = [[Pandaemonium (Final Fantasy II)|Pandemonium]] (5–7F)
+| type =Rare 
+| formations = 
+| aiscript = 
+| recurring appearance=Iron Giant
+}}
+The '''Iron Giant''' is a rare and powerful enemy from ''[[Final Fantasy II]]''. It can be found while wandering the fifth, sixth, and seventh floors of the [[Final dungeon (term)|final dungeon]], [[Pandaemonium (Final Fantasy II)|Pandaemonium]] with around 1.6% chance to encounter one. The enemy is incredibly difficult to find as there is only a slight chance that it will appear in a [[Random encounter|random battle]], but it [[Item drop|drops]] some of the best items in the game. In a similar fashion to the original [[Final Fantasy|Final Fantasy's]] [[Warmech (Final Fantasy)|Warmech,]] it could be considered the second [[superboss]] of the [[Final Fantasy series|Final Fantasy series.]]
+
+Despite being a standard random encounter, the music that plays is the [[boss theme]] instead of the usual [[battle theme]].
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Red Dragon (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 124
+| psp next = Tiamat (Final Fantasy II)
+| psp next no = 
+| gba prev = Red Dragon (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 124
+| gba next = Tiamat (Final Fantasy II)
+| gba next no = 
+| ps prev = Red Dragon (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 124
+| ps next = Tiamat (Final Fantasy II)
+| ps next no = 
+| ps = Iron Giant
+| gba = Iron Giant
+| psp = Iron Giant
+| psp location = [[Pandaemonium (Final Fantasy II)|Pandemonium]]
+| nes location = [[Pandaemonium (Final Fantasy II)|Pandemonium]]
+| dsop location = 
+| ps location = [[Pandaemonium (Final Fantasy II)|Pandemonium]]
+| gba location = [[Pandaemonium (Final Fantasy II)|Pandemonium]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 7
+| gba hp = 3,500
+| gba mp = 240
+| gba attack = 180
+| gba defense = 180
+| gba magic defense = 14 - 100
+| gba accuracy = 12 - 100
+| gba evasion = 0 - 0
+| gba gil = 3,000 - 15,000
+| ps rank = 7
+| ps hp = 3,500
+| ps mp = 240
+| ps attack = 180
+| ps defense = 180
+| ps magic defense = 14 - 100%
+| ps accuracy = 12 - 100%
+| ps evasion = 0 - 00%
+| ps gil = 2,000 - 10,000
+| nes rank = 7
+| nes hp = 3,500
+| nes mp = 240
+| nes attack = 180
+| nes defense = 180
+| nes magic defense = 14 - 100%
+| nes accuracy = 12 - 100%
+| nes evasion = 0 - 00%
+| nes gil = 2,000 - 10,000
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = Absorb
+| gba ice = Weak
+| gba lightning = Weak
+| gba poison = 
+| gba body = Resist
+| gba death = Resist
+| gba matter = Resist
+| gba mind = Resist
+| ps fire = Absorb
+| ps ice = Weak
+| ps lightning = Weak
+| ps poison = 
+| ps body = Resist
+| ps death = Resist
+| ps matter = Resist
+| ps mind = Resist
+| nes fire = Absorb
+| nes ice = Weak
+| nes lightning = Weak
+| nes poison = 
+| nes body = Resist
+| nes death = Resist
+| nes matter = Resist
+| nes mind = Resist
+| psp drop = 
+| psp abilities = Poison Cloud XVI
+| gba drop =[[Genji Helm]], [[Genji Gloves]], [[Genji Armor]], [[Excalibur]], [[Aegis Shield]] 
+| gba abilities = Poison Cloud XVI
+| ps drop = 
+| ps abilities = Toxin 16
+| dsop drop = 
+| dsop abilities = Poison Mist XVI
+| nes drop = 
+| nes abilities = Mist 16
+}}
+
+== Battle ==
+Iron Giant has a very high defense of 180. It is weak to Ice and Lightning. Iron Giant has access to the Poison Cloud XVI attack. He frequently flees after a little while into the battle, making it difficult to finish off.
+
+=== Strategy ===
+It is recommended to have [[Protect (ability)|Protect]] leveled up as much as possible and used at the start of the battle. [[Aura (ability)|Aura]], [[Haste (ability)|Haste]], and [[Berserk (ability)|Berserk]] can also be used if the player wants to tackle it with strong [[Attack (command)|physical attacks]]. If the player decides to fight using [[Magic (command)|magic]] instead, high-level Ice and Lightning elemental attacks and spells work the best. It is recommended to have some form of protection against [[Poison (status)|Poison]]. It is advised to keep one character devoted to healing and reviving other party members, as well as providing buffs to the attackers.
+
+== Gallery ==
+<gallery>
+Amano Iron Giant FFII.jpg|[[Final Fantasy III concept art|Artwork]] by Yoshitaka Amano.
+Amano Iron Giant FFII (color).jpg|Colored artwork.
+</gallery>
+
+== Related enemies ==
+* [[Steel Giant (Final Fantasy II)|Steel Giant]]
+
+[[de:Eisengigant (FFII)]]
+[[Category:Bosses in Final Fantasy II]]
+[[Category:Superbosses]]
+[[Category:Enemies in Final Fantasy II]]
+

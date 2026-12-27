@@ -1,0 +1,136 @@
+{{DISPLAYTITLE:Cockatrice (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Cockatrice
+| japanese = コカトリス
+| romaji = Kokatorisu
+| image = <gallery>
+Cockatrice from FFII Pixel Remaster sprite.png|PR
+Cockatrice-FF2-PSP.png|PSP/Mobile
+Cockatrice-ff2-gba.png|GBA
+Cockatrice II PS.png|PS
+Cockatrice-ff2-nes.png|NES
+</gallery>
+| location = World Map (Around [[Mysidia (Final Fantasy II)|Mysidia]]), [[Cave of Mysidia]], [[Cyclone (Final Fantasy II)|Cyclone]], [[Castle Palamecia]]
+
+Mysidia, Mask, Thundra (Arcane Labyrinth)
+| recurring appearance = Cockatrice
+}}
+The '''Cockatrice''' is an enemy from ''[[Final Fantasy II]]''. Its attacks may cause [[Petrify (status)|Petrification]]. It appears in the Mysidia area. It is recommended to have the Esuna spell leveled up or to have a healthy supply of Gold Needles to counteract Petrify.
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Helldiver (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 043
+| psp next = Pirate (Final Fantasy II)
+| psp next no = 
+| gba prev = Helldiver (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 043
+| gba next = Pirate (Final Fantasy II)
+| gba next no = 
+| ps prev = Helldiver (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 043
+| ps next = Pirate (Final Fantasy II)
+| ps next no = 
+| ps = Cockatrice
+| gba = Cockatrice
+| psp = Cockatrice
+| psp location = World Map (Around [[Mysidia (Final Fantasy II)|Mysidia]]), [[Cave of Mysidia]], [[Cyclone (Final Fantasy II)|Cyclone]], [[Castle Palamecia]]
+| nes location = [[Cave of Mysidia|Mysidia Cave]], [[Cyclone (Final Fantasy II)|Cyclone]], [[Castle Palamecia]]<br>World Map: Southern Point, [[Mysidia (Final Fantasy II)|Mysidia]]
+| dsop location = 
+| ps location = [[Cave of Mysidia|Mysidia Cave]], [[Cyclone (Final Fantasy II)|Cyclone]], [[Castle Palamecia]]<br>World Map: [[Mysidia (Final Fantasy II)|Mysidia]]
+| gba location = World Map (Around [[Mysidia (Final Fantasy II)|Mysidia]]), [[Cave of Mysidia|Mysidia Cave]], [[Cyclone (Final Fantasy II)|Cyclone]], [[Castle Palamecia]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 5
+| gba hp = 370
+| gba mp = 0
+| gba attack = 35
+| gba defense = 40
+| gba magic defense = 3 - 50
+| gba accuracy = 4 - 70
+| gba evasion = 1 - 50
+| gba gil = 600 - 1,200
+| ps rank = 5
+| ps hp = 370
+| ps mp = 0
+| ps attack = 35
+| ps defense = 40
+| ps magic defense = 3
+| ps accuracy = 70%
+| ps evasion = 50%
+| ps gil = 400 - 800
+| nes rank = 5
+| nes hp = 370
+| nes mp = 0
+| nes attack = 35
+| nes defense = 40
+| nes magic defense = 3
+| nes accuracy = 70%
+| nes evasion = 50%
+| nes gil = 400 - 800
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = 
+| ps ice = 
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = 
+| nes ice = 
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = 
+| psp abilities = Attacks may cause [[Petrify (status)|Petrify]].
+| gba drop = Nothing
+| gba abilities = Attacks may cause [[Petrify (status)|Petrify]].
+| ps drop = None
+| ps abilities = Attacks may cause [[Petrify (status)|Petrify]].
+| dsop drop = 
+| dsop abilities = Attacks may cause [[Petrify (status)|Petrify]].
+| nes drop = None
+| nes abilities = Attacks may cause [[Petrify (status)|Petrify]].
+}}
+
+== Etymology ==
+{{Etym|Cockatrice}}
+
+== Related enemies ==
+* [[Helldiver (Final Fantasy II)|Helldiver]]
+* [[Pyrolisk (Final Fantasy II)|Pyrolisk]]
+
+[[de:Cockatrice (FFII)]]
+[[it:Coccatrice (Final Fantasy II)]]
+[[Category:Enemies in Final Fantasy II]]
+

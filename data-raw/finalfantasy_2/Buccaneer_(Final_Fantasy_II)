@@ -1,0 +1,141 @@
+{{DISPLAYTITLE:Buccaneer (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Buccaneer
+| japanese = バッカニア
+| romaji = Bakkania
+| lit = 
+| image = <gallery>
+Buccaneer from FFII Pixel Remaster sprite.png|PR
+Buccaneer-ff2-psp.png|PSP/Mobile
+Buccaneer-ff2-gba.png|GBA
+Buccaneer II PS.png|PS
+Buccaneer-ff2-nes.png|NES
+</gallery>
+| location = World Map (Ocean)
+| type = 
+| formations = 
+| aiscript = 
+}}
+The '''Buccaneer''' is an enemy from ''[[Final Fantasy II]]''. They are of no threat to the party.
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Pirate (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 045
+| psp next = Borghen (boss)
+| psp next no = 
+| gba prev = Pirate (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 045
+| gba next = Borghen (boss)
+| gba next no = 
+| ps prev = Pirate (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 045
+| ps next = Borghen (boss)
+| ps next no = 
+| ps = Buccaneer
+| gba = Buccaneer
+| psp = Buccaneer
+| psp location = World Map (Ocean)
+| nes location = World Map (Ocean)
+| dsop location = 
+| ps location = World Map (Ocean)
+| gba location = World Map (Ocean)
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 2
+| gba hp = 80
+| gba mp = 0
+| gba attack = 25
+| gba defense = 17
+| gba magic defense = 2 - 50
+| gba accuracy = 2 - 65
+| gba evasion = 1 - 40
+| gba gil = 300 - 750
+| ps rank = 2
+| ps hp = 80
+| ps mp = 0
+| ps attack = 25
+| ps defense = 17
+| ps magic defense = 2 - 50%
+| ps accuracy = 2 - 65%
+| ps evasion = 1 - 40%
+| ps gil = 200 - 500
+| nes rank = 2
+| nes hp = 80
+| nes mp = 0
+| nes attack = 25
+| nes defense = 17
+| nes magic defense = 2 - 50%
+| nes accuracy = 2 - 65%
+| nes evasion = 1 - 40%
+| nes gil = 200 - 500
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = 
+| ps ice = 
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = 
+| nes ice = 
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = 
+| psp abilities = None
+| gba drop = Nothing
+| gba abilities = None
+| ps drop = Nothing
+| ps abilities = None
+| dsop drop = 
+| dsop abilities = 
+| nes drop = Nothing
+| nes abilities = None
+}}
+
+== Gallery ==
+<gallery>
+Amano Buccaneer.jpg|Artwork by Yoshitaka Amano.
+Amano Buccaneer (color).jpg|Colored artwork version.
+</gallery>
+
+== Etymology ==
+{{Etym|Buccaneer}}
+
+== Related enemies ==
+* [[Pirate (Final Fantasy II)|Pirate]]
+
+[[de:Freibeuter (FFII)]]
+[[Category:Enemies in Final Fantasy II]]
+

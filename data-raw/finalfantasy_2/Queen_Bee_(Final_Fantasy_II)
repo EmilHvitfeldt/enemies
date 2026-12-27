@@ -1,0 +1,171 @@
+{{DISPLAYTITLE:Queen Bee (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Queen Bee
+| japanese = クイーンビー
+| romaji = Kuīn Bī
+| lit = 
+| image = <gallery>
+Queen Bee from FFII Pixel Remaster sprite.png|PR
+QueenBee-ff2-psp.png|PSP/Mobile
+QueenBee-ff2-gba.png|GBA
+QueenBee from FFII PS sprite.png|PS
+QueenBee-ff2-nes.png|NES
+</gallery>
+| location =[[Kashuan Keep]]; World Map before [[Ultima]]: [[Fynn]] area, [[Paloom]] area, [[Poft]] area
+
+Aquifer, Tracking, Cave, Dense Fog (Arcane Labyrinth) 
+| type = 
+| formations = 
+| aiscript = 
+}}
+The '''Queen Bee''' is a common enemy in ''[[Final Fantasy II]]''. It is encountered in many places on the World Map (before [[Ultima (Final Fantasy II)|Ultima]]), and generally poses little threat. Its physical attack may inflict the [[Poison (status)|Poison]] status effect.
+
+==Stats==
+{{infobox enemy stats FFII
+| pr prev = Hornet (Final Fantasy II)
+| pr prev no = 003
+| pr bestiary = 004
+| pr next = Snowman (Final Fantasy II)
+| pr next no = 005
+| psp prev = Hornet (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 004
+| psp next = Hornet (Final Fantasy II)
+| psp next no = 
+| gba prev = Hornet (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 004
+| gba next = Snowman (Final Fantasy II)
+| gba next no = 
+| ps prev = Hornet (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 004
+| ps next = Snowman (Final Fantasy II)
+| ps next no = 
+| ps = Queen Bee
+| gba = Queen Bee
+| psp = Queen Bee
+| psp location = 
+| nes location = [[Bafsk Sewers|Bafsk Cave]]<br/>[[Kashuan|Castle Kas'ion]]<br/>Overworld: [[Paloom]], [[Poft]], [[Salamand (Final Fantasy II)|Salamand]], [[Semitt Falls|Semitt]]
+| dsop location = 
+| ps location = [[Bafsk Sewers|Bafsk Cave]]<br/>[[Kashuan|Castle Kas'ion]]<br/>Overworld: [[Paloom]], [[Poft]], [[Salamand (Final Fantasy II)|Salamand]], [[Semitt Falls|Semitt]]
+| gba location = [[Bafsk Sewers]], [[Kashuan Keep]], [[Poft]] area, [[Salamand (Final Fantasy II)|Salamand]] area, [[Kashuan]] area
+| psp rank = 1
+| psp hp = 30
+| psp mp = 0
+| psp attack = 9
+| psp defense = 4
+| psp magic defense = 1 - 50
+| psp accuracy = 1 - 50
+| psp evasion = 1 - 10
+| psp gil = 4 - 9
+| gba rank = 1
+| gba hp = 30
+| gba mp = 0
+| gba attack = 9
+| gba defense = 4
+| gba magic defense = 1 - 50
+| gba accuracy = 1 - 50
+| gba evasion = 1 - 10
+| gba gil = 4 - 9
+| ps rank = 1
+| ps hp = 30
+| ps mp = 0
+| ps attack = 9
+| ps defense = 4
+| ps magic defense = 1
+| ps accuracy = 50%
+| ps evasion = 10%
+| ps gil = 3 - 6
+| nes rank = 1
+| nes hp = 30
+| nes mp = 0
+| nes attack = 9
+| nes defense = 4
+| nes magic defense = 1
+| nes accuracy = 50%
+| nes evasion = 10%
+| nes gil = 3 - 6
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = 
+| ps ice = 
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = 
+| nes ice = 
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = [[Potion (item)|Potion]], [[Antidote (item)|Antidote]]
+| psp abilities = Attack may inflict [[Poison (status)|Poison]].
+| gba drop = [[Potion (item)|Potion]], [[Antidote (item)|Antidote]]
+| gba abilities = Attack may inflict [[Poison (status)|Poison]].
+| ps drop = [[Antidote (item)|Antidote]], [[Potion (item)|Potion]]
+| ps abilities = Attack may inflict [[Poison (status)|Poison]].
+| dsop drop = 
+| dsop abilities = 
+| nes drop = [[Antidote (item)|Antidote]], [[Potion (item)|Potion]]
+| nes abilities = Attack may inflict [[Poison (status)|Poison]].
+| pr = Queen Bee
+| pr type = Flying
+| pr location = 
+| pr rank = 1
+| pr hp = 30
+| pr mp = 0
+| pr attack = 9
+| pr defense = 4
+| pr magic defense = 1 - 50%
+| pr accuracy = 1 - 50%
+| pr evasion = 1 - 10%
+| pr gil = 4 - 9
+| pr fire = 
+| pr ice = 
+| pr lightning = 
+| pr poison = 
+| pr psychic = 
+| pr instant death = 
+| pr changeable = 
+| pr spectral = 
+| pr drop = [[Antidote (item)#Final Fantasy II|Antidote]]<br>[[Potion (item)#Final Fantasy II|Potion]]
+| pr abilities = 
+}}
+
+== Other appearances ==
+=== ''[[Final Fantasy Record Keeper]]'' ===
+[[File:FFRK Queen Bee FFII.png|right]]
+{{Enemy section|Final Fantasy Record Keeper}}
+
+== Etymology ==
+{{Etym|Queen bee}}
+
+== Related enemies ==
+* [[Hornet (Final Fantasy II)|Hornet]]
+
+[[de:Königin Biene]]
+[[es:Abeja reina (Final Fantasy II)]]
+[[it:Ape regina]]
+[[Category:Enemies in Final Fantasy II]]
+

@@ -1,0 +1,118 @@
+{{infobox enemy
+| release = FFII
+|type = Boss
+| japanese = ゾンビボーゲン
+| romaji = Zonbibōgen
+| image = <gallery>
+Ffiizombieborgen psp.png|PSP
+ZombieBorghen-ff2-gba.png|GBA
+Zombie Borghen from FFII PS sprite.png|PS
+ZombieBorgen-ff2-nes.png|NES
+</gallery>
+|location = [[Pandaemonium (Final Fantasy II)|Pandaemonium]]; [[Raqia|Unknown Cave]]
+|character=Borghen
+}}
+'''Zombie Borghen''' is a boss in ''[[Final Fantasy II]]''. It is [[Borghen]], returning as a [[monster-in-a-box]] [[Undead|zombie]] to attack [[Firion]] and his party once more as they venture through the [[Pandaemonium (Final Fantasy II)|Pandaemonium]].
+
+In versions of the game with [[Soul of Rebirth]], Minwu's party will also encounter and fight this version of Borghen. While exploring the tunnel, [[Minwu (Final Fantasy II)|Minwu]] finds [[Josef (Final Fantasy II)|Josef]] being tortured by Borghen's soul. Recognizing [[Josef (Final Fantasy II)|Josef]], [[Minwu (Final Fantasy II)|Minwu]] and [[Scott (Final Fantasy II)|Scott]] decide to help.
+
+==Stats==
+{{infobox enemy stats FFII
+| sec 1 = Pandaemonium
+| sec 2 = Soul of Rebirth
+| ps = Zombie Borghen
+| gba = Zombie Borghen
+| 2 gba = Zombie Borghen
+| psp = Zombie Borghen
+| 2 psp = Zombie Borghen
+| psp prev = Borghen (boss)
+| psp bestiary = 047
+| psp next = Big Horn (Final Fantasy II)
+| 2 psp prev = Black Knight (Final Fantasy II)
+| 2 psp bestiary = 167
+| 2 psp next = Roundworm
+| gba prev = Borghen (boss)
+| gba bestiary = 047
+| gba next = Big Horn (Final Fantasy II)
+| 2 gba prev = Black Knight (Final Fantasy II)
+| 2 gba bestiary = 167
+| 2 gba next = Roundworm
+| nes location =  [[Pandaemonium (Final Fantasy II)|Pandaemonium]], [[Raqia|Unknown Cave]]
+| nes hp = 2,500
+| nes attack = 120
+| nes mp = 370
+| nes accuracy = 6 - 95%
+| nes defense = 120
+| nes evasion = 1 - 60%
+| nes magic defense = 10 - 100%
+| nes rank = 7
+| nes gil = 3,000 - 3,000
+| nes fire = Weak
+| nes ice = Resist
+| nes body = Resist
+| nes death = Absorb
+| nes mind = Resist
+| nes abilities = Normal attack may add [[Paralysis|Paralyze]], [[Flare (ability)|Flare16]]
+| nes drop = Nothing
+| ps location =  [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| ps hp = 2,500
+| ps attack = 120
+| ps mp = 370
+| ps accuracy = 6 - 95%
+| ps defense = 120
+| ps evasion = 1 - 60%
+| ps magic defense = 10 - 100%
+| ps rank = 7
+| ps gil = 3,000 - 3,000
+| ps fire = Weak
+| ps ice = Resist
+| ps body = Resist
+| ps death = Absorb
+| ps mind = Resist
+| ps abilities = Normal attack may add [[Paralysis|Paralyze]], [[Flare (ability)|Flare 16]]
+| ps drop = Nothing
+| gba location =  [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| gba hp = 2,500
+| gba attack = 120
+| gba mp = 370
+| gba accuracy = 6 - 95
+| gba defense = 120
+| gba evasion = 1 - 60
+| gba magic defense = 10 - 100
+| gba rank = 7
+| gba gil = 3,000 - 3,000
+| gba fire = Weak
+| gba ice = Resist
+| gba body = Resist
+| gba death = Absorb
+| gba mind = Resist
+| gba abilities = Normal attack may add [[Paralysis|Paralyze]], [[Flare (ability)|Flare XVI]]
+| gba drop = Nothing
+| psp location =  [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| 2 psp location = [[Raqia|Unknown Cave]]
+| psp abilities = Normal attack may add [[Paralysis|Paralyze]], [[Flare (ability)|Flare XVI]]
+| 2 psp abilities = Normal attack may add [[Paralysis|Paralyze]], [[Flare (ability)|Flare XVI]]
+| 2 gba attack = 30
+| 2 gba accuracy = 3 - 95
+| 2 gba defense = 5
+| 2 gba drop = Nothing
+| 2 gba location = [[Raqia|Unknown Cave]]
+}}
+
+== Battle ==
+Though he is a good deal more powerful than the first time he attacked the party, Zombie Borghen is not a fearsome opponent. When compared to the other four bosses found in the Pandaemonium—[[Astaroth (Final Fantasy II)|Astaroth]], [[Beelzebub (Final Fantasy II)|Beelzebub]], [[Tiamat (Final Fantasy II)|Tiamat]], and the [[Emperor (final boss)|Emperor]]—he is somewhat weaker. He has little HP, his Attack and Defense stats are merely average, and he uses low-level spells.
+
+=== Strategy ===
+Borghen's low HP and lack of exceptional Defense means he will fall easily to even basic attacks. Do not have the [[Blood Sword (weapon)|Blood Sword]] equipped, as it will heal Zombie Borghen. While his extremely high [[Magic Defense (stat)|Magic Defense]] will make it nearly impossible for spells like [[Toad (ability)|Toad]] or [[Raise (Life 1)|Life]] to defeat him, a [[Fire (ability)|Fire]] spell at a sufficient level and [[Intelligence (stat)|Intelligence]] can annihilate him with one cast.
+
+While comparatively tougher in Soul of Rebirth, Borghen is still a simple foe. Minwu should start off with [[Blink (ability)|Blink]] and use Cure either on the party or Borghen, while Scott should cast Fire.
+
+== Etymology ==
+{{Etym|Zombie}}
+
+== Related enemies ==
+* [[Borghen (boss)|Borghen]]
+
+[[de:Zombie-Borghen (FFII)]]
+[[Category:Bosses in Final Fantasy II]]
+

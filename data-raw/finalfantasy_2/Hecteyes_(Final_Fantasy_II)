@@ -1,0 +1,145 @@
+{{DISPLAYTITLE:Hecteyes (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Hecteyes
+| japanese = ヘクトアイズ
+| romaji = Hekutoaizu
+| lit = 
+| image = <gallery>
+Hecteyes from FFII Pixel Remaster sprite.png|PR
+Hecteyes-ff2-psp.png|PSP/Mobile
+Hecteyes-ff2-gba.png|GBA
+Gazer II PS.png|PS
+HectEyes-ff2-nes.png|NES
+</gallery>
+| location = World Map after obtaining [[Ultima (ability)|Ultima]]: [[Mysidia (Final Fantasy II)|Mysidia]], [[Jade Passage]]
+
+Giants (Arcane Labyrinth)
+| type = 
+| formations = 
+| aiscript = 
+|recurring appearance=Hecteyes
+}}
+The '''Hecteyes''', also known as the '''Gazer''', is an enemy from ''[[Final Fantasy II]]''. It is highly resistant to all elements, so straight physical strikes are the best way to defeat it. It will use some powerful debilitating spells, including Stun XVI, [[Confuse (ability)|Confuse XVI]], [[Slow (ability)|Slow XVI]], [[Drain (ability)|Drain XVI]], and [[Warp (ability)|Warp IX]].
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Eyemoeba (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 072
+| psp next = Roundworm
+| psp next no = 
+| gba prev = Eyemoeba (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 072
+| gba next = Roundworm
+| gba next no = 
+| ps prev = Eyemoeba (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 072
+| ps next = Roundworm
+| ps next no = 
+| ps = Gazer
+| gba = Hecteyes
+| psp = Hecteyes
+| psp location = World Map after obtaining [[Ultima (ability)|Ultima]]: [[Mysidia (Final Fantasy II)|Mysidia]], [[Jade Passage]]
+| nes location = World Map after obtaining [[Ultima (ability)|Ultima]]: [[Mysidia (Final Fantasy II)|Mysidia]], [[Jade Passage|Jade]]
+| dsop location = 
+| ps location = World Map after obtaining [[Ultima (ability)|Ultima]]: [[Mysidia (Final Fantasy II)|Mysidia]], [[Jade Passage]]
+| gba location = World Map after obtaining [[Ultima (ability)|Ultima]]: [[Mysidia (Final Fantasy II)|Mysidia]], [[Jade Passage]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 6
+| gba hp = 1,140
+| gba mp = 300
+| gba attack = 85
+| gba defense = 70
+| gba magic defense = 5 - 70
+| gba accuracy = 7 - 90
+| gba evasion = 1 - 70
+| gba gil = 2,250 - 3,000
+| ps rank = 6
+| ps hp = 1,140
+| ps mp = 300
+| ps attack = 85
+| ps defense = 70
+| ps magic defense = 5 - 70
+| ps accuracy = 7 - 90
+| ps evasion = 1 - 70
+| ps gil = 1,500 - 2,000
+| nes rank = 6
+| nes hp = 1,140
+| nes mp = 300
+| nes attack = 85
+| nes defense = 70
+| nes magic defense = 5 - 70
+| nes accuracy = 7 - 90
+| nes evasion = 1 - 70
+| nes gil = 1,500 - 2,000
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = Resist
+| gba ice = Resist
+| gba lightning = Resist
+| gba poison = Absorb
+| gba body = Resist
+| gba death = Resist
+| gba matter = Resist
+| gba mind = Resist
+| ps fire = Resist
+| ps ice = Resist
+| ps lightning = Resist
+| ps poison = Absorb
+| ps body = Resist
+| ps death = Resist
+| ps matter = Resist
+| ps mind = Resist
+| nes fire = Resist
+| nes ice = Resist
+| nes lightning = Resist
+| nes poison = Absorb
+| nes body = Resist
+| nes death = Resist
+| nes matter = Resist
+| nes mind = Resist
+| psp drop = 
+| psp abilities = [[Paralysis|Stun XVI]], [[Confuse (ability)|Confuse XVI]], [[Slow (ability)|Slow XVI]], [[Drain (ability)|Drain XVI]], [[Warp (ability)|Warp IX]], [[Dispel|Dispel XVI]], [[Osmose (ability)|Osmose X]], [[Stone Gaze|Gaze IX]], normal attacks may inflict [[Instant Death]]
+| gba drop = None
+| gba abilities = [[Paralysis|Stun XVI]], [[Confuse (ability)|Confuse XVI]], [[Slow (ability)|Slow XVI]], [[Drain (ability)|Drain XVI]], [[Warp (ability)|Warp IX]], [[Dispel|Dispel XVI]], [[Osmose (ability)|Osmose XVI]], [[Stone Gaze|Gaze IX]], normal attacks may inflict [[Instant Death]]
+| ps drop = None
+| ps abilities = [[Paralysis|Stun 16]], [[Confuse (ability)|Confuse 16]], [[Slow (ability)|Slow 16]], [[Drain (ability)|Drain 16]], [[Warp (ability)|Banish9]], [[Dispel|Dispel 16]], [[Osmose (ability)|Osmose 16]], [[Stone Gaze|Glare 9]], normal attacks may inflict [[Instant Death]]
+| dsop drop = 
+| dsop abilities = Confuse XVI, Dispel XVI, Drain XVI, Gaze V, Osmose XVI, Slow, Stun XVI
+| nes drop = None
+| nes abilities = [[Paralysis|Stun16]], [[Confuse (ability)|Charm16]], [[Slow (ability)|Slow16]], [[Drain (ability)|Drain 16]], [[Warp (ability)|X-Zone9]], [[Dispel|Dispel16]], [[Osmose (ability)|Aspil16]], [[Stone Gaze|Gaze9]], normal attacks may inflict [[Instant Death]]
+}}
+
+== Gallery ==
+<gallery>
+Amano Eyemoeba.jpg|Artwork by Yoshitaka Amano.
+Amano Eyemoeba (color).jpg|Alternate colored artwork by Yoshitaka Amano.
+</gallery>
+
+== Etymology ==
+{{Etym|Hecto}} "Hecteyes" refers to the creature's numerous eyes.
+
+== Related enemies ==
+* [[Eyemoeba (Final Fantasy II)|Eyemoeba]]
+* [[Orukat (Final Fantasy II)|Orukat]]
+
+[[de:Hektoauge]]
+[[Category:Enemies in Final Fantasy II]]
+

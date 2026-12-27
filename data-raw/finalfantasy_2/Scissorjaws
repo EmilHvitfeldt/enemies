@@ -1,0 +1,136 @@
+{{infobox enemy
+| release = FFII
+| name = Scissorjaws
+| japanese = さつじんノコギリ
+| romaji = Satsujinnokogiri
+| lit = 
+| image = <gallery>
+Scissorjaws from FFII Pixel Remaster sprite.png|PR
+Scissorjaws-ff2-psp.png|PSP/Mobile
+Scissorjaws-ff2-gba.png|GBA
+Scissorjaws PS II.png|PS
+MurderSaw-ff2-nes.png|NES
+</gallery>
+| location = After receiving the [[Ultima (ability)|Ultima]] spell:<br>Great Desert<br>[[Kashuan|Kashuan Area]]<br>[[Jade Passage]]
+
+Arcane Labyrinth (Jade Passage)
+| type = 
+| formations = 
+| aiscript = 
+}}
+The '''Scissorjaws''' is an enemy in ''[[Final Fantasy II]]''. They have no weaknesses and attack the party with a powerful physical attack in groups of up to five, usually aided by [[Death Flower (Final Fantasy II)|Death Flowers]]. [[Protect (ability)|Protect]] will be useful in minimizing the damage.
+
+
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Antlion (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 032
+| psp next = Gottos
+| psp next no = 
+| gba prev = Antlion (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 032
+| gba next = Gottos
+| gba next no = 
+| ps prev = Antlion (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 032
+| ps next = Gottos
+| ps next no = 
+| ps = Scissorjaws
+| gba = Scissorjaws
+| psp = Scissorjaws
+| psp location = After receiving the [[Ultima (ability)|Ultima]] spell:<br>Great Desert<br>[[Kashuan|Kashuan Area]]<br>[[Jade Passage]]
+| nes location = [[Jade Passage]]<br>World Map: After receiving the [[Ultima (ability)|Ultima]] Scoll: Great Desert, [[Kashuan|Kashuon Area]]<br>
+| dsop location = 
+| ps location = [[Jade Passage]]<br>World Map: After receiving the [[Ultima (ability)|Ultima]] Scoll: Great Desert, [[Kashuan|Kai'son Area]]<br>
+| gba location = After receiving the [[Ultima (ability)|Ultima]] spell:<br>Great Desert<br>[[Kashuan|Kashuan Area]]<br>[[Jade Passage]]
+| psp rank = 6
+| psp hp = 870
+| psp mp = 0
+| psp attack = 70
+| psp defense = 60
+| psp magic defense = 4 - 40
+| psp accuracy = 6 - 80
+| psp evasion = 1 - 70
+| psp gil = 1,500 - 3,000
+| gba rank = 6
+| gba hp = 870
+| gba mp = 0
+| gba attack = 70
+| gba defense = 60
+| gba magic defense = 4 - 40
+| gba accuracy = 6 - 80
+| gba evasion = 1 - 70
+| gba gil = 1,500 - 3,000
+| ps rank = 6
+| ps hp = 870
+| ps mp = 0
+| ps attack = 70
+| ps defense = 60
+| ps magic defense = 4 - 40%
+| ps accuracy = 6 - 80%
+| ps evasion = 1 - 70%
+| ps gil = 1,000 - 2,000
+| nes rank = 6
+| nes hp = 870
+| nes mp = 0
+| nes attack = 70
+| nes defense = 60
+| nes magic defense = 4 - 40%
+| nes accuracy = 6 - 80%
+| nes evasion = 1 - 70%
+| nes gil = 1,000 - 2,000
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = 
+| ps ice = 
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = 
+| nes ice = 
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = None
+| psp abilities = None
+| gba drop = None
+| gba abilities = None
+| ps drop = None
+| ps abilities = None
+| dsop drop = 
+| dsop abilities = 
+| nes drop = None
+| nes abilities = None
+}}
+
+== Related enemies ==
+* [[Antlion (Final Fantasy II)|Antlion]]
+
+[[de:Schlitzer]]
+[[it:Forbibocca]]
+[[Category:Enemies in Final Fantasy II]]
+

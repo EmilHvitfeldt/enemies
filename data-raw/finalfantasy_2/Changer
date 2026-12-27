@@ -1,0 +1,136 @@
+{{infobox enemy
+| release = FFII
+| name = Changer
+| japanese = チェンジャー
+| romaji = Chenjā
+| lit = 
+| image = <gallery>
+Changer from FFII Pixel Remaster sprite.png|PR
+Changer-ff2-psp.png|PSP/Mobile
+Changer-ff2-gba.png|GBA
+Swapper II PS.png|PS
+Changer-ff2-nes.png|NES
+</gallery>
+| location = [[Fynn Castle]], [[Cave of Mysidia]]
+
+Sorcery, Mysidia (Arcane Labyrinth)
+| type = 
+| formations = 
+| aiscript = 
+}}
+The '''Changer''', also known as the '''Swapper''', is an enemy from ''[[Final Fantasy II]]''. This monster owes its name to its mastery of the [[Swap|Swap IV]] skill, which switches the [[HP (stat)|HP]] and [[MP (stat)|MP]] of the Changer with its target.
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Flying Ray
+| psp prev no = 
+| psp bestiary = 057
+| psp next = Brain (Final Fantasy II)
+| psp next no = 
+| gba prev = Flying Ray
+| gba prev no = 
+| gba bestiary = 057
+| gba next = Brain (Final Fantasy II)
+| gba next no = 
+| ps prev = Flying Ray
+| ps prev no = 
+| ps bestiary = 057
+| ps next = Brain (Final Fantasy II)
+| ps next no = 
+| nes = Changer
+| dsop = Changer
+| ps = Swapper
+| gba = Changer
+| psp = Changer
+| psp location = [[Fynn Castle]], [[Cave of Mysidia]]
+| nes location = [[Fynn Castle|Phin Castle]], [[Cave of Mysidia|Mysidia Cave]]
+| dsop location = 
+| ps location = [[Fynn Castle]], [[Cave of Mysidia|Mysidia Cave]]
+| gba location = [[Fynn Castle]], [[Cave of Mysidia]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 3
+| gba hp = 140
+| gba mp = 80
+| gba attack = 35
+| gba defense = 25
+| gba magic defense = 3 - 40
+| gba accuracy = 2 - 70
+| gba evasion = 1 - 50
+| gba gil = 150 - 600
+| ps rank = 3
+| ps hp = 140
+| ps mp = 80
+| ps attack = 35
+| ps defense = 25
+| ps magic defense = 3 - 40%
+| ps accuracy = 2 - 70%
+| ps evasion = 1 - 50%
+| ps gil = 100 - 400
+| nes rank = 3
+| nes hp = 140
+| nes mp = 80
+| nes attack = 35
+| nes defense = 25
+| nes magic defense = 3 - 40%
+| nes accuracy = 2 - 70%
+| nes evasion = 1 - 50%
+| nes gil = 100 - 400
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = 
+| gba poison = 
+| gba body = Resist
+| gba death = Resist
+| gba matter = 
+| gba mind = Weak
+| ps fire = 
+| ps ice = 
+| ps lightning = 
+| ps poison = 
+| ps body = Resist
+| ps death = Resist
+| ps matter = 
+| ps mind = Weak
+| nes fire = 
+| nes ice = 
+| nes lightning = 
+| nes poison = 
+| nes body = Resist
+| nes death = Resist
+| nes matter = 
+| nes mind = Weak
+| psp drop = 
+| psp abilities = [[Swap|Swap IV]]
+| gba drop = Nothing
+| gba abilities = [[Swap|Swap IV]]
+| ps drop = Nothing
+| ps abilities = [[Swap|Swap 4]]
+| dsop drop = 
+| dsop abilities = [[Swap|Swap IV]]
+| nes drop = Nothing
+| nes abilities = [[Swap|Change4]]
+}}
+
+== Related enemies ==
+* [[Brain (Final Fantasy II)|Brain]]
+* [[Mother Brain (Final Fantasy II)|Mother Brain]]
+
+[[de:Wechsler]]
+[[Category:Enemies in Final Fantasy II]]
+

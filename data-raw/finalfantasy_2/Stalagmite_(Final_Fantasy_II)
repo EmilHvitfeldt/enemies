@@ -1,0 +1,168 @@
+{{DISPLAYTITLE:Stalagmite (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Stalagmite
+| japanese = コラム
+| romaji = Koramu
+| lit = 
+| image = <gallery>
+Stalagmite from FFII Pixel Remaster sprite.png|PR
+FFII Column psp.png|PSP/Mobile
+Stalagmite-ff2-gba.png|GBA
+Splinter PS II.png|PS
+Column-ff2-nes.png|NES
+</gallery>
+| location = [[Coliseum (Final Fantasy II)|Coliseum]], [[Fynn Castle]]
+| type = 
+| formations = 
+| aiscript = 
+}}
+The '''Stalagmite''', also known as the '''Splinter''', is an enemy from ''[[Final Fantasy II]]''.
+
+==Stats==
+{{infobox enemy stats FFII
+| pr prev = Stalactite (Final Fantasy II)
+| pr prev no = 008
+| pr bestiary = 009
+| pr next = Sprinter (Final Fantasy II)
+| pr next no = 010
+| psp prev = Stalactite (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 009
+| psp next = Sprinter (Final Fantasy II)
+| psp next no = 
+| gba prev = Stalactite (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 009
+| gba next = Sprinter (Final Fantasy II)
+| gba next no = 
+| ps prev = Stalactite (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 009
+| ps next = Sprinter (Final Fantasy II)
+| ps next no = 
+| ps = Splinter
+| gba = Stalagmite
+| psp = Stalagmite
+| psp location = [[Coliseum (Final Fantasy II)|Coliseum]], [[Fynn Castle]]
+| nes location = [[Coliseum (Final Fantasy II)|Arena]], [[Fynn Castle|Phin Castle]]
+| dsop location = 
+| ps location = [[Coliseum (Final Fantasy II)|Arena]], [[Fynn Castle]]
+| gba location = [[Coliseum (Final Fantasy II)|Coliseum]], [[Fynn Castle]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 4
+| gba hp = 240
+| gba mp = 0
+| gba attack = 40
+| gba defense = 40
+| gba magic defense = 3 - 40
+| gba accuracy = 3 - 70
+| gba evasion = 1 - 30
+| gba gil = 600 - 1,200
+| ps rank = 4
+| ps hp = 240
+| ps mp = 0
+| ps attack = 40
+| ps defense = 40
+| ps magic defense = 3
+| ps accuracy = 70%
+| ps evasion = 30%
+| ps gil = 400 - 800
+| nes rank = 4
+| nes hp = 240
+| nes mp = 0
+| nes attack = 40
+| nes defense = 40
+| nes magic defense = 3 - 40%
+| nes accuracy = 3 - 70%
+| nes evasion = 1 - 30%
+| nes gil = 400 - 800
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = Resist
+| ps fire = 
+| ps ice = 
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = Resist
+| nes fire = 
+| nes ice = 
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = Resist
+| psp drop = None
+| psp abilities = None
+| gba drop = None
+| gba abilities = None
+| ps drop = None
+| ps abilities = None
+| dsop drop = 
+| dsop abilities = 
+| nes drop = None
+| nes abilities = None
+| pr = Stalagmite
+| pr type = None
+| pr location = 
+| pr rank = 4
+| pr hp = 240
+| pr mp = 0
+| pr attack = 40
+| pr defense = 40
+| pr magic defense = 3- 40%
+| pr accuracy = 3 - 70%
+| pr evasion = 1 - 30%
+| pr gil = 600 - 1200
+| pr fire = 
+| pr ice = 
+| pr lightning = 
+| pr poison = 
+| pr psychic = 
+| pr instant death = 
+| pr changeable = 
+| pr spectral = Resist
+| pr drop = 
+| pr abilities = 
+}}
+
+== Battle ==
+It is similar to the [[Stalactite (Final Fantasy II)|Stalactite]], even in its [[stats]]. The main difference between the two is the Stalagmite is not weak to the [[Poison (element)|Poison]] element, so regular physical attacks is the best method for defeating it.
+
+== Etymology ==
+{{Etym|Stalagmite}}
+
+== Related enemies ==
+* [[Icicle (Final Fantasy II)|Icicle]]
+* [[Stalactite (Final Fantasy II)|Stalactite]]
+
+[[de:Stalagmit]]
+[[es:Estalagmita (Final Fantasy II)]]
+[[it:Stalagmite (Final Fantasy II)]]
+[[Category:Enemies in Final Fantasy II]]
+

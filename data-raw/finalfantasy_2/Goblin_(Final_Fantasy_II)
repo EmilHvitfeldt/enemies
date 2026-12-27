@@ -1,0 +1,147 @@
+{{DISPLAYTITLE:Goblin (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Goblin
+| japanese = ゴブリン
+| romaji = Goburin
+| lit = 
+| image = <gallery>
+Goblin from FFII Pixel Remaster sprite.png|PR
+FFII Goblin PSP.png|PSP/Mobile
+Goblin-ff2-gba.png|GBA
+Goblin II PS.png|PS
+Goblin-ff2-nes.png|NES
+</gallery>
+| location = [[Altair (Final Fantasy II)|Altair]], [[Fynn]], [[Paloom]], and [[Salamand (Final Fantasy II)|Salamand]]
+
+Wild Rose, Mythril, Sunfire, Dreadnought, Candelabra (Arcane Labyrinth)
+| type = 
+| formations = 
+| aiscript = 
+|recurring appearance=Goblin
+}}
+The '''Goblin''' is an enemy from ''[[Final Fantasy II]]''. It is one of the first enemies that the player will encounter, and usually travels in packs. It is very weak and will fall quickly.
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Mythril Golem (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 096
+| psp next = Goblin Guard (Final Fantasy II)
+| psp next no = 
+| gba prev = Mythril Golem (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 096
+| gba next = Goblin Guard (Final Fantasy II)
+| gba next no = 
+| ps prev = Mythril Golem (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 096
+| ps next = Goblin Guard (Final Fantasy II)
+| ps next no = 
+| ps = Goblin
+| gba = Goblin
+| psp = Goblin
+| psp location = [[Altair (Final Fantasy II)|Altair]], [[Fynn]], [[Paloom]], and [[Salamand (Final Fantasy II)|Salamand]]
+| nes location = [[Fynn|Phin]]
+| dsop location = 
+| ps location = [[Fynn]]
+| gba location = [[Altair (Final Fantasy II)|Altair]], [[Fynn]], [[Paloom]], and [[Salamand (Final Fantasy II)|Salamand]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 1
+| gba hp = 6
+| gba mp = 0
+| gba attack = 4
+| gba defense = 0
+| gba magic defense = 1 - 50
+| gba accuracy = 1 - 50
+| gba evasion = 0
+| gba gil = 9 - 75
+| ps rank = 1
+| ps hp = 6
+| ps mp = 0
+| ps attack = 4
+| ps defense = 0
+| ps magic defense = 1
+| ps accuracy = 1 - 50%
+| ps evasion = 0 - 00%
+| ps gil = 6 - 50
+| nes rank = 1
+| nes hp = 6
+| nes mp = 0
+| nes attack = 4
+| nes defense = 0
+| nes magic defense = 1
+| nes accuracy = 1 - 50%
+| nes evasion = 0 - 00%
+| nes gil = 6 - 50
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = 
+| ps ice = 
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = 
+| nes ice = 
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = 
+| psp abilities = None
+| gba drop = None
+| gba abilities = None
+| ps drop = None
+| ps abilities = None
+| dsop drop = 
+| dsop abilities = 
+| nes drop = None
+| nes abilities = None
+}}
+
+== Gallery ==
+<gallery>
+Goblin-ff2-art.png|Artwork by [[Yoshitaka Amano]].
+Goblin-ff2-art (color).jpg|Artwork colored.
+</gallery>
+
+== Etymology ==
+{{Etym|Goblin}}
+
+== Related enemies ==
+* [[Goblin Guard (Final Fantasy II)|Goblin Guard]]
+* [[Goblin Prince (Final Fantasy II)|Goblin Prince]]
+* [[Li'l Murderer (Final Fantasy II)|Li'l Murderer]]
+
+[[de:Goblin (FFII)]]
+[[it:Goblin (Final Fantasy II)]]
+[[Category:Enemies in Final Fantasy II]]
+

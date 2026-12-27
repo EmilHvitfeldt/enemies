@@ -1,0 +1,142 @@
+{{DISPLAYTITLE:Yellow Jelly (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Yellow Jelly
+| japanese = イエローゼリー
+| romaji = Ierōzerī
+| lit = 
+| image = <gallery>
+Yellow Jelly from FFII Pixel Remaster sprite.png|PR
+FFII - Yellowjelly PSP.png|PSP/Mobile
+YellowJelly-ff2-gba.png|GBA
+Yellow Jelly from FFII PS sprite.png|PS
+YellowJelly-ff2-nes.png|NES
+</gallery>
+| location = [[Tropical Island]], [[Cave of Mysidia]]
+
+Sunfire, Wind, Sorcery, Soul (Arcane Labyrinth)
+| type = 
+| formations = 
+| aiscript = 
+|recurring appearance=Yellow Jelly
+}}
+The '''Yellow Jelly''' is an enemy from ''[[Final Fantasy II]]''. Being a [[Flan]], it is resistant against physical [[Attack (command)|attacks]], but is easily destroyed with [[Magic (term)|magic]]. The player should use an [[Ice (element)|Ice]] or [[Fire (element)|Fire]] spell [[Group-cast|spread out]] across the entire enemy group to destroy them; because as their color suggests, Yellow Jellies are resistant against [[Lightning (element)|Lightning]].
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Green Slime (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 077
+| psp next = Red Mousse (Final Fantasy II)
+| psp next no = 
+| gba prev = Green Slime (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 077
+| gba next = Red Mousse (Final Fantasy II)
+| gba next no = 
+| ps prev = Green Slime (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 077
+| ps next = Red Mousse (Final Fantasy II)
+| ps next no = 
+| ps = Yellow Jelly
+| gba = Yellow Jelly
+| psp = Yellow Jelly
+| psp location = [[Tropical Island]], [[Cave of Mysidia]]
+| nes location = [[Tropical Island|B.Mask Island]], [[Cave of Mysidia|Mysidia Cave]]
+| dsop location = 
+| ps location = [[Tropical Island]], [[Cave of Mysidia|Mysidia Cave]]
+| gba location = [[Tropical Island]], [[Cave of Mysidia]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 2
+| gba hp = 45
+| gba mp = 6
+| gba attack = 17
+| gba defense = 210
+| gba magic defense = 2 - 40
+| gba accuracy = 1 - 60
+| gba evasion = 0 - 0
+| gba gil = 4 - 37
+| ps rank = 2
+| ps hp = 45
+| ps mp = 6
+| ps attack = 17
+| ps defense = 210
+| ps magic defense = 2 - 40%
+| ps accuracy = 1 - 60%
+| ps evasion = 0 - 0
+| ps gil = 3 - 25
+| nes rank = 2
+| nes hp = 45
+| nes mp = 6
+| nes attack = 17
+| nes defense = 210
+| nes magic defense = 2 - 40%
+| nes accuracy = 1 - 60%
+| nes evasion = 0 - 0
+| nes gil = 3 - 25
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = Weak
+| gba ice = Weak
+| gba lightning = Resist
+| gba poison = Absorb
+| gba body = Resist
+| gba death = Resist
+| gba matter = Resist
+| gba mind = Resist
+| ps fire = Weak
+| ps ice = Weak
+| ps lightning = Resist
+| ps poison = Absorb
+| ps body = Resist
+| ps death = Resist
+| ps matter = Resist
+| ps mind = Resist
+| nes fire = Weak
+| nes ice = Weak
+| nes lightning = Resist
+| nes poison = Absorb
+| nes body = Resist
+| nes death = Resist
+| nes matter = Resist
+| nes mind = Resist
+| psp drop = 
+| psp abilities = Normal attacks may inflict [[Poison (status)|Poison]].
+| gba drop = Nothing
+| gba abilities = Normal attacks may inflict [[Poison (status)|Poison]].
+| ps drop = Nothing
+| ps abilities = Normal attacks may inflict [[Poison (status)|Poison]].
+| dsop drop = 
+| dsop abilities = 
+| nes drop = Nothing
+| nes abilities = Normal attacks may inflict [[Poison (status)|Poison]].
+}}
+
+==Etymology==
+{{Etym|Jelly}}
+
+== Related enemies ==
+* [[Green Slime (Final Fantasy II)|Green Slime]]
+* [[Red Mousse (Final Fantasy II)|Red Mousse]]
+* [[Black Flan (Final Fantasy II)|Black Flan]]
+* [[Flan Princess (Final Fantasy II)|Flan Princess]]
+
+[[de:Eiter]]
+[[it:Gelatina gialla (Final Fantasy II)]]
+[[Category:Enemies in Final Fantasy II]]
+

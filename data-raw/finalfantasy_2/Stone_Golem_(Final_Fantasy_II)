@@ -1,0 +1,150 @@
+{{DISPLAYTITLE:Stone Golem (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Stone Golem
+| japanese = ストーンゴーレム
+| romaji = Sutōngōremu
+| lit = 
+| image = <gallery>
+Stone Golem from FFII Pixel Remaster sprite.png|PR
+Stonegolem-ff2-psp.png|PSP/Mobile
+StoneGolem-ff2-gba.png|GBA
+Stone Golem from FFII PS sprite.png|PS
+StoneGolem-ff2-nes.png|NES
+</gallery>
+| location = [[Palamecia Castle]],  [[Arcane Labyrinth]] (Iron Bars, Palamecia, Utopia)
+| type = 
+| formations = 
+| aiscript = 
+|recurring appearance=Stone Golem
+}}
+The '''Stone Golem''' is an enemy from ''[[Final Fantasy II]]''. It is a powerful brute that can decimate characters with low Defense. The best way to defeat it quickly is to use an advanced [[Magic (Final Fantasy II)#Scourge|Scourge]] spell, at least level 7, to exploit its weakness to [[Final Fantasy II elements#Poison|Poison]]. Stone Golem sometime uses the [[Final Fantasy enemy abilities#Stop VIII|Stop VIII]] spell instead of its high-powered physical attacks.
+
+In the versions without the [[Arcane Labyrinth]], this [[bestiary (Final Fantasy II)|bestiary]] entry can be [[Permanently missable content|permanently missable]].
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Wood Golem
+| psp prev no = 
+| psp bestiary = 094
+| psp next = Mythril Golem (Final Fantasy II)
+| psp next no = 
+| gba prev = Wood Golem
+| gba prev no = 
+| gba bestiary = 094
+| gba next = Mythril Golem (Final Fantasy II)
+| gba next no = 
+| ps prev = Wood Golem
+| ps prev no = 
+| ps bestiary = 094
+| ps next = Mythril Golem (Final Fantasy II)
+| ps next no = 
+| ps = Stone Golem
+| gba = Stone Golem
+| psp = Stone Golem
+| psp location = [[Palamecia (Final Fantasy II)|Palamecia]]
+| nes location = [[Palamecia (Final Fantasy II)|Paramekia]]
+| dsop location = 
+| ps location = [[Palamecia (Final Fantasy II)|Palamecia]]
+| gba location = [[Palamecia (Final Fantasy II)|Palamecia]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 7
+| gba hp = 1,800
+| gba mp = 240
+| gba attack = 120
+| gba defense = 150
+| gba magic defense = 14 - 100
+| gba accuracy = 7 - 95
+| gba evasion = 1 - 50
+| gba gil = 900 - 2,250
+| ps rank = 7
+| ps hp = 1,800
+| ps mp = 240
+| ps attack = 120
+| ps defense = 150
+| ps magic defense = 14 - 100%
+| ps accuracy = 7 - 95%
+| ps evasion = 1 - 50%
+| ps gil = 600 - 1,500
+| nes rank = 7
+| nes hp = 1,800
+| nes mp = 240
+| nes attack = 120
+| nes defense = 150
+| nes magic defense = 14 - 100%
+| nes accuracy = 7 - 95%
+| nes evasion = 1 - 50%
+| nes gil = 600 - 1,500
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = Resist
+| gba ice = Resist
+| gba lightning = Resist
+| gba poison = Weak
+| gba body = Resist
+| gba death = Resist
+| gba matter = Resist
+| gba mind = Resist
+| ps fire = Resist
+| ps ice = Resist
+| ps lightning = Resist
+| ps poison = Weak
+| ps body = Resist
+| ps death = Resist
+| ps matter = Resist
+| ps mind = Resist
+| nes fire = Resist
+| nes ice = Resist
+| nes lightning = Resist
+| nes poison = Weak
+| nes body = Resist
+| nes death = Resist
+| nes matter = Resist
+| nes mind = Resist
+| psp drop = 
+| psp abilities = [[Final Fantasy enemy abilities#Stop VIII|Stop VIII]]
+| gba drop = Nothing
+| gba abilities = [[Final Fantasy enemy abilities#Stop VIII|Stop VIII]]
+| ps drop = Nothing
+| ps abilities = [[Final Fantasy enemy abilities#Stop VIII|Stop 8]]
+| dsop drop = 
+| dsop abilities = Stop VIII
+| nes drop = Nothing
+| nes abilities = [[Final Fantasy enemy abilities#Stop VIII|Stop8]]
+}}
+
+== Other appearances ==
+=== ''[[Pictlogica Final Fantasy]]'' ===
+{{Enemy section|Pictlogica Final Fantasy}}
+
+===''[[Final Fantasy Brave Exvius]]''===
+[[File:Stone Golem FFII from FFBE enemy sprite.png|thumb|150x150px]]
+{{Enemy section|Final Fantasy Brave Exvius}}
+{{clear}}
+
+== Etymology ==
+{{Etym|Golem}}
+
+== Related enemies ==
+* [[Wood Golem]]
+* [[Mythril Golem (Final Fantasy II)|Mythril Golem]]
+* [[Gold Golem (Final Fantasy II)|Gold Golem]]
+
+[[de:Stein-Golem (FFII)]]
+[[it:Golem di pietra (Final Fantasy II)]]
+[[Category:Enemies in Final Fantasy II]]
+

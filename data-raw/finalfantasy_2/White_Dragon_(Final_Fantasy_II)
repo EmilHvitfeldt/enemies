@@ -1,0 +1,155 @@
+{{DISPLAYTITLE:White Dragon (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = White Dragon
+| japanese = ホワイトドラゴン
+| romaji = Howaitodoragon
+| lit = 
+| image = <gallery>
+White Dragon from FFII Pixel Remaster sprite.png|PR
+Ffiiwhitedragon psp.png|PSP/Mobile
+WhiteDragon-ff2-gba.png|GBA
+White Dragon from FFII PS sprite.png|PS
+WhiteDragon-ff2-nes.png|NES
+</gallery>
+| location = [[Mysidian Tower]], [[Jade Passage]], Arcane Labyrinth ("Utopia" floor)
+| type = Boss
+| formations = 
+| aiscript = 
+}}
+The '''White Dragon''' is the first of four elemental dragon-type bosses that can be found guarding various chests in some of the later dungeons of ''[[Final Fantasy II]]''. This [[Ice (element)|Ice]]-type dragon is found in the [[Tower of Mysidia|Mysidian Tower]] hiding in a treasure chest that contains the Black Robe armor.
+
+Later it may appear again as a random encounter in the lower levels of the [[Jade Passage]] or in the "Utopia" floor of the Arcane Labyrinth.
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = King Behemoth (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 120
+| psp next = Green Dragon (Final Fantasy II)
+| psp next no = 
+| gba prev = King Behemoth (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 120
+| gba next = Green Dragon (Final Fantasy II)
+| gba next no = 
+| ps prev = King Behemoth (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 120
+| ps next = Green Dragon (Final Fantasy II)
+| ps next no = 
+| ps = White Dragon
+| gba = White Dragon
+| psp = White Dragon
+| psp location = [[Mysidian Tower]], [[Jade Passage]]
+| nes location = [[Mysidian Tower|Tower of Mysidia]], [[Jade Passage|Jade]]
+| dsop location = 
+| ps location = [[Mysidian Tower]], [[Jade Passage]]
+| gba location = [[Mysidian Tower]], [[Jade Passage]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 7
+| gba hp = 2,500
+| gba mp = 140
+| gba attack = 150
+| gba defense = 120
+| gba magic defense = 5 - 50
+| gba accuracy = 6 - 95
+| gba evasion = 1 - 75
+| gba gil = 3,000 - 15,000
+| ps rank = 7
+| ps hp = 2,500
+| ps mp = 140
+| ps attack = 150
+| ps defense = 120
+| ps magic defense = 5 - 50%
+| ps accuracy = 6 - 95%
+| ps evasion = 1 - 75%
+| ps gil = 2,000 - 10,000
+| nes rank = 7
+| nes hp = 2,500
+| nes mp = 140
+| nes attack = 150
+| nes defense = 120
+| nes magic defense = 5 - 50%
+| nes accuracy = 6 - 95%
+| nes evasion = 1 - 75%
+| nes gil = 2,000 - 10,000
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = Weak
+| gba ice = Absorb
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = Weak
+| ps ice = Absorb
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = Weak
+| nes ice = Absorb
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = 
+| psp abilities = [[Snowstorm|Icestorm XVI]]
+| gba drop = Betrayal Fang, [[Ice equipment|Ice Bow]], [[Antarctic Wind]], [[Genji equipment|Genji Gloves]], Wind Flute
+| gba abilities = [[Snowstorm|Icestorm XVI]]
+| ps drop = Backstabber, [[Ice equipment|Ice Bow]], [[Antarctic Wind|Notus]], [[Genji equipment|Genji Gloves]], Zephyr Flute
+| ps abilities = [[Snowstorm|Snowstorm16]]
+| dsop drop = 
+| dsop abilities = 
+| nes drop = Fang, [[Ice equipment|Ice Bow]], [[Antarctic Wind|IceWind]], [[Genji equipment|Genji Gauntlets]], WindFlut
+| nes abilities = [[Blizzard (ability)|Ice16]]
+}}
+
+== Battle ==
+The White Dragon ultimately acts like a more vicious [[Ice Gigas (Final Fantasy II)|Ice Gigas]], with a few hundred more HP and a higher Attack stat. He attacks physically and pounds the party with [[Snowstorm|Icestorm XVI]]. Also, like the Ice Gigas, the beast is weak to Fire.
+
+=== Strategy ===
+The long trek up the Tower of Mysidia may leave the party in an unfavorable state, so it may be a blessing that this is only an optional boss fight. Players are best attempting to challenge the White Dragon if the party came out of the [[Thunder Gigas (Final Fantasy II)|Thunder Gigas]] with plenty of [[HP (stat)|HP]] and [[MP (stat)|MP]] intact. Equipping the [[Fire (element)|Fire]]-based weapons found on the first couple floors of the tower exploits White Dragon's elemental weakness.
+
+==Other appearances==
+===''[[Final Fantasy Brave Exvius]]''===
+[[File:White Dragon FFII from FFBE enemy sprite.png|thumb|150x150px]]
+{{Enemy section|Final Fantasy Brave Exvius}}
+{{clear}}
+
+== Etymology ==
+{{Etym|Dragon}}
+
+{{Etym|Chromatic dragon}} White dragons are the weakest and the most feral of the classic chromatic dragons. They love to swim in cold water, lair in ice caves, and their icy breath can freeze a foe solid.
+
+== Related enemies ==
+* [[Green Dragon (Final Fantasy II)|Green Dragon]]
+* [[Blue Dragon (Final Fantasy II)|Blue Dragon]]
+* [[Red Dragon (Final Fantasy II)|Red Dragon]]
+* [[Black Dragon (Final Fantasy II)|Black Dragon]]
+
+[[de:Weißer Drache (FFII)]]
+[[Category:Bosses in Final Fantasy II]]
+[[Category:Enemies in Final Fantasy II]]
+

@@ -1,0 +1,147 @@
+{{DISPLAYTITLE:Sorcerer (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Sorcerer
+| japanese = ソーサラー
+| romaji = Sōsarā
+| lit = 
+| image = <gallery>
+Sorcerer from FFII Pixel Remaster sprite.png|PR
+Sorcerer-ff2-psp.png|PSP/Mobile
+Sorcerer-ff2-gba.png|GBA
+Sorcerer from FFII PS sprite.png|PS
+Sorcerer-ff2-nes.png|NES
+</gallery>
+| location = [[Coliseum (Final Fantasy II)|Coliseum]], [[Fynn Castle]]<br>World Map after obtaining [[Ultima (ability)|Ultima]]: [[Altair (Final Fantasy II)|Altair]], [[Poft]], [[Salamand (Final Fantasy II)|Salamand]], [[Dreadnought (Final Fantasy II)|Dreadnought]], Snow Field
+Wizard floor (Arcane Labyrinth)
+| type = 
+| formations = 
+| aiscript = 
+|recurring appearance=Sorcerer (enemy)
+}}
+The '''Sorcerer''' is an enemy from ''[[Final Fantasy II]]''. Its repertoire of spells is extensive and includes:
+* [[Drain (ability)|Drain VIII]]
+* [[Confuse (status)|Confuse VI]]
+* [[Death (ability)|Death VI]]
+* [[Haste (ability)|Haste VI]]
+* [[Paralysis|Stun VI]]
+* [[Curse (ability)|Curse VI]]
+* [[Blizzard (ability)|Blizzard VIII]]
+* [[Fire (ability)|Fire VIII]]
+The Sorcerer drops a variety of Tomes upon death. A group of them guard an [[Aura (ability)|Aura]] Tome on the second floor of [[Fynn Castle]].
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Magician (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 108
+| psp next = Wizard (Final Fantasy II)
+| psp next no = 
+| gba prev = Magician (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 108
+| gba next = Wizard (Final Fantasy II)
+| gba next no = 
+| ps prev = Magician (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 108
+| ps next = Wizard (Final Fantasy II)
+| ps next no = 
+| nes = Sorcerer
+| dsop = Sorcerer
+| ps = Sorcerer
+| gba = Sorcerer
+| psp = Sorcerer
+| psp location = [[Coliseum (Final Fantasy II)|Coliseum]], [[Fynn Castle]]<br>World Map after obtaining [[Ultima (ability)|Ultima]]: [[Altair (Final Fantasy II)|Altair]], [[Poft]], [[Salamand (Final Fantasy II)|Salamand]], [[Dreadnought (Final Fantasy II)|Dreadnought]], Snow Field
+| nes location = [[Coliseum (Final Fantasy II)|Coliseum]], [[Fynn Castle|Phin Castle]]<br>World Map after obtaining [[Ultima (ability)|Ultima]]: [[Altair (Final Fantasy II)|Altea]], [[Poft]], [[Salamand (Final Fantasy II)|Salamando]], [[Dreadnought (Final Fantasy II)|Warship]], Snow Field
+| dsop location = 
+| ps location = [[Coliseum (Final Fantasy II)|Coliseum]], [[Fynn Castle]]<br>World Map after obtaining [[Ultima (ability)|Ultima]]: [[Altair (Final Fantasy II)|Altair]], [[Poft]], [[Salamand (Final Fantasy II)|Salamand]], [[Dreadnought (Final Fantasy II)|Dreadnought]], Snow Field
+| gba location = [[Coliseum (Final Fantasy II)|Coliseum]], [[Fynn Castle]]<br>World Map after obtaining [[Ultima (ability)|Ultima]]: [[Altair (Final Fantasy II)|Altair]], [[Poft]], [[Salamand (Final Fantasy II)|Salamand]], [[Dreadnought (Final Fantasy II)|Dreadnought]], Snow Field
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 4
+| gba hp = 140
+| gba mp = 60
+| gba attack = 25
+| gba defense = 17
+| gba magic defense = 3 - 60
+| gba accuracy = 1 - 70
+| gba evasion = 1 - 50
+| gba gil = 600 - 600
+| ps rank = 4
+| ps hp = 140
+| ps mp = 60
+| ps attack = 25
+| ps defense = 17
+| ps magic defense = 3 - 60%
+| ps accuracy = 1 - 70%
+| ps evasion = 1 - 50%
+| ps gil = 400 - 400
+| nes rank = 4
+| nes hp = 140
+| nes mp = 60
+| nes attack = 25
+| nes defense = 17
+| nes magic defense = 3 - 60%
+| nes accuracy = 1 - 70%
+| nes evasion = 1-50%
+| nes gil = 400 - 400
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = 
+| ps ice = 
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = 
+| nes ice = 
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = 
+| psp abilities = [[Drain (ability)|Drain VIII]], [[Confuse (status)|Confuse VI]], [[Death (ability)|Death VI]], [[Haste (ability)|Haste VI]], [[Paralysis|Stun VI]], [[Curse (ability)|Curse VI]], [[Blizzard (ability)|Blizzard VIII]], [[Fire (ability)|Fire VIII]]
+| gba drop = [[Aura (ability)|Aura Tome]], [[Death (ability)|Death Tome]], [[Haste (ability)|Haste Tome]], [[Toad (ability)|Toad Tome]], [[Drain (ability)|Drain Tome]], [[Gold equipment|Golden Cuirass]]
+| gba abilities = [[Drain (ability)|Drain VIII]], [[Confuse (status)|Confuse VI]], [[Death (ability)|Death VI]], [[Haste (ability)|Haste VI]], [[Paralysis|Stun VI]], [[Curse (ability)|Curse VI]], [[Blizzard (ability)|Blizzard VIII]], [[Fire (ability)|Fire VIII]]
+| ps drop = [[Aura (ability)|Aura Scroll]], [[Death (ability)|Doom Scroll]], [[Haste (ability)|Haste Scroll]], [[Toad (ability)|Toad Scroll]], [[Drain (ability)|Drain Scroll]], [[Gold equipment|Gold Plate]]
+| ps abilities = [[Drain (ability)|Drain 8]], [[Confuse (status)|Confuse 6]], [[Death (ability)|Doom 6]], [[Haste (ability)|Haste 6]], [[Paralysis|Stun 6]], [[Curse (ability)|Curse 6]], [[Blizzard (ability)|Ice 8]], [[Fire (ability)|Fire 8]]
+| dsop drop = 
+| dsop abilities = [[Blizzard (ability)|Blizzard VIII]], [[Confuse (status)|Confuse VI]], [[Curse (ability)|Curse VI]], [[Death (ability)|Death VI]], [[Drain (ability)|Drain VIII]], [[Fire (ability)|Fire VIII]], [[Haste (ability)|Haste VI]], [[Paralysis|Stun VI]]
+| nes drop = [[Aura (ability)|Aura Book]], [[Death (ability)|Death Book]], [[Haste (ability)|Haste Book]], [[Toad (ability)|Toad Book]], [[Drain (ability)|Drain Book]], [[Gold equipment|Gold Plate]]
+| nes abilities = [[Drain (ability)|Drain8]], [[Confuse (status)|Charm6]], [[Death (ability)|Death6]], [[Haste (ability)|Haste6]], [[Paralysis|Stone6]], [[Curse (ability)|Curse6]], [[Blizzard (ability)|Ice8]], [[Fire (ability)|Fire8]]
+}}
+
+== Related enemies ==
+* [[Magician (Final Fantasy II)|Magician]]
+* [[Wizard (Final Fantasy II)|Wizard]]
+* [[Dark Magician (Final Fantasy II)|Dark Magician]]
+
+[[de:Magus (FFII)]]
+[[Category:Enemies in Final Fantasy II]]
+

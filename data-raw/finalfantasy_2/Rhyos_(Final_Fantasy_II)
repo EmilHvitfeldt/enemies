@@ -1,0 +1,143 @@
+{{DISPLAYTITLE:Rhyos (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Rhyos
+| japanese = ゴーギマイラ
+| romaji = Gōgimaira
+| lit = Gorgimera
+| image = <gallery>
+Rhyos from FFII Pixel Remaster sprite.png|PR
+Rhyos-ff2-psp.png|PSP/Mobile
+Rhyos-ff2-gba.png|GBA
+Rhyos PS II.png|PS
+Gorgimera-ff2-nes.png|NES
+</gallery>
+| location = [[Fynn Castle]], [[Cave of Mysidia]]
+| type = 
+| formations = 
+| aiscript = 
+|recurring appearance=Gorgimera
+}}
+The '''Rhyos''' is an enemy in ''[[Final Fantasy II]]''. It can use the powerful [[Blaze (ability)|Blaze VII]] and Bad Breath VI, which attempts to inflict [[Petrify (status)|Petrify]] on all targets, which can make it a formidable foe.
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Chimera (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 036
+| psp next = Chimera Sphinx
+| psp next no = 
+| gba prev = Chimera (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 036
+| gba next = Chimera Sphinx
+| gba next no = 
+| ps prev = Chimera (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 036
+| ps next = Chimera Sphinx
+| ps next no = 
+| ps = Rhyos
+| gba = Rhyos
+| psp = Rhyos
+| psp location = [[Fynn Castle]], [[Cave of Mysidia]]
+| nes location = [[Fynn Castle|Phin Castle]], [[Cave of Mysidia|Mysidia Cave]]
+| dsop location = 
+| ps location = [[Fynn Castle]], [[Cave of Mysidia|Mysidia Cave]]
+| gba location = [[Fynn Castle]], [[Cave of Mysidia|Mysidia Cave]]
+| psp rank = 5
+| psp hp = 750
+| psp mp = 140
+| psp attack = 60
+| psp defense = 50
+| psp magic defense = 4 - 40
+| psp accuracy = 5 - 80
+| psp evasion = 1 - 60
+| psp gil = 750 - 1,500
+| gba rank = 5
+| gba hp = 750
+| gba mp = 140
+| gba attack = 60
+| gba defense = 50
+| gba magic defense = 4 - 40
+| gba accuracy = 5 - 80
+| gba evasion = 1 - 60
+| gba gil = 750 - 1,500
+| ps rank = 5
+| ps hp = 750
+| ps mp = 140
+| ps attack = 60
+| ps defense = 50
+| ps magic defense = 4 - 40
+| ps accuracy = 5 - 80%
+| ps evasion = 1 - 60%
+| ps gil = 500 - 1,000
+| nes rank = 5
+| nes hp = 750
+| nes mp = 140
+| nes attack = 60
+| nes defense = 50
+| nes magic defense = 4 - 40%
+| nes accuracy = 5 - 80%
+| nes evasion = 1 - 60%
+| nes gil = 500 - 1,000
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = 
+| ps ice = 
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = 
+| nes ice = 
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = None
+| psp abilities = Blaze VII, Bad Breath VI
+| gba drop = None
+| gba abilities = Blaze VII, Bad Breath VI
+| ps drop = None
+| ps abilities = [[Blaze (ability)|Blaze 7]], Bad Breath 1
+| dsop drop = 
+| dsop abilities = Stink1, Flame
+| nes drop = None
+| nes abilities = [[Blaze (ability)|Flame]], PetrifyingMist1
+}}
+
+== Gallery ==
+<gallery>
+FFII Bad Breath GBA.png|Bad Breath (GBA).
+</gallery>
+
+== Etymology ==
+{{Etym|Gorgimera}}
+
+== Related enemies ==
+* [[Chimera (Final Fantasy II)|Chimera]]
+* [[Chimera Sphinx]]
+* [[Chimera Brain (Final Fantasy II)|Chimera Brain]]
+
+[[de:Gorgimera (FFII)]]
+[[Category:Enemies in Final Fantasy II]]
+

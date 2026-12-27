@@ -1,0 +1,176 @@
+{{DISPLAYTITLE:Leg Eater (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Leg Eater
+| japanese = レッグイーター
+| romaji = Regguīta
+| lit = 
+| image = <gallery>
+Leg Eater from FFII Pixel Remaster sprite.png|PR
+LegEater-ff2-psp.png|PSP/Mobile
+LegEater-ff2-gba.png|GBA
+Strangler from FFII PS sprite.png|PS
+LegEater-ff2-nes.png|NES
+</gallery>
+| location = [[Bafsk Sewers]]<br>[[Kashuan|Kashuan Keep]]<br>Fought on the World Map before [[Ultima (Final Fantasy II)|Ultima]], around<br>[[Fynn]]<br>[[Altair (Final Fantasy II)|Altair]]<br>[[Paloom]]<br>[[Kashuan]]
+
+Wild Rose, Mythril, Tracking, Aquifer, Cave, Airship, Dense Fog (Arcane Labyrinth)
+| type = 
+| formations = 
+| aiscript = 
+}}
+The '''Leg Eater''', also known as the '''Strangler''', is an enemy in ''[[Final Fantasy II]]''. It is one of the most common enemies, and appears almost everywhere. It is no threat to even the weakest party.
+
+==Stats==
+{{infobox enemy stats FFII
+| pr prev = Red Dragon (Final Fantasy II)
+| pr prev no = 123
+| pr bestiary = 001
+| pr next = Vampire Thorn (Final Fantasy II)
+| pr next no = 002
+| psp prev = Phrekyos
+| psp prev no = 170
+| psp bestiary = 001
+| psp next = Phrekyos
+| psp next no = 
+| gba prev = Phrekyos
+| gba prev no = 170
+| gba bestiary = 001
+| gba next = Vampire Thorn (Final Fantasy II)
+| gba next no = 
+| ps prev = Phrekyos
+| ps prev no = 170
+| ps bestiary = 001
+| ps next = Vampire Thorn (Final Fantasy II)
+| ps next no = 
+| ps = Strangler
+| gba = Leg Eater
+| psp = Leg Eater
+| psp location = [[Bafsk Sewers]]<br>[[Kashuan|Kashuan Keep]]<br>Fought on the World Map, around<br>[[Fynn]]<br>[[Altair (Final Fantasy II)|Altair]]<br>[[Paloom]]<br>[[Kashuan]]
+| nes location = [[Fynn|Phin]]<br>[[Bafsk Sewers|Bosfk Sewers]]<br>[[Kashuan|Kashoun]]<br>Overworld: [[Altair (Final Fantasy II)|Altea]], [[Gatrea|Gatea]], [[Fynn|Phin]]
+| dsop location = 
+| ps location = [[Fynn]]<br>[[Bafsk Sewers|Bafsk Cave]]<br>[[Kashuan|Castle Kas'ion]]<br>Overworld: [[Altair (Final Fantasy II)|Altair]], [[Gatrea]], [[Fynn]]
+| gba location = [[Bafsk Sewers]]<br>[[Kashuan|Kashuan Keep]]<br>Fought on the World Map, around<br>[[Fynn]]<br>[[Altair (Final Fantasy II)|Altair]]<br>[[Paloom]]<br>[[Kashuan]]
+| psp rank = 1
+| psp hp = 6
+| psp mp = 0
+| psp attack = 4
+| psp defense = 0
+| psp magic defense = 1 - 50
+| psp accuracy = 1 - 60
+| psp evasion = 0 - 0
+| psp gil = 4 - 37
+| pr = Leg Eater
+| pr type = Earth
+| pr location = [[Fynn]]<br>[[Bafsk Sewers|Bafsk Cave]]<br>[[Kashuan|Kashuan Keep]]<br>Fought on the World Map, around<br>[[Fynn]]<br>[[Altair (Final Fantasy II)|Altair]]<br>[[Paloom]]<br>[[Kashuan]]
+| pr rank = 1
+| pr hp = 6
+| pr mp = 0
+| pr attack = 4
+| pr defense = 0
+| pr magic defense = 1 - 50%
+| pr accuracy = 1 - 60%
+| pr evasion = 0 - 0%
+| pr gil = 4 - 37
+| gba rank = 1
+| gba hp = 6
+| gba mp = 0
+| gba attack = 4
+| gba defense = 0
+| gba magic defense = 1 - 50
+| gba accuracy = 1 - 60
+| gba evasion = 0 - 0
+| gba gil = 4 - 37
+| ps rank = 1
+| ps hp = 6
+| ps mp = 0
+| ps attack = 4
+| ps defense = 0
+| ps magic defense = 1
+| ps accuracy = 60%
+| ps evasion = 0%
+| ps gil = 3 - 25
+| nes rank = 1
+| nes hp = 6
+| nes mp = 0
+| nes attack = 4
+| nes defense = 0
+| nes magic defense = 1
+| nes accuracy = 60%
+| nes evasion = 0%
+| nes gil = 3 - 25
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| pr fire = 
+| pr ice = 
+| pr lightning = 
+| pr poison = 
+| pr psychic = Resist
+| pr instant death = 
+| pr changeable = 
+| pr spectral = Resist
+| gba fire = 
+| gba ice = 
+| gba lightning = 
+| gba poison = 
+| gba body = Resist
+| gba death = 
+| gba matter = 
+| gba mind = Resist
+| ps fire = 
+| ps ice = 
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = 
+| nes ice = 
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = None
+| psp abilities = None
+| pr drop = None
+| pr abilities = None
+| gba drop = None
+| gba abilities = None
+| ps drop = None
+| ps abilities = None
+| dsop drop = 
+| dsop abilities = 
+| nes drop = None
+| nes abilities = None
+}}
+
+==Other appearances==
+===''[[Final Fantasy Record Keeper]]''===
+[[File:FFRK Leg Eater FFII.png|thumb|150x150px]]
+{{Enemy section|Final Fantasy Record Keeper}}
+{{clear}}
+
+== Gallery ==
+<gallery>
+Amano Leg Thingy.jpg|Artwork by [[Yoshitaka Amano]].
+Amano Leg Eater (color).jpg|Artwork colored.
+</gallery>
+
+== Related enemies ==
+* [[Vampire Thorn (Final Fantasy II)|Vampire Thorn]]
+* [[Soul Eater (Final Fantasy II)|Soul Eater]]
+
+[[de:Monsterviper]]
+[[es:Devorapiernas (Final Fantasy II)]]
+[[it:Mangiauomini (Final Fantasy II)]]
+[[Category:Enemies in Final Fantasy II]]
+

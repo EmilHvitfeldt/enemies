@@ -1,0 +1,138 @@
+{{DISPLAYTITLE:Mantis Devil (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Mantis Devil
+| japanese = マンティスデビル
+| romaji = Mantisudebiru
+| lit = 
+| image = <gallery>
+Mantis Devil from FFII Pixel Remaster sprite.png|PR
+Mantisdevil-ff2-psp.png|PSP/Mobile
+MantisDevil-ff2-gba.png|GBA
+Mantis Devil FFII PS.gif|PS
+MantisDevil-ff2-nes.png|NES
+</gallery>
+| location = [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| type = 
+| formations = 
+| aiscript = 
+}}
+The '''Mantis Devil''' is an enemy from ''[[Final Fantasy II]]''. Effectively, this monster does possess demon-like qualities, having an elemental affinity for [[Fire (element)|Fire]], while not developing a weakness to [[Ice (element)|Ice]]. The Mantis Devil's most powerful attack is a [[Fire (ability)|Fire XVI]] spell, concentrated upon one party member, often leaving characters with low Magic Resistance in jeopardy.
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Mantis King (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 089
+| psp next = Royal Guard (Final Fantasy II)
+| psp next no = 
+| gba prev = Mantis King (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 089
+| gba next = Royal Guard (Final Fantasy II)
+| gba next no = 
+| ps prev = Mantis King (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 089
+| ps next = Royal Guard (Final Fantasy II)
+| ps next no = 
+| ps = Mantis Devil
+| gba = Mantis Devil
+| psp = Mantis Devil
+| psp location = [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| nes location = [[Pandaemonium (Final Fantasy II)|Pandemonium]]
+| dsop location = 
+| ps location = [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| gba location = [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 7
+| gba hp = 1,290
+| gba mp = 370
+| gba attack = 85
+| gba defense = 85
+| gba magic defense = 5 - 70
+| gba accuracy = 8 - 85
+| gba evasion = 1 - 75
+| gba gil = 3,000 - 3,000
+| ps rank = 7
+| ps hp = 1,290
+| ps mp = 370
+| ps attack = 85
+| ps defense = 85
+| ps magic defense = 5 - 70%
+| ps accuracy = 8 - 85%
+| ps evasion = 1 - 75%
+| ps gil = 2,000 - 2,000
+| nes rank = 7
+| nes hp = 1,290
+| nes mp = 370
+| nes attack = 85
+| nes defense = 85
+| nes magic defense = 5 - 70%
+| nes accuracy = 8 - 85%
+| nes evasion = 1 - 75%
+| nes gil = 2,000 - 2,000
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = Absorb
+| gba ice = Resist
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = Absorb
+| ps ice = Resist
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = Absorb
+| nes ice = Resist
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = 
+| psp abilities = [[Fire (ability)|Fire XVI]], normal attacks may inflict [[Paralysis]]
+| gba drop = Nothing
+| gba abilities = [[Fire (ability)|Fire XVI]], normal attacks may inflict [[Paralysis]]
+| ps drop = Nothing
+| ps abilities = [[Fire (ability)|Fire 16]], normal attacks may inflict [[Paralysis|Stun]]
+| dsop drop = 
+| dsop abilities = Fire XVI
+| nes drop = Nothing
+| nes abilities = [[Fire (ability)|Fire 16]], normal attacks may inflict [[Paralysis|Hold]]
+}}
+
+== Etymology ==
+{{Etym|Mantis}}
+
+{{Etym|Devil}}
+
+== Related enemies ==
+* [[Killer Mantis (Final Fantasy II)|Killer Mantis]]
+* [[Mantis King (Final Fantasy II)|Mantis King]]
+
+[[de:Mantis-Dämon (FFII)]]
+[[Category:Enemies in Final Fantasy II]]
+

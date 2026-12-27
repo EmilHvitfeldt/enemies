@@ -1,0 +1,150 @@
+{{DISPLAYTITLE:Royal Guard (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Royal Guard
+| japanese = しんえいたい
+| romaji = Shineitai
+| lit = 
+| image = <gallery>
+Royal Guard from FFII Pixel Remaster sprite.png|PR
+Royalguard.png|PSP/Mobile
+RoyalGuard-ff2-gba.png|GBA
+Royal Guard II PS.png|PS
+Bodyguard-ff2-nes.png|NES
+</gallery>
+| location = [[Cyclone (Final Fantasy II)|Cyclone]]
+
+Ultima Tome, Cyclone ([[Arcane Labyrinth]])
+| type = 
+| formations = 
+| aiscript = 
+|recurring appearance=Elite Trooper
+}}
+The '''Royal Guard''' is an enemy from ''[[Final Fantasy II]]''. They act as minions to [[Emperor (boss)|The Emperor]], and two of them accompany him in the boss battle on the seventh floor of the [[Cyclone (Final Fantasy II)|Cyclone]], along with a [[Wood Golem]]. Both Royal Guards must be destroyed before the Emperor can be reached with weapon attacks. They also appear as random enemies in previous floors of the Cyclone. Immediately prior to the battle against the Emperor, Mateus also dispatched two waves of Royal Guards against Firion and his party, as he had believed them to not even be worthy enough to be "crushed under [Mateus's] foot".
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Mantis Devil (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 090
+| psp next = Black Knight (Final Fantasy II)
+| psp next no = 
+| gba prev = Mantis Devil (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 090
+| gba next = Black Knight (Final Fantasy II)
+| gba next no = 
+| ps prev = Mantis Devil (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 090
+| ps next = Black Knight (Final Fantasy II)
+| ps next no = 
+| ps = Royal Guard
+| gba = Royal Guard
+| psp = Royal Guard
+| psp location = [[Cyclone (Final Fantasy II)|Cyclone]]
+| nes location = [[Cyclone (Final Fantasy II)|Whirlwind]]
+| dsop location = 
+| ps location = [[Cyclone (Final Fantasy II)|Cyclone]]
+| gba location = [[Cyclone (Final Fantasy II)|Cyclone]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 6
+| gba hp = 870
+| gba mp = 0
+| gba attack = 60
+| gba defense = 60
+| gba magic defense = 6 - 30
+| gba accuracy = 6 - 75
+| gba evasion = 1 - 65
+| gba gil = 1,200 - 1,500
+| ps rank = 6
+| ps hp = 870
+| ps mp = 0
+| ps attack = 60
+| ps defense = 60
+| ps magic defense = 6 - 30%
+| ps accuracy = 6 - 75%
+| ps evasion = 1 - 65%
+| ps gil = 800 - 1,000
+| nes rank = 6
+| nes hp = 870
+| nes mp = 0
+| nes attack = 60
+| nes defense = 60
+| nes magic defense = 6 - 30%
+| nes accuracy = 6 - 75%
+| nes evasion = 1 - 65%
+| nes gil = 800 - 1,000
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = 
+| ps ice = 
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = 
+| nes ice = 
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = 
+| psp abilities = Normal attacks may inflict [[Poison (status)|Poison]].
+| gba drop = [[Poison Axe]], [[Unicorn Horn (item)|Unicorn Horn]], [[Stun (ability)|Stun Tome]], [[Warp (ability)|Warp Tome]]
+| gba abilities = Normal attacks may inflict [[Poison (status)|Poison]].
+| ps drop = [[Poison Axe|Venom Axe]], [[Unicorn Horn (item)|Unicorn Horn]], [[Stun (ability)|Stun Scroll]], [[Warp (ability)|Banish Scroll]]
+| ps abilities = Normal attacks may inflict [[Poison (status)|Poison]].
+| dsop drop = 
+| dsop abilities = 
+| nes drop = [[Poison Axe]], [[Unicorn Horn (item)|Unicorn]], [[Stun (ability)|Stun Book]], [[Warp (ability)|X-Zone Book]]
+| nes abilities = Normal attacks may inflict [[Poison (status)|Poison]].
+}}
+
+==Other appearances==
+===''[[Final Fantasy Brave Exvius]]''===
+[[File:Royal Guard FFII from FFBE enemy sprite.png|thumb|150x150px]]
+{{Enemy section|Final Fantasy Brave Exvius}}
+{{clear}}
+
+==Behind the scenes==
+In the unreleased "Shadow over Palakia" localization, the Royal Guards were named "Corpse", indicating either they were, in fact, zombies summoned by the Emperor to fight for him, or were otherwise a mistransliteration of the word "Corps", meaning a specific type of military unit.
+
+== Etymology ==
+{{Etym|Royal guard}}
+
+== Related enemies ==
+* [[Black Knight (Final Fantasy II)|Black Knight]]
+* [[Death Rider (Final Fantasy II)|Death Rider]]
+* [[Chaos Rider]]
+
+[[de:Ordensritter (FFII)]]
+[[it:Guardia reale (Final Fantasy II)]]
+[[Category:Enemies in Final Fantasy II]]
+

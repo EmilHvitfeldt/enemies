@@ -1,0 +1,143 @@
+{{DISPLAYTITLE:Brain (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Brain
+| japanese = ブレイン
+| romaji = Burein
+| lit = 
+| image = <gallery>
+Brain from FFII Pixel Remaster sprite.png|PR
+Brain FFII PSP.png|PSP/Mobile
+Brain-ff2-gba.png|GBA
+Brain II PS.png|PS
+Brain-ff2-nes.png|NES
+</gallery>
+| location = World Map (Southern Point), [[Mysidia (Final Fantasy II)|Mysidia]], [[Fynn Castle]], [[Cave of Mysidia]]
+
+Ultima Tome, Sorcery, Mysidia, Mask (Arcane Labyrinth)
+| type = 
+| formations = 
+| aiscript = 
+}}
+The '''Brain''' is an enemy from ''[[Final Fantasy II]]'' that resembles a floating multi-eyed brain with cilium-shaped tentacles hanging at its lower part. Besides its normal physical attack, it also uses the [[Swap|Swap IV]] skill, which interchanges the Brain's HP and MP with its target of the spell. This foe can also cast [[Fog (ability)|Fog VI]], which may inflict [[Amnesia (status)|Amnesia]] on the entire party.
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Changer
+| psp prev no = 
+| psp bestiary = 058
+| psp next = Parasite (Final Fantasy II)
+| psp next no = 
+| gba prev = Changer
+| gba prev no = 
+| gba bestiary = 058
+| gba next = Parasite (Final Fantasy II)
+| gba next no = 
+| ps prev = Changer
+| ps prev no = 
+| ps bestiary = 058
+| ps next = Parasite (Final Fantasy II)
+| ps next no = 
+| nes = Brain
+| dsop = Brain
+| ps = Brain
+| gba = Brain
+| psp = Brain
+| psp location = World Map (Southern Point), [[Mysidia (Final Fantasy II)|Mysidia]], [[Fynn Castle]], [[Cave of Mysidia]]
+| nes location = World Map (Southern Point), [[Mysidia (Final Fantasy II)|Mysidia]], [[Fynn Castle|Castle Phin]], [[Cave of Mysidia|Mysidia Cave]]
+| dsop location = 
+| ps location = World Map (Southern Point), [[Mysidia (Final Fantasy II)|Mysidia]], [[Fynn Castle]], [[Cave of Mysidia|Mysidia Cave]]
+| gba location = World Map (Southern Point), [[Mysidia (Final Fantasy II)|Mysidia]], [[Fynn Castle]], [[Cave of Mysidia]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 5
+| gba hp = 240
+| gba mp = 100
+| gba attack = 40
+| gba defense = 35
+| gba magic defense = 3 - 50
+| gba accuracy = 4 - 75
+| gba evasion = 1 - 60
+| gba gil = 450 - 900
+| ps rank = 5
+| ps hp = 240
+| ps mp = 100
+| ps attack = 40
+| ps defense = 35
+| ps magic defense = 3 - 50%
+| ps accuracy = 4 - 75%
+| ps evasion = 1 - 60%
+| ps gil = 300 - 600
+| nes rank = 5
+| nes hp = 240
+| nes mp = 100
+| nes attack = 40
+| nes defense = 35
+| nes magic defense = 3 - 50%
+| nes accuracy = 4 - 75%
+| nes evasion = 1 - 60%
+| nes gil = 300 - 600
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = 
+| gba poison = 
+| gba body = Resist
+| gba death = Resist
+| gba matter = 
+| gba mind = Weak
+| ps fire = 
+| ps ice = 
+| ps lightning = 
+| ps poison = 
+| ps body = Resist
+| ps death = Resist
+| ps matter = 
+| ps mind = Weak
+| nes fire = 
+| nes ice = 
+| nes lightning = 
+| nes poison = 
+| nes body = Resist
+| nes death = Resist
+| nes matter = 
+| nes mind = Weak
+| psp drop = 
+| psp abilities = [[Swap|Swap IV]], [[Fog (ability)|Fog VI]]
+| gba drop = Nothing
+| gba abilities = [[Swap|Swap IV]], [[Fog (ability)|Fog VI]]
+| ps drop = Nothing
+| ps abilities = [[Swap|Swap 4]], [[Fog (ability)|Fog 6]]
+| dsop drop = 
+| dsop abilities = [[Swap|Swap IV]], [[Fog (ability)|Fog VI]]
+| nes drop = Nothing
+| nes abilities = [[Swap|Change4]], [[Fog (ability)|Fog6]]
+}}
+
+== Gallery ==
+<gallery>
+Amano Brain FFII.jpg|Artwork by Yoshitaka Amano.
+Amano Brain FII (color).jpg|Alternate artwork by Yoshitaka Amano.
+</gallery>
+
+== Related enemies ==
+* [[Changer]]
+* [[Mother Brain (Final Fantasy II)|Mother Brain]]
+
+[[de:Hirni]]
+[[Category:Enemies in Final Fantasy II]]
+

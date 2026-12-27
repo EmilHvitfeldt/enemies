@@ -1,0 +1,142 @@
+{{infobox enemy
+| release = FFII
+| name = Bolt Fish
+| japanese = エレキフィッシュ
+| romaji = Erekifisshu
+| lit = 
+| image = <gallery>
+Bolt Fish from FFII Pixel Remaster sprite.png|PR
+Boltfish-ff2-psp.png|PSP/Mobile
+BoltFish-ff2-gba.png|GBA
+Boltfish PS II.png|PS
+ElectricFish-ff2-nes.png|NES
+</gallery>
+| location = [[Leviathan (Final Fantasy II)|Leviathan]]<br>After obtaining [[Ultima (ability)|Ultima]]: Ocean
+| type = 
+| formations = 
+| aiscript = 
+}}
+The '''Bolt Fish''', also known as '''Boltfish''', is an enemy from ''[[Final Fantasy II]]''. As its name implies, it is an [[Lightning (element)|electrical]] fish creature, and can cast [[Thunder (ability)|Thunder VIII]] on the whole party. It can be a tough enemy due to its lack of magical weakness; however, a few physical attacks should be enough to defeat it.
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Killer Fish (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 041
+| psp next = Helldiver (Final Fantasy II)
+| psp next no = 
+| gba prev = Killer Fish (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 041
+| gba next = Helldiver (Final Fantasy II)
+| gba next no = 
+| ps prev = Killer Fish (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 041
+| ps next = Helldiver (Final Fantasy II)
+| ps next no = 
+| ps = Boltfish
+| gba = Bolt Fish
+| psp = Bolt Fish
+| psp location = [[Leviathan (Final Fantasy II)|Leviathan]]<br>After obtaining [[Ultima (ability)|Ultima]]: Ocean
+| nes location = [[Leviathan (Final Fantasy II)|Leviathan]]<br>After obtaining [[Ultima (ability)|Ultima]]: Ocean
+| dsop location = 
+| ps location = [[Leviathan (Final Fantasy II)|Leviathan]]<br>After obtaining [[Ultima (ability)|Ultima]]: Ocean
+| gba location = [[Leviathan (Final Fantasy II)|Leviathan]]<br>After obtaining [[Ultima (ability)|Ultima]]: Ocean
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 5
+| gba hp = 540
+| gba mp = 80
+| gba attack = 60
+| gba defense = 50
+| gba magic defense = 4 - 40
+| gba accuracy = 4 - 80
+| gba evasion = 1 - 50
+| gba gil = 600 - 1,200
+| ps rank = 5
+| ps hp = 540
+| ps mp = 80
+| ps attack = 60
+| ps defense = 50
+| ps magic defense = 4
+| ps accuracy = 80%
+| ps evasion = 50%
+| ps gil = 400 - 800
+| nes rank = 5
+| nes hp = 540
+| nes mp = 80
+| nes attack = 60
+| nes defense = 50
+| nes magic defense = 4
+| nes accuracy = 80%
+| nes evasion = 50%
+| nes gil = 400 - 800
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = Resist
+| gba ice = 
+| gba lightning = Absorb
+| gba poison = Resist
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = Resist
+| ps ice = 
+| ps lightning = Absorb
+| ps poison = Resist
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = Resist
+| nes ice = 
+| nes lightning = Absorb
+| nes poison = Resist
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = 
+| psp abilities = [[Thunder (ability)|Bolt VIII]]
+| gba drop = None
+| gba abilities = [[Thunder (ability)|Bolt VIII]]
+| ps drop = None
+| ps abilities = [[Thunder (ability)|Bolt 8]]
+| dsop drop = 
+| dsop abilities = Litning
+| nes drop = None
+| nes abilities = [[Thunder (ability)|Bolt8]]
+}}
+
+==Other appearances==
+===''[[Final Fantasy Brave Exvius]]''===
+[[File:Bolt Fish from FFBE enemy sprite.png|thumb|150x150px]]
+The Bolt Fish appears as an enemy encountered during the ''Final Fantasy II'' "Leviathan" event, though it uses the same sprite as the common Bolt Fish encountered elsewhere rather than one adapted from the ''II'' enemy.
+{{clear}}
+
+== Gallery ==
+<gallery>
+FFII Thunderbolt8 GBA.png|Thunderbolt8 (GBA).
+</gallery>
+
+== Related enemies ==
+* [[Killer Fish (Final Fantasy II)|Killer Fish]]
+
+[[de:Elektro-Fisch (FFII)]]
+[[Category:Enemies in Final Fantasy II]]
+

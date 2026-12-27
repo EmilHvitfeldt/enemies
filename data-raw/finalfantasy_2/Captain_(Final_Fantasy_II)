@@ -1,0 +1,166 @@
+{{DISPLAYTITLE:Captain (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Captain
+| japanese = キャプテン
+| romaji = Kyaputen
+| lit = 
+| image = <gallery>
+Captain from FFII Pixel Remaster battle sprite.png|PR
+Captain-ff2-psp.png|PSP/Mobile
+Captain-ff2-gba.png|GBA
+Captain II PS.png|PS
+Captain-ff2-nes.png|NES
+</gallery>
+|sprite = [[File:Captain from FFII Pixel Remaster field sprite.png|Field sprite in the ''Pixel Remaster'' version.]]
+| location =[[Fynn]], ''[[Dreadnought (Final Fantasy II)|Dreadnought]]'', [[Coliseum (Final Fantasy II)|Coliseum]], [[Castle Fynn]], After Cyclone: [[Altair (Final Fantasy II)|Altair]] area, Fynn area and [[Poft]] area, [[Cyclone (Final Fantasy II)|Cyclone]], [[Castle Palamecia]],  [[Arcane Labyrinth]] (Authority, Cyclone, Palamecia, Thundercloud, Miasma, Hope) 
+| type = 
+| formations = 
+| aiscript = 
+|recurring appearance=Captain
+}}
+{{Quote|Rebel curs!|Captain}}
+The '''Captain''' is an enemy from ''[[Final Fantasy II]]''. An advanced soldier of [[Palamecia (Final Fantasy II)|Palamecia]], Captains prowl the streets of [[Fynn]] and decks of the ''[[Dreadnought (Final Fantasy II)|Dreadnought]]'' in NPC form. They can be spoken to initiate a battle, but doing this in the early stages of the game is not recommended due to the Captains' high power. 
+
+If the player does manage to defeat a Captain while at lower [[level]]s, they may obtain a [[Flame Bow (Final Fantasy II)|Flame Bow]] or a suit of [[Golden Armor (Final Fantasy II)|Golden Armor]], two advanced pieces of equipment that help in several of the game's early [[dungeon]]s.
+
+The [[Magic (Final Fantasy II)#Curse|Curse Tome]] provides a nice debuff spell to have early should the player opt not to use the [[Ancient Sword (Final Fantasy II)|Ancient Sword]] found in the [[Snow Cave (Final Fantasy II)|Snow Cave]]. Even if the player does defeat the Captains, they will not be removed from the field and, as such, the areas they block off remain inaccessible. The only exception is the guard in the ''Dreadnought'', where he will disappear from the field if the player chooses to fight him by selecting Wild Rose instead of showing him the Pass. Captains only flee from battle in the ''[[Final Fantasy Pixel Remaster|Pixel Remaster]]'' version.
+
+Captains can use the Bow 3 attack to strike while out of range of the party's physical attacks.
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Sergeant (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 105
+| psp next = General (Final Fantasy II)
+| psp next no = 
+| gba prev = Sergeant (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 105
+| gba next = General (Final Fantasy II)
+| gba next no = 
+| ps prev = Sergeant (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 105
+| ps next = General (Final Fantasy II)
+| ps next no = 
+| nes = Captain
+| dsop = Captain
+| ps = Captain
+| gba = Captain
+| psp = Captain
+| psp location = 
+| nes location = [[Fynn|Phin]], [[Dreadnought (Final Fantasy II)|Warship]], [[Coliseum (Final Fantasy II)|Coliseum]], [[Fynn Castle|Phin Castle]], [[Cyclone (Final Fantasy II)|Whirlwind]], [[Palamecia (Final Fantasy II)|Paramekia]]<br>World Map: [[Altair (Final Fantasy II)|Atrea]], [[Poft]]<br>After obtaining [[Ultima (ability)|Ultima]]: World Map: [[Dreadnought (Final Fantasy II)|Warship]]
+| dsop location = 
+| ps location = [[Fynn]], [[Dreadnought (Final Fantasy II)|Dreadnought]], [[Coliseum (Final Fantasy II)|Coliseum]], [[Fynn Castle]], [[Cyclone (Final Fantasy II)|Cyclone]], [[Palamecia (Final Fantasy II)|Palamecia]]<br>World Map: [[Altair (Final Fantasy II)|Altair]], [[Poft]]<br>After obtaining [[Ultima (ability)|Ultima]]: World Map: [[Dreadnought (Final Fantasy II)|Dreadnought]]
+| gba location = [[Fynn]], [[Dreadnought (Final Fantasy II)|Dreadnought]], [[Coliseum (Final Fantasy II)|Coliseum]], [[Fynn Castle]], [[Cyclone (Final Fantasy II)|Cyclone]], [[Palamecia (Final Fantasy II)|Palamecia]]<br>World Map: [[Altair (Final Fantasy II)|Altair]], [[Poft]]<br>After obtaining [[Ultima (ability)|Ultima]]: World Map: [[Dreadnought (Final Fantasy II)|Dreadnought]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 5
+| gba hp = 750
+| gba mp = 30
+| gba attack = 60
+| gba defense = 50
+| gba magic defense = 4 - 50
+| gba accuracy = 6 - 80
+| gba evasion = 1 - 60
+| gba gil = 300 - 450
+| ps rank = 5
+| ps hp = 750
+| ps mp = 30
+| ps attack = 60
+| ps defense = 50
+| ps magic defense = 4 - 50%
+| ps accuracy = 6 - 80%
+| ps evasion = 1 - 60%
+| ps gil = 200 - 300
+| nes rank = 5
+| nes hp = 750
+| nes mp = 30
+| nes attack = 60
+| nes defense = 50
+| nes magic defense = 4 - 50%
+| nes accuracy = 6 - 80%
+| nes evasion = 1 - 60%
+| nes gil = 200 - 300
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = 
+| ps ice = 
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = 
+| nes ice = 
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = 
+| psp abilities = [[Bow (weapon type)|Bow III]]
+| gba drop = [[Flame equipment|Flame Bow]], [[Gold equipment|Golden Armor]], [[Curse (ability)|Curse Tome]], [[Toad (ability)|Toad Tome]]
+| gba abilities = [[Bow (weapon type)|Bow III]]
+| ps drop = [[Flame equipment|Flame Bow]], [[Gold equipment|Golden Mail]], [[Curse (ability)|Curse Scroll]], [[Toad (ability)|Toad Scroll]]
+| ps abilities = [[Bow (weapon type)|Bow III]]
+| dsop drop = 
+| dsop abilities = 
+| nes drop = [[Flame equipment|Flame Bow]], [[Gold equipment|Gold Armor]], [[Curse (ability)|Curse Book]], [[Toad (ability)|Toad Book]]
+| nes abilities = [[Bow (weapon type)|Bow III]]
+}}
+
+== Other appearances ==
+=== ''[[Final Fantasy Record Keeper]]'' ===
+[[File:FFRK Captain FFII.png|right]]
+{{Enemy section|Final Fantasy Record Keeper}}
+{{clear}}
+
+=== ''[[Final Fantasy Brave Exvius]]'' ===
+[[File:FFBE Captain FFII Sprite.png|right]]
+{{Enemy section|Final Fantasy Brave Exvius}}
+{{clear}}
+
+==Gallery==
+<gallery>
+FFRK Captain FFII Stamp.png|Multiplayer stamp in ''[[Final Fantasy Record Keeper]]''.
+</gallery>
+
+==Etymology==
+{{Etym|Captain}}
+
+== Related enemies ==
+* [[Soldier (Final Fantasy II)|Soldier]]
+* [[Sergeant (Final Fantasy II)|Sergeant]]
+* [[General (Final Fantasy II)|General]]
+* [[Death Knight (Final Fantasy II)|Death Knight]]
+
+[[de:Heerführer]]
+[[it:Capitano (Final Fantasy II)]]
+[[Category:Enemies in Final Fantasy II]]
+

@@ -1,0 +1,154 @@
+{{DISPLAYTITLE:Devil Wolf (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Devil Wolf
+| japanese = ウルフデビル
+| romaji = Urufudebiru
+| lit = 
+| image = <gallery>
+Devil Wolf from FFII Pixel Remaster sprite.png|PR
+Devilwolf-ff2-psp.png|PSP/Mobile
+DevilWolf-ff2-gba.png|GBA
+Fenrir from FFII PS sprite.png|PS
+WolfDevil-ff2-nes.png|NES
+</gallery>
+| location = [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+
+Miasma, Hope (Arcane Labyrinth)
+| type = 
+| formations = 
+| aiscript = 
+}}
+The '''Devil Wolf''', also known as '''Fenrir''', is an enemy from ''[[Final Fantasy II]]''. It is a palette swap of the [[Werewolf (Final Fantasy II)|Werewolf]] and the strongest of its family. It has high attack and access to an arsenal of powerful spells, including:
+
+* [[Curse (ability)|Curse VIII]]
+* [[Confuse (status)|Confuse XVI]]
+* [[Fire (ability)#Final Fantasy II|Fire XI]]
+* [[Warp (ability)|Warp IX]]
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Werewolf (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 062
+| psp next = Imp (Final Fantasy II)
+| psp next no = 
+| gba prev = Werewolf (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 062
+| gba next = Imp (Final Fantasy II)
+| gba next no = 
+| ps prev = Werewolf (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 062
+| ps next = Imp (Final Fantasy II)
+| ps next no = 
+| ps = Fenrir
+| gba = Devil Wolf
+| psp = Devil Wolf
+| psp location = [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| nes location = [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| dsop location = 
+| ps location = [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| gba location = [[Pandaemonium (Final Fantasy II)|Pandaemonium]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 7
+| gba hp = 820
+| gba mp = 300
+| gba attack = 70
+| gba defense = 50
+| gba magic defense = 6 - 60
+| gba accuracy = 8 - 80
+| gba evasion = 1 - 75
+| gba gil = 3,000 - 3,000
+| ps rank = 7
+| ps hp = 820
+| ps mp = 300
+| ps attack = 70
+| ps defense = 50
+| ps magic defense = 6 - 60%
+| ps accuracy = 8 - 80%
+| ps evasion = 1 - 75%
+| ps gil = 2,000 - 2,000
+| nes rank = 7
+| nes hp = 820
+| nes mp = 300
+| nes attack = 70
+| nes defense = 50
+| nes magic defense = 6 - 60%
+| nes accuracy = 8 - 80%
+| nes evasion = 1 - 75%
+| nes gil = 2,000 - 2,000
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = 
+| ps ice = 
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = 
+| nes ice = 
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = 
+| psp abilities = [[Curse (ability)|Curse VIII]], [[Confuse (status)|Confuse XVI]], [[Fire (ability)#Final Fantasy II|Fire XI]], [[Warp (ability)|Warp IX]]
+| gba drop = None
+| gba abilities = [[Curse (ability)|Curse VIII]], [[Confuse (status)|Confuse XVI]], [[Fire (ability)#Final Fantasy II|Fire XI]], [[Warp (ability)|Warp IX]]
+| ps drop = None
+| ps abilities = [[Curse (ability)|Curse 8]], [[Confuse (status)|Confuse 16]], [[Fire (ability)#Final Fantasy II|Fire 11]], [[Warp (ability)|Warp 9]]
+| dsop drop = 
+| dsop abilities = [[Confuse (ability)|Confuse XVI]], [[Curse (ability)|Curse VIII]], [[Fire (ability)#Final Fantasy II|Fire XI]], [[Warp (ability)|Warp VIII]], Warp IX
+| nes drop = None
+| nes abilities = [[Curse (ability)|Curse8]], [[Confuse (status)|Charm16]], [[Fire (ability)#Final Fantasy II|Fire11]], [[Warp (ability)|X-Zone11]]
+}}
+
+==Other appearances==
+===''[[World of Final Fantasy]]''===
+[[File:WoFF Devil Wolf.png|right|200px]]
+{{main|Devil Wolf (World of Final Fantasy)}}
+Devil Wolf are a [[Mirage (World of Final Fantasy)|Mirage]] from the ''Maxima'' version, originally appearing in ''[[World of Final Fantasy: Meli-Melo]]''.
+
+Devil Wolf can be found in a [[Murkrift]] on the [[Big Bridge (World of Final Fantasy)|Big Bridge]] and become [[imprism]]able by inflicting it with [[File:WoFF Berserk Icon.png|18px|Berserk|link=Berserk (World of Final Fantasy status effect)]] [[Berserk (World of Final Fantasy status effect)|Berserk]].
+{{clear}}
+
+== Etymology ==
+{{etym|Devil}}
+
+It is also called "Fenrir." {{Etym|Fenrir}}
+
+== Related enemies ==
+* [[Werewolf (Final Fantasy II)|Werewolf]]
+* [[Warg Wolf (Final Fantasy II)|Warg Wolf]]
+
+[[de:Fenrir (FFII)]]
+[[Category:Enemies in Final Fantasy II]]
+

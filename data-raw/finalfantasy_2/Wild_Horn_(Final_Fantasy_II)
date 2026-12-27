@@ -1,0 +1,141 @@
+{{DISPLAYTITLE:Wild Horn (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Wild Horn
+| japanese = タスクライノ
+| romaji = Tasuku Raino
+| lit = Tusk Rhino
+| image = <gallery>
+Wild Horn from FFII Pixel Remaster sprite.png|PR
+FFII - Wildhorn PSP.png|PSP/Mobile
+WildHorn-ff2-gba.png|GBA
+Wild Horn from FFII PS sprite.png|PS
+TuskRhino-ff2-nes.png|NES
+</gallery>
+| location = Great Desert, [[Tropical Island]], [[Cave of Mysidia]], Northwestern area of the [[Arcane Labyrinth]]
+| type = 
+| formations = 
+| aiscript = 
+}}
+The '''Wild Horn''' is an enemy from ''[[Final Fantasy II]]''. They are a minor version of the [[Big Horn (Final Fantasy II)|Big Horn]] enemies, and are relatively easy to defeat so long as the party has decently high Attack.
+
+One also appears as the boss of the [[Arcane Labyrinth]]'s Northwest Quarter if the player has learned fewer than 7 main story [[Key Terms]].
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Big Horn (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 049
+| psp next = Poison Toad (Final Fantasy II)
+| psp next no = 
+| gba prev = Big Horn (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 049
+| gba next = Poison Toad (Final Fantasy II)
+| gba next no = 
+| ps prev = Big Horn (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 049
+| ps next = Poison Toad (Final Fantasy II)
+| ps next no = 
+| ps = Wild Horn
+| gba = Wild Horn
+| psp = Wild Horn
+| psp location = Great Desert, [[Tropical Island]], [[Cave of Mysidia]], [[Arcane Labyrinth]]
+| nes location = Great Desert, [[Tropical Island|Black Mask Island]], [[Cave of Mysidia|Mysidia Cave]]
+| dsop location = 
+| ps location = Great Desert, [[Tropical Island]], [[Cave of Mysidia|Mysidia Cave]]
+| gba location = Great Desert, [[Tropical Island]], [[Cave of Mysidia]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 5
+| gba hp = 300
+| gba mp = 0
+| gba attack = 40
+| gba defense = 35
+| gba magic defense = 3 - 50
+| gba accuracy = 3 - 85
+| gba evasion = 1 - 30
+| gba gil = 150 - 600
+| ps rank = 5
+| ps hp = 300
+| ps mp = 0
+| ps attack = 40
+| ps defense = 35
+| ps magic defense = 3 - 50%
+| ps accuracy = 3 - 85%
+| ps evasion = 1 - 30%
+| ps gil = 100 - 400
+| nes rank = 5
+| nes hp = 300
+| nes mp = 0
+| nes attack = 40
+| nes defense = 35
+| nes magic defense = 3 - 50%
+| nes accuracy = 3 - 85%
+| nes evasion = 1 - 30%
+| nes gil = 100 - 400
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = 
+| ps ice = 
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = 
+| nes ice = 
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = 
+| psp abilities = None
+| gba drop = Nothing
+| gba abilities = None
+| ps drop = Nothing
+| ps abilities = None
+| dsop drop = 
+| dsop abilities = 
+| nes drop = Nothing
+| nes abilities = None
+}}
+
+== Gallery ==
+<gallery>
+Amano Horn FFII.jpg|Artwork by Yoshitaka Amano.
+Amano Horn FFII (color).jpg|Colored artwork.
+</gallery>
+
+== Related enemies ==
+* [[Big Horn (Final Fantasy II)|Big Horn]]
+* [[Death Horn]]
+
+[[de:Wild-Rhino]]
+[[Category:Enemies in Final Fantasy II]]
+

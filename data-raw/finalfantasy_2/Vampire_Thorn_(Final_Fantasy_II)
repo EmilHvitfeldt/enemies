@@ -1,0 +1,177 @@
+{{DISPLAYTITLE:Vampire Thorn (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Vampire Thorn
+| japanese = バンパイアソーン
+| romaji = Banpaia Sōn
+| lit = 
+| image = <gallery>
+Vampire Thorn from FFII Pixel Remaster sprite.png|PR
+VampireThorn FFII psp.png|PSP/Mobile
+VampireThorn-ff2-gba.png|GBA
+Bloodsucker from FFII PS sprite.png|PS
+VampireThorn-ff2-nes.png|NES
+</gallery>
+| location = [[Bafsk Sewers]], [[Kashuan Keep]]; before [[Ultima (Final Fantasy II)|Ultima]]: [[Paloom]] area, [[Poft]] area, [[Salamand (Final Fantasy II)|Salamand]] area, [[Kashuan]] area
+
+Wild Rose, Mythril, Aquifer, Tracking, Cave, Mirror, Airship, Goddess' bell, Dense Fog (Arcane Labyrinth)
+| type = 
+| formations = 
+| aiscript = 
+| recurring appearance = Vampire Thorn
+}}
+The '''Vampire Thorn''', also known as the '''Bloodsucker''', is an enemy encountered in ''[[Final Fantasy II]]''. It has more [[HP (stat)|HP]] than the [[Leg Eater (Final Fantasy II)|Leg Eater]], but awards less [[gil]]. Its physical attack may inflict the [[Venom (status)|Venom]] status effect, which will wear off after the battle. It is a relatively weak enemy and usually comes in a group of Leg Eaters.
+
+==Stats==
+{{infobox enemy stats FFII
+| pr prev = Leg Eater (Final Fantasy II)
+| pr prev no = 001
+| pr bestiary = 002
+| pr next = Hornet (Final Fantasy II)
+| pr next no = 003
+| psp prev = Leg Eater (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 002
+| psp next = Leg Eater (Final Fantasy II)
+| psp next no = 
+| gba prev = Leg Eater (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 002
+| gba next = Hornet (Final Fantasy II)
+| gba next no = 
+| ps prev = Leg Eater (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 002
+| ps next = Hornet (Final Fantasy II)
+| ps next no = 
+| ps = Bloodsucker
+| gba = Vampire Thorn
+| psp = Vampire Thorn
+| psp location = [[Bafsk Sewers]], [[Kashuan Keep]], [[Paloom]] area, [[Poft]] area, [[Salamand (Final Fantasy II)|Salamand]] area, [[Kashuan]] area
+| nes location = [[Bafsk Sewers|Bafsk Cave]], [[Kashuan|Castle Kas'ion]], Overworld: [[Paloom]], [[Poft]], [[Semitt Falls|Semitt]]
+| dsop location = 
+| ps location = [[Bafsk Sewers|Bafsk Cave]], [[Kashuan|Castle Kas'ion]], Overworld: [[Paloom]], [[Poft]], [[Semitt Falls|Semitt]]
+| gba location = [[Bafsk Sewers]], [[Kashuan Keep]], [[Paloom]] area, [[Poft]] area, [[Salamand (Final Fantasy II)|Salamand]] area, [[Kashuan]] area
+| psp rank = 1
+| psp hp = 20
+| psp mp = 0
+| psp attack = 4
+| psp defense = 0
+| psp magic defense = 1 - 50
+| psp accuracy = 1 - 60
+| psp evasion = 0 - 0
+| psp gil = 4 - 18
+| gba rank = 1
+| gba hp = 20
+| gba mp = 0
+| gba attack = 4
+| gba defense = 0
+| gba magic defense = 1 - 50
+| gba accuracy = 1 - 60
+| gba evasion = 0 - 0
+| gba gil = 4 - 18
+| ps rank = 1
+| ps hp = 20
+| ps mp = 0
+| ps attack = 4
+| ps defense = 0
+| ps magic defense = 1 - 50%
+| ps accuracy = 1 - 60%
+| ps evasion = 0%
+| ps gil = 3 - 12
+| nes rank = 1
+| nes hp = 20
+| nes mp = 0
+| nes attack = 4
+| nes defense = 0
+| nes magic defense = 1 - 50%
+| nes accuracy = 1 - 60%
+| nes evasion = 0%
+| nes gil = 3 - 12
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = 
+| gba poison = 
+| gba body = Resist
+| gba death = 
+| gba matter = 
+| gba mind = Resist
+| ps fire = 
+| ps ice = 
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = 
+| nes ice = 
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = [[Antidote (item)|Antidote]], [[Eye Drops]], [[Potion (item)|Potion]]
+| psp abilities = Attack may inflict [[Venom (status)|Venom]]
+| gba drop = [[Antidote (item)|Antidote]], [[Eye Drops]], [[Potion (item)|Potion]]
+| gba abilities = Attack may inflict [[Venom (status)|Venom]]
+| ps drop = [[Antidote (item)|Antidote]], [[Eye Drops]], [[Potion (item)|Potion]]
+| ps abilities = Attack may inflict [[Venom (status)|Venom]]
+| dsop drop = 
+| dsop abilities = 
+| nes drop = [[Antidote (item)|Antidote]], [[Eye Drops]], [[Potion (item)|Potion]]
+| nes abilities = Attack may inflict [[Venom (status)|Venom]]
+| pr = Vampire Thorn
+| pr type = Earth
+| pr location = 
+| pr rank = 1
+| pr hp = 20
+| pr mp = 0
+| pr attack = 4
+| pr defense = 0
+| pr magic defense = 1 - 50%
+| pr accuracy = 1 - 60%
+| pr evasion = 0 - 0%
+| pr gil = 4 - 18
+| pr fire = 
+| pr ice = 
+| pr lightning = 
+| pr poison = 
+| pr psychic = Resist
+| pr instant death = 
+| pr changeable = 
+| pr spectral = Resist
+| pr drop = [[Antidote (item)#Final Fantasy II|Antidote]]<br>[[Eye Drops#Final Fantasy II|Eye Drops]]<br>[[Potion (item)#Final Fantasy II|Potion]]
+| pr abilities = 
+}}
+
+== Other appearances ==
+=== ''[[Final Fantasy Record Keeper]]'' ===
+[[File:FFRK Vampire Thorn FFII.png|right]]
+{{Enemy section|Final Fantasy Record Keeper}}
+
+== Etymology ==
+{{Etym|Vampire thorn}}
+
+{{Etym|Vampire}}
+
+The PS translation of the name is Bloodsucker. {{Etym|Bloodsucker}}
+
+== Related enemies ==
+* [[Leg Eater (Final Fantasy II)|Leg Eater]]
+* [[Soul Eater (Final Fantasy II)|Soul Eater]]
+
+[[de:Monster-Boa]]
+[[es:Chupasangre (Final Fantasy II)]]
+[[it:Vampirosa (Final Fantasy II)]]
+[[Category:Enemies in Final Fantasy II]]
+

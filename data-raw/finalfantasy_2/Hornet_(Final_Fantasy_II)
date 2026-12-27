@@ -1,0 +1,173 @@
+{{DISPLAYTITLE:Hornet (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Hornet
+| japanese = ホーネット
+| romaji = Hōnetto
+| lit = 
+| image = <gallery>
+Hornet from FFII Pixel Remaster sprite.png|PR
+Hornet-ff2-psp.png|PSP/Mobile
+Hornet-ff2-gba.png|GBA
+Hornet PS II.png|PS
+Hornet-ff2-nes.png|NES
+</gallery>
+| location = [[Fynn]], [[Kashuan Keep]], [[Bafsk Sewers]], [[Altair (Final Fantasy II)|Altair]] area, [[Paloom]] area, [[Poft]] area, [[Salamand (Final Fantasy II)|Salamand]] area, [[Kashuan]] area
+
+Wild Rose, Mythril, Aquifer, Tracking, Cave, Airship, Dense Fog (Arcane Labyrinth)
+| type = 
+| formations = 
+| aiscript = 
+|recurring appearance=Hornet (enemy)
+}}
+The '''Hornet''' is an enemy encountered in ''[[Final Fantasy II]]''. They are found at the beginning of the game and attack in swarms, but are no real threat. Its physical attack may inflict the [[Venom (status)|Venom]] status effect, but it will wear off when the battle ends.
+
+==Stats==
+{{infobox enemy stats FFII
+| pr prev = Vampire Thorn (Final Fantasy II)
+| pr prev no = 002
+| pr bestiary = 003
+| pr next = Queen Bee (Final Fantasy II)
+| pr next no = 004
+| psp prev = Vampire Thorn (Final Fantasy II)
+| psp prev no = 
+| psp bestiary = 003
+| psp next = Queen Bee (Final Fantasy II)
+| psp next no = 
+| gba prev = Vampire Thorn (Final Fantasy II)
+| gba prev no = 
+| gba bestiary = 003
+| gba next = Queen Bee (Final Fantasy II)
+| gba next no = 
+| ps prev = Vampire Thorn (Final Fantasy II)
+| ps prev no = 
+| ps bestiary = 003
+| ps next = Queen Bee (Final Fantasy II)
+| ps next no = 
+| ps = Hornet
+| gba = Hornet
+| psp = Hornet
+| psp location = [[Fynn]], [[Kashuan Keep]], [[Bafsk Sewers]], [[Altair (Final Fantasy II)|Altair]] area, [[Paloom]] area, [[Poft]] area, [[Salamand (Final Fantasy II)|Salamand]] area, [[Kashuan]] area
+| nes location = [[Fynn]]<br>[[Bafsk Sewers|Bafsk Cave]]<br>Overworld: [[Altair (Final Fantasy II)|Altair]], [[Gatrea]], [[Fynn]], [[Paloom]], [[Poft]], [[Salamand (Final Fantasy II)|Salamand]], [[Semitt Falls|Semitt]]
+| dsop location = 
+| ps location = [[Fynn]]<br>[[Bafsk Sewers|Bafsk Cave]]<br>Overworld: [[Altair (Final Fantasy II)|Altair]], [[Gatrea]], [[Fynn]], [[Paloom]], [[Poft]], [[Salamand (Final Fantasy II)|Salamand]], [[Semitt Falls|Semitt]]
+| gba location = [[Fynn]]<br>[[Kashuan|Kashuan Keep]]<br>[[Bafsk Sewers]]<br>Encountered on the World Map around<br>[[Altair (Final Fantasy II)|Altair]]<br>[[Paloom]]<br>[[Poft]]<br>[[Salamand (Final Fantasy II)|Salamand]]<br>[[Kashuan]]
+| psp rank = 1
+| psp hp = 6
+| psp mp = 0
+| psp attack = 4
+| psp defense = 0
+| psp magic defense = 1 - 50
+| psp accuracy = 1 - 50
+| psp evasion = 1 - 10
+| psp gil = 4 - 37
+| gba rank = 1
+| gba hp = 6
+| gba mp = 0
+| gba attack = 4
+| gba defense = 0
+| gba magic defense = 1 - 50
+| gba accuracy = 1 - 50
+| gba evasion = 0 - 10
+| gba gil = 4 - 37
+| ps rank = 1
+| ps hp = 6
+| ps mp = 0
+| ps attack = 4
+| ps defense = 0
+| ps magic defense = 1 - 50%
+| ps accuracy = 1 - 50%
+| ps evasion = 10%
+| ps gil = 3 - 25
+| nes rank = 1
+| nes hp = 6
+| nes mp = 0
+| nes attack = 4
+| nes defense = 0
+| nes magic defense = 1 - 50%
+| nes accuracy = 1 - 50%
+| nes evasion = 10%
+| nes gil = 3 - 25
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = 
+| gba ice = 
+| gba lightning = 
+| gba poison = 
+| gba body = 
+| gba death = 
+| gba matter = 
+| gba mind = 
+| ps fire = 
+| ps ice = 
+| ps lightning = 
+| ps poison = 
+| ps body = 
+| ps death = 
+| ps matter = 
+| ps mind = 
+| nes fire = 
+| nes ice = 
+| nes lightning = 
+| nes poison = 
+| nes body = 
+| nes death = 
+| nes matter = 
+| nes mind = 
+| psp drop = None
+| psp abilities = Attack may inflict [[Venom (status)|Venom]]
+| gba drop = None
+| gba abilities = Attack may inflict [[Venom (status)|Venom]]
+| ps drop = None
+| ps abilities = Attack may inflict [[Venom (status)|Venom]]
+| dsop drop = 
+| dsop abilities = 
+| nes drop = None
+| nes abilities = Attack may inflict [[Venom (status)|Venom]]
+| pr = Hornet
+| pr type = Flying
+| pr location = 
+| pr rank = 1
+| pr hp = 6
+| pr mp = 0
+| pr attack = 4
+| pr defense = 0
+| pr magic defense = 1 - 50%
+| pr accuracy = 1 - 50%
+| pr evasion = 1 - 10%
+| pr gil = 4 - 37
+| pr fire = 
+| pr ice = 
+| pr lightning = 
+| pr poison = 
+| pr psychic = 
+| pr instant death = 
+| pr changeable = 
+| pr spectral = 
+| pr drop = 
+| pr abilities = 
+}}
+
+== Gallery ==
+<gallery>
+Amano Hornet FFII.jpg|Artwork by Yoshitaka Amano.
+Amano Hornet FFII (color).jpg|Colored artwork.
+</gallery>
+
+== Etymology ==
+{{Etym|Hornet}}
+
+== Related enemies ==
+* [[Queen Bee (Final Fantasy II)|Queen Bee]]
+
+[[de:Hornisse (FFII)]]
+[[es:Anofeles (Final Fantasy II)]]
+[[it:Vespa (Final Fantasy II)]]
+[[Category:Enemies in Final Fantasy II]]
+

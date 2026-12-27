@@ -1,0 +1,143 @@
+{{DISPLAYTITLE:Death Flower (''Final Fantasy II'')}}
+{{infobox enemy
+| release = FFII
+| name = Death Flower
+| japanese = デスフラワー
+| romaji = Desufurawā
+| lit = 
+| image = <gallery>
+Death Flower from FFII Pixel Remaster sprite.png|PR
+Deathflower.png|PSP/Mobile
+DeathFlower-ff2-gba.png|GBA
+Doom Petals PS II.png|PS
+DeathFlower-ff2-nes.png|NES
+</gallery>
+| location = [[Coliseum (Final Fantasy II)|Coliseum]], [[Fynn Castle]], [[Cave of Mysidia]], [[Mysidian Tower]]
+'''After obtaining the [[Ultima (ability)|Ultima]] spell''': Great Desert, Around [[Kashuan]], [[Palamecia Castle]]
+
+Darkness, Fire (Arcane Labyrinth)
+| type = 
+| formations = 
+| aiscript = 
+}}
+The '''Death Flower''', also known as the '''Doom Petals''', is an enemy fought in ''[[Final Fantasy II]]''. These monsters has fairly standard stats and, since they are weak to Fire and Ice, they present no major threat to the party. They are often accompanied by a small legion of [[Scissorjaws]].
+
+==Stats==
+{{infobox enemy stats FFII
+| psp prev = Chimera Sphinx
+| psp prev no = 
+| psp bestiary = 038
+| psp next = Devil's Bloom (Final Fantasy II)
+| psp next no = 
+| gba prev = Chimera Sphinx
+| gba prev no = 
+| gba bestiary = 038
+| gba next = Devil's Bloom (Final Fantasy II)
+| gba next no = 
+| ps prev = Chimera Sphinx
+| ps prev no = 
+| ps bestiary = 038
+| ps next = Devil's Bloom (Final Fantasy II)
+| ps next no = 
+| ps = Doom Petals
+| gba = Death Flower
+| psp = Death Flower
+| psp location = [[Coliseum (Final Fantasy II)|Coliseum]], [[Fynn Castle]], [[Cave of Mysidia]], [[Mysidian Tower]]
+'''After obtaining the [[Ultima (ability)|Ultima]] spell''': Great Desert, Around [[Kashuan]], [[Palamecia Castle]]
+| nes location = [[Coliseum (Final Fantasy II)|Coliseum]], [[Fynn Castle|Phin Castle]], [[Cave of Mysidia|Mysidia Cave]], [[Mysidian Tower|Mysidia Tower]]<br/>World Map after obtaining [[Ultima (ability)|Ultima]]: The Great Desert, [[Kashuan|Kashuon]]
+| dsop location = 
+| ps location = [[Coliseum (Final Fantasy II)|Coliseum]], [[Fynn Castle]], [[Cave of Mysidia|Mysidia Cave]], [[Mysidian Tower]]<br/>World Map after obtaining [[Ultima (ability)|Ultima]]: The Great Desert, [[Kashuan|Kas'ion]]
+| gba location = [[Coliseum (Final Fantasy II)|Coliseum]], [[Fynn Castle]], [[Cave of Mysidia|Mysidia Cave]], [[Mysidian Tower]]
+'''After obtaining the [[Ultima (ability)|Ultima]] spell''': Great Desert, Around [[Kashuan]], [[Palamecia Castle]]
+| psp rank = 
+| psp hp = 
+| psp mp = 
+| psp attack = 
+| psp defense = 
+| psp magic defense = 
+| psp accuracy = 
+| psp evasion = 
+| psp gil = 
+| gba rank = 5
+| gba hp = 540
+| gba mp = 0
+| gba attack = 40
+| gba defense = 40
+| gba magic defense = 3 - 50
+| gba accuracy = 4 - 80
+| gba evasion = 0 - 0
+| gba gil = 300 - 750
+| ps rank = 5
+| ps hp = 540
+| ps mp = 0
+| ps attack = 40
+| ps defense = 40
+| ps magic defense = 3 - 50%
+| ps accuracy = 4 - 80%
+| ps evasion = 0 - 00%
+| ps gil = 200 - 500
+| nes rank = 5
+| nes hp = 540
+| nes mp = 0
+| nes attack = 40
+| nes defense = 40
+| nes magic defense = 3 - 50%
+| nes accuracy = 4 - 80%
+| nes evasion = 0 - 00%
+| nes gil = 200 - 500
+| psp fire = 
+| psp ice = 
+| psp lightning = 
+| psp poison = 
+| psp body = 
+| psp death = 
+| psp matter = 
+| psp mind = 
+| gba fire = Weak
+| gba ice = Weak
+| gba lightning = 
+| gba poison = 
+| gba body = Resist
+| gba death = 
+| gba matter = 
+| gba mind = Resist
+| ps fire = Weak
+| ps ice = Weak
+| ps lightning = 
+| ps poison = 
+| ps body = Resist
+| ps death = 
+| ps matter = 
+| ps mind = Resist
+| nes fire = Weak
+| nes ice = Weak
+| nes lightning = 
+| nes poison = 
+| nes body = Resist
+| nes death = 
+| nes matter = 
+| nes mind = Resist
+| psp drop = 
+| psp abilities = May inflict [[Confuse (status)|Confuse]] with normal attacks.
+| gba drop = [[Antidote (item)|Antidote]], Sleepgrass, [[Eye Drops]], [[Potion (item)|Potion]]
+| gba abilities = May inflict [[Confuse (status)|Confuse]] with normal attacks
+| ps drop = [[Potion (item)|Potion]], [[Antidote (item)|Antidote]], [[Eye Drops|Eyedrops]], Slumber Stalk
+| ps abilities = May inflict [[Confuse (ability)|Confuse]] with normal attacks.
+| dsop drop = 
+| dsop abilities = 
+| nes drop = [[Potion (item)|Potion]], [[Antidote (item)|Antidote]], [[Eye Drops|Eyedrops]], Sleep
+| nes abilities = May inflict [[Confuse (ability)|Conf]] with normal attacks.
+}}
+
+== Gallery ==
+<gallery>
+FFII - Amano Death Flower.jpg|Artwork by Yoshitaka Amano.
+FFII - Amano Death Flower (color).jpg|Colored artwork.
+</gallery>
+
+== Related enemies ==
+* [[Devil's Bloom (Final Fantasy II)|Devil's Bloom]]
+
+[[de:Todesblume (FFII)]]
+[[Category:Enemies in Final Fantasy II]]
+
